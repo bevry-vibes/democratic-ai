@@ -169,7 +169,8 @@
         "unverified": "The state is not confirmed.",
         "build": "A packaged build or conversion of a base model, such as GGUF, MLX, CoreML, ONNX, or a quantized release.",
         "probe": "An internal evaluation probe or experimental variant, not a product release.",
-        "documentation": "Documentation or a report, not a model."
+        "documentation": "Documentation or a report, not a model.",
+        "out-of-window": "A repository outside the 90-day catalogue window that re-entered the raw feed because its metadata moved; it is not a new release."
       }
     },
     "org": {

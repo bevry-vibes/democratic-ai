@@ -98,7 +98,7 @@ const BUILD_MARKERS = [
   "-gguf", "-mlx", "-coreml", "-onnx", "-nvfp4", "-q8_0", "-q4_k_m", "-q4", "-q8", "-q6",
   "-4bit", "-8bit", "-bf16", "-int4", "-int8", "-ov", "-quant", "-dflash", "-singprobe", "-server",
   "-fp8", "-fp4", "-mxfp8", "-w4a4", "-w8a8", "-q3k", "-q4k", "-q5k", "-q6k", "-litert-lm", "-coreai", "-lora", "-peft",
-  "-hf", "-transformers",
+  "-hf", "-transformers", "-mxfp4", "-eagle",
 ]
 
 function stripCard(value: string): string {
@@ -277,6 +277,7 @@ function quantizationFrom(title: string): string | null {
   const value = title.toLowerCase()
   if (value.includes("gguf")) return "GGUF"
   if (value.includes("mxfp8")) return "MXFP8"
+  if (value.includes("mxfp4")) return "MXFP4"
   if (value.includes("fp8")) return "FP8"
   if (value.includes("fp4")) return "FP4"
   if (value.includes("w4a4")) return "W4A4"
@@ -349,8 +350,11 @@ function lineageFrom(meta: Record<string, unknown>): Array<{ base: string; relat
             ? "merge"
             : "derivative"
     const base = rest.replace(/^(quantized|finetune|adapter|merge):/, "")
-    if (!lineage.some((entry) => entry.base === base)) {
+    const existing = lineage.find((entry) => entry.base === base)
+    if (!existing) {
       lineage.push({ base, relation, license_inherited: null })
+    } else if (existing.relation === "derivative" && relation !== "derivative") {
+      existing.relation = relation
     }
   }
   return lineage
@@ -436,7 +440,7 @@ async function main(): Promise<void> {
     if (entry.item.kind !== "model") continue
     const tags = entry.tags.map((tag) => tag.tag)
     if (tags.includes("status:build")) builds.push(entry)
-    else if (tags.includes("status:probe") || tags.includes("status:documentation")) continue
+    else if (tags.includes("status:probe") || tags.includes("status:documentation") || tags.includes("status:out-of-window")) continue
     else roots.push(entry)
   }
 
@@ -466,6 +470,13 @@ async function main(): Promise<void> {
     for (const candidate of candidates) {
       root = rootByKey.get(norm(candidate))
       if (root) break
+    }
+    // A build's own repository name can be more specific than a stale base_model
+    // tag (ERNIE-5.5-Flash-Preview-BF16 declares the Base model, but packages the
+    // Preview). Prefer the longest root-name match when both resolve.
+    for (const candidate of candidates) {
+      const named = rootByKey.get(norm(candidate))
+      if (named && (!root || named.item.source_id.length > root.item.source_id.length)) root = named
     }
     if (!root) {
       unmatchedBuilds.push(build.item.source_id)
@@ -502,6 +513,7 @@ async function main(): Promise<void> {
     for (const alias of folded) {
       const aliasRoot = rootByHf.get(alias.hugging_face)
       for (const tag of aliasRoot?.tags ?? []) {
+        if (tag.tag.startsWith("license:") || tag.tag.startsWith("licensing:")) continue
         enriched.add(
           tag.tag.startsWith("runtime:")
             ? `access:${tag.tag.slice("runtime:".length)}`
@@ -702,6 +714,7 @@ async function main(): Promise<void> {
       builds: builds.length,
       probes: tagged.filter((entry) => entry.item.kind === "model" && entry.tags.some((tag) => tag.tag === "status:probe")).length,
       documentation: tagged.filter((entry) => entry.item.kind === "model" && entry.tags.some((tag) => tag.tag === "status:documentation")).length,
+      out_of_window: tagged.filter((entry) => entry.item.kind === "model" && entry.tags.some((tag) => tag.tag === "status:out-of-window")).length,
     },
     notes: [
       "Only root and notable models get a record. Builds attach to the matched root by normalized name.",
