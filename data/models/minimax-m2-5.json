@@ -9,12 +9,13 @@
   "releases": [],
   "organization": "minimax",
   "released": "2026-02-12",
-  "summary": "Prior MiniMax coding model for agent workflows, office edits, and automation",
+  "summary": "MiniMax model for chat, coding, office work, and agentic tasks",
   "tags": [
     "task:reasoning",
     "task:text-generation",
     "task:tool-calling",
     "domain:language",
+    "modality:image",
     "modality:pdf",
     "modality:text",
     "access:opencode",
@@ -30,6 +31,7 @@
     ],
     "languages": [],
     "modality": [
+      "image",
       "pdf",
       "text"
     ],
@@ -80,7 +82,6 @@
       "commandcode",
       "concentrate",
       "cortecs",
-      "deepinfra",
       "dinference",
       "drun",
       "edenai",
@@ -104,9 +105,7 @@
       "scnet-token-plan",
       "siliconflow",
       "stepping-stone",
-      "tencent-coding-plan",
       "tensorx",
-      "togetherai",
       "tokengo",
       "venice",
       "vercel",
@@ -211,17 +210,6 @@
           }
         }
       ],
-      "deepinfra": [
-        {
-          "id": "MiniMaxAI/MiniMax-M2.5",
-          "name": "MiniMax M2.5",
-          "cost": {
-            "input": 0.15,
-            "output": 1.15,
-            "cache_read": 0.03
-          }
-        }
-      ],
       "dinference": [
         {
           "id": "minimax-m2.5",
@@ -244,11 +232,11 @@
       ],
       "edenai": [
         {
-          "id": "minimax/MiniMax-M2.5",
+          "id": "minimax-m2.5",
           "name": "MiniMax-M2.5",
           "cost": {
-            "input": 0.3,
-            "output": 1.2,
+            "input": 0.15,
+            "output": 1.15,
             "cache_read": 0.03
           }
         }
@@ -292,8 +280,7 @@
           "name": "MiniMax-M2.5",
           "cost": {
             "input": 0.3,
-            "output": 1.2,
-            "cache_read": 0.03
+            "output": 1.2
           }
         }
       ],
@@ -313,9 +300,9 @@
           "id": "minimax/minimax-m2.5",
           "name": "MiniMax-M2.5",
           "cost": {
-            "input": 0.27,
-            "output": 0.95,
-            "cache_read": 0.03
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.06
           }
         }
       ],
@@ -433,9 +420,9 @@
           "id": "minimax/minimax-m2.5",
           "name": "MiniMax-M2.5",
           "cost": {
-            "input": 0.27,
-            "output": 0.95,
-            "cache_read": 0.03
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.06
           }
         }
       ],
@@ -494,18 +481,6 @@
           }
         }
       ],
-      "tencent-coding-plan": [
-        {
-          "id": "minimax-m2.5",
-          "name": "MiniMax-M2.5",
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cache_read": 0,
-            "cache_write": 0
-          }
-        }
-      ],
       "tensorx": [
         {
           "id": "minimax/minimax-m2.5",
@@ -515,17 +490,6 @@
             "output": 1.2,
             "cache_read": 0.075,
             "cache_write": 0.375
-          }
-        }
-      ],
-      "togetherai": [
-        {
-          "id": "MiniMaxAI/MiniMax-M2.5",
-          "name": "MiniMax-M2.5",
-          "cost": {
-            "input": 0.3,
-            "output": 1.2,
-            "cache_read": 0.06
           }
         }
       ],
@@ -577,9 +541,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 12,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -603,6 +567,20 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/minimax-m2.5",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/minimax-m2-5",
+        "weight": 2,
+        "kind": "evaluation",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
         "weight": 0,
@@ -610,22 +588,22 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 67.1,
+      "score": 70.1,
       "coverage": 4,
       "weights": {
         "syndication": 15,
@@ -637,11 +615,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 15,
-          "contribution": 12
+          "contribution": 15
         },
         {
           "key": "performance",
@@ -749,12 +727,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

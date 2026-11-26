@@ -9,30 +9,26 @@
   "releases": [],
   "organization": "liquid-ai",
   "released": "2026-02-24",
-  "summary": "Efficient open Liquid MoE instruct model for on-device chat and tool calling",
+  "summary": "LFM2-24B-A2B is the largest model in the family, scaling the architecture to 24 billion parameters while keeping inference efficient.",
   "tags": [
     "task:text-generation",
     "domain:language",
-    "modality:text",
     "access:python",
-    "license:other",
-    "family:lfm"
+    "license:other"
   ],
   "capabilities": {
     "tasks": [
       "text-generation"
     ],
     "languages": [],
-    "modality": [
-      "text"
-    ],
+    "modality": [],
     "runtimes": [
       "python"
     ],
-    "tool_calling": false,
-    "reasoning": false,
+    "tool_calling": null,
+    "reasoning": null,
     "structured_output": null,
-    "context_tokens": 32768
+    "context_tokens": null
   },
   "footprint": {
     "params_b": 24,
@@ -58,35 +54,22 @@
   "lineage": [],
   "access": {
     "hugging_face": "LiquidAI/LFM2-24B-A2B",
-    "models_dev": "https://models.dev/models/liquid/lfm2-24b-a2b",
+    "models_dev": null,
     "agent_detect": null,
-    "providers": [
-      "togetherai"
-    ],
-    "provider_models": {
-      "togetherai": [
-        {
-          "id": "LiquidAI/LFM2-24B-A2B",
-          "name": "LFM2-24B-A2B",
-          "cost": {
-            "input": 0.03,
-            "output": 0.12
-          }
-        }
-      ]
-    },
+    "providers": [],
+    "provider_models": {},
     "gated": null
   },
   "syndication": {
-    "score": 3,
-    "points": 3,
-    "band": "emerging",
+    "score": 2,
+    "points": 2,
+    "band": "weak",
     "sources": [
       {
-        "id": "models.dev",
-        "url": "https://models.dev/models/liquid/lfm2-24b-a2b",
-        "weight": 3,
-        "kind": "registry",
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/lfm2-24b-a2b",
+        "weight": 2,
+        "kind": "evaluation",
         "self": false
       },
       {
@@ -97,22 +80,22 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/LiquidAI/LFM2-24B-A2B",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 46.7,
+      "score": 43.3,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -124,11 +107,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 30,
+          "score": 20,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 10
+          "contribution": 6.7
         },
         {
           "key": "performance",
@@ -213,12 +196,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 3,
+      "score": 2,
       "max": 10,
-      "band": "emerging",
+      "band": "weak",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

@@ -1,11 +1,13 @@
 {
-  "aliases_folded": 3,
-  "pull_id": "20261123T140024Z",
-  "generated_at": "2026-11-23T14:03:50.118Z",
-  "roots": 271,
-  "builds_attached": 215,
-  "builds_unmatched": 196,
+  "aliases_folded": 5,
+  "pull_id": "20261126T103133Z",
+  "generated_at": "2026-11-26T10:42:38.136Z",
+  "roots": 279,
+  "builds_attached": 219,
+  "builds_unmatched": 202,
   "builds_unmatched_samples": [
+    "ConwayResearch/pii-30M-coreml-ane-v1.2",
+    "ConwayResearch/pii-30M-mlx-4bit-v1.2",
     "ConwayResearch/pii-30M-coreml-ane-v1.1",
     "ConwayResearch/pii-30M-mlx-4bit-v1.1",
     "ConwayResearch/woof-textfiller-4B-4bit-v2.1",
@@ -22,8 +24,6 @@
     "ornith-ai/Ornith-1.5-9B-DFlash",
     "ornith-ai/Ornith-1.5-35B-A3B-DFlash",
     "ornith-ai/Ornith-1.5-397B-DFlash",
-    "ornith-ai/Ornith-1.5-9B-NVFP4",
-    "ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
     "badtheorylabs/Tinfield-1-Q4_K_XL-GGUF",
     "FluidInference/nemotron-speech-streaming-en-0.6b-coreml",
     "FluidInference/paradee-8m-coreml",
@@ -38,9 +38,10 @@
     "FluidInference/nemotron-labs-unified-asr-0.6b-coreml"
   ],
   "skipped": {
-    "builds": 411,
+    "builds": 421,
     "probes": 33,
-    "documentation": 1
+    "documentation": 1,
+    "out_of_window": 21
   },
   "notes": [
     "Only root and notable models get a record. Builds attach to the matched root by normalized name.",

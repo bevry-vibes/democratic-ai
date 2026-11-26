@@ -337,13 +337,12 @@
       ],
       "edenai": [
         {
-          "id": "qwen/qwen3.8-27b",
+          "id": "qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.5,
-            "output": 3,
-            "cache_read": 0.1,
-            "cache_write": 0.625
+            "input": 0.09,
+            "output": 0.44,
+            "cache_read": 0.0171
           }
         }
       ],
@@ -438,8 +437,8 @@
           "id": "Qwen/Qwen3.8-27B",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.4,
-            "output": 3
+            "input": 0.04,
+            "output": 1.35
           }
         }
       ],
@@ -481,10 +480,9 @@
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.5,
-            "output": 3,
-            "cache_read": 0.1,
-            "cache_write": 0.625
+            "input": 0.035,
+            "output": 1.5,
+            "cache_read": 0.0175
           }
         }
       ],
@@ -1029,9 +1027,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 12,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -1055,6 +1053,20 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/qwen3.8-27b",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/qwen3-8-27b",
+        "weight": 2,
+        "kind": "evaluation",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
         "weight": 0,
@@ -1062,9 +1074,31 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "runtime": [
+        "llama.cpp"
+      ],
+      "quantization": "GGUF",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit",
+      "name": "prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit",
+      "runtime": [
+        "mlx"
+      ],
+      "quantization": "MLX",
+      "relation": "conversion",
+      "status": "build"
+    },
     {
       "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
       "name": "prism-ml/Ternary-Bonsai-2-27B-gguf",
@@ -1218,15 +1252,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
-  "notes": "14 builds are attached.",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
+  "notes": "16 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 70.6,
+      "score": 74.1,
       "coverage": 3,
       "weights": {
         "syndication": 15,
@@ -1238,11 +1272,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 17.6,
-          "contribution": 14.1
+          "contribution": 17.6
         },
         {
           "key": "performance",
@@ -1349,12 +1383,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

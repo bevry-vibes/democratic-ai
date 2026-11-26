@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "moonshot-ai",
   "released": "2026-11-02",
-  "summary": "Multimodal Kimi model with 1M context and per-request reasoning (off by default on Wafer) for coding, 3D creation, financial research, and agentic work",
+  "summary": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
   "tags": [
     "task:image-understanding",
     "task:reasoning",
@@ -80,7 +80,11 @@
       "abliteratedllm",
       "adzuki",
       "aiand",
+      "alibaba",
+      "alibaba-cn",
       "amazon-bedrock",
+      "azure",
+      "azure-cognitive-services",
       "baseten",
       "cline-pass",
       "cloudflare-ai-gateway",
@@ -88,6 +92,7 @@
       "concentrate",
       "cortecs",
       "crossmodel",
+      "databricks",
       "deepinfra",
       "digitalocean",
       "dothoosh",
@@ -123,6 +128,7 @@
       "novita-ai",
       "ofox",
       "ollama-cloud",
+      "opencode",
       "opencode-go",
       "openrouter",
       "primalabs",
@@ -132,6 +138,9 @@
       "scx-ai",
       "synthetic",
       "teamorouter",
+      "tencent-token-plan",
+      "tencent-tokenhub",
+      "thinkingmachines",
       "tinfoil",
       "togetherai",
       "umans-ai",
@@ -139,6 +148,7 @@
       "venice",
       "vercel",
       "verda",
+      "volcengine",
       "volcengine-coding-plan",
       "wafer.ai",
       "wallaby"
@@ -188,6 +198,46 @@
           }
         }
       ],
+      "alibaba": [
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.2
+          }
+        },
+        {
+          "id": "kimi-k3.1-pro-prime",
+          "name": "Kimi K3.1 Pro Prime",
+          "cost": {
+            "input": 4,
+            "output": 20,
+            "cache_read": 0.2
+          }
+        }
+      ],
+      "alibaba-cn": [
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 1.946312,
+            "output": 10.180709,
+            "cache_read": 0.194631
+          }
+        },
+        {
+          "id": "kimi-k3.1-pro-prime",
+          "name": "Kimi K3.1 Pro Prime",
+          "cost": {
+            "input": 3.892624,
+            "output": 20.361418,
+            "cache_read": 0.194631
+          }
+        }
+      ],
       "amazon-bedrock": [
         {
           "id": "global.moonshotai.kimi-k3.1",
@@ -200,6 +250,16 @@
           }
         },
         {
+          "id": "in.moonshotai.kimi-k3.1",
+          "name": "Kimi K3.1 Pro Highspeed (India)",
+          "cost": {
+            "input": 4.4,
+            "output": 22,
+            "cache_read": 0.22,
+            "cache_write": 5.5
+          }
+        },
+        {
           "id": "us.moonshotai.kimi-k3.1",
           "name": "Kimi K3.1 Pro Highspeed (US)",
           "cost": {
@@ -207,6 +267,46 @@
             "output": 22,
             "cache_read": 0.22,
             "cache_write": 5.5
+          }
+        }
+      ],
+      "azure": [
+        {
+          "id": "fw-kimi-k3.1-pro",
+          "name": "FW-Kimi-K3.1-Pro",
+          "cost": {
+            "input": 2.5,
+            "output": 12.5,
+            "cache_read": 0.25
+          }
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 2.3,
+            "output": 11.5,
+            "cache_read": 0.23
+          }
+        }
+      ],
+      "azure-cognitive-services": [
+        {
+          "id": "fw-kimi-k3.1-pro",
+          "name": "FW-Kimi-K3.1-Pro",
+          "cost": {
+            "input": 2.5,
+            "output": 12.5,
+            "cache_read": 0.25
+          }
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 2.3,
+            "output": 11.5,
+            "cache_read": 0.23
           }
         }
       ],
@@ -300,6 +400,17 @@
           }
         }
       ],
+      "databricks": [
+        {
+          "id": "databricks-kimi-k3-1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.2
+          }
+        }
+      ],
       "deepinfra": [
         {
           "id": "moonshotai/Kimi-K3.1-Pro",
@@ -345,13 +456,12 @@
       ],
       "edenai": [
         {
-          "id": "moonshot/kimi-k3.1-pro",
+          "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
           "cost": {
-            "input": 2,
-            "output": 10,
-            "cache_read": 0.2,
-            "cache_write": 2
+            "input": 1.3,
+            "output": 6.5,
+            "cache_read": 0.13
           }
         }
       ],
@@ -386,6 +496,24 @@
             "output": 10,
             "cache_read": 0.2
           }
+        },
+        {
+          "id": "accounts/fireworks/routers/kimi-k3p1-pro-us",
+          "name": "Kimi K3.1 Pro (US)",
+          "cost": {
+            "input": 2.5,
+            "output": 12.5,
+            "cache_read": 0.25
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/kimi-latest",
+          "name": "Kimi Latest (Kimi K3.1 Pro)",
+          "cost": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.2
+          }
         }
       ],
       "huggingface": [
@@ -393,8 +521,8 @@
           "id": "moonshotai/Kimi-K3.1-Pro",
           "name": "Kimi K3.1 Pro",
           "cost": {
-            "input": 2,
-            "output": 10
+            "input": 1.24,
+            "output": 6.2
           }
         }
       ],
@@ -853,6 +981,18 @@
           }
         }
       ],
+      "opencode": [
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.2,
+            "cache_write": 2
+          }
+        }
+      ],
       "opencode-go": [
         {
           "id": "kimi-k3.1-pro",
@@ -974,6 +1114,41 @@
           }
         }
       ],
+      "tencent-token-plan": [
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 1.946312,
+            "output": 10.180709,
+            "cache_read": 0.194631,
+            "cache_write": 1.946312
+          }
+        }
+      ],
+      "tencent-tokenhub": [
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.2,
+            "cache_write": 2
+          }
+        }
+      ],
+      "thinkingmachines": [
+        {
+          "id": "moonshotai/Kimi-K3.1-Pro:peft:262144",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 6,
+            "output": 25,
+            "cache_read": 1.2
+          }
+        }
+      ],
       "tinfoil": [
         {
           "id": "kimi-k3-1-pro",
@@ -1071,6 +1246,17 @@
           }
         }
       ],
+      "volcengine": [
+        {
+          "id": "kimi-k3-1-pro-261024",
+          "name": "Kimi K3.1 Pro",
+          "cost": {
+            "input": 1.94631,
+            "output": 10.18071,
+            "cache_read": 0.19463
+          }
+        }
+      ],
       "volcengine-coding-plan": [
         {
           "id": "kimi-k3.1-pro",
@@ -1117,9 +1303,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 12,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -1143,6 +1329,20 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/kimi-k3.1-pro",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
+        "weight": 2,
+        "kind": "evaluation",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
         "weight": 0,
@@ -1150,7 +1350,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
     {
@@ -1169,15 +1369,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 77.6,
+      "score": 80.6,
       "coverage": 4,
       "weights": {
         "syndication": 15,
@@ -1189,11 +1389,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 15,
-          "contribution": 12
+          "contribution": 15
         },
         {
           "key": "performance",
@@ -1421,12 +1621,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

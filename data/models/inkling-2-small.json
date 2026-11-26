@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "thinking-machines-lab",
   "released": "2026-11-04",
-  "summary": "Multimodal reasoning model for visual analysis, planning, and tool use",
+  "summary": "Inkling 2 Small, free for a limited time",
   "tags": [
     "task:image-understanding",
     "task:reasoning",
@@ -84,7 +84,9 @@
       "opencode",
       "openrouter",
       "prime",
+      "thinkingmachines",
       "tinfoil",
+      "togetherai",
       "vercel"
     ],
     "provider_models": {
@@ -112,35 +114,8 @@
       ],
       "edenai": [
         {
-          "id": "cloudflare/@cf/thinkingmachines/inkling-2-small",
-          "name": "Inkling 2 Small (Cloudflare)",
-          "cost": {
-            "input": 0.3,
-            "output": 1,
-            "cache_read": 0.1
-          }
-        },
-        {
-          "id": "deepinfra/thinkingmachines/Inkling-2-Small",
-          "name": "Inkling 2 Small (Deep Infra)",
-          "cost": {
-            "input": 0.3,
-            "output": 1,
-            "cache_read": 0.03
-          }
-        },
-        {
-          "id": "nebius/thinkingmachines/Inkling-2-Small",
-          "name": "Inkling 2 Small (Nebius)",
-          "cost": {
-            "input": 0.3,
-            "output": 1,
-            "cache_read": 0.3
-          }
-        },
-        {
-          "id": "together_ai/thinkingmachines/Inkling-2-Small",
-          "name": "Inkling 2 Small (Together AI)",
+          "id": "inkling-2-small",
+          "name": "Inkling 2 Small",
           "cost": {
             "input": 0.3,
             "output": 1,
@@ -153,8 +128,8 @@
           "id": "thinkingmachines/Inkling-2-Small",
           "name": "Inkling 2 Small",
           "cost": {
-            "input": 0.3,
-            "output": 1
+            "input": 0.15,
+            "output": 0.5
           }
         }
       ],
@@ -163,9 +138,9 @@
           "id": "thinkingmachines/inkling-2-small",
           "name": "Thinking Machines: Inkling 2 Small",
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cache_read": 0.03
+            "input": 0.075,
+            "output": 0.25,
+            "cache_read": 0.015
           }
         }
       ],
@@ -235,11 +210,52 @@
             "cache_read": 0.03,
             "cache_write": 0.15
           }
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small-fast",
+          "name": "Inkling 2 Small (fast)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.06,
+            "cache_write": 0.3
+          }
+        }
+      ],
+      "thinkingmachines": [
+        {
+          "id": "thinkingmachines/Inkling-2-Small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "thinkingmachines/Inkling-2-Small:peft:262144",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
         }
       ],
       "tinfoil": [
         {
           "id": "inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "togetherai": [
+        {
+          "id": "thinkingmachines/Inkling-2-Small",
           "name": "Inkling 2 Small",
           "cost": {
             "input": 0.3,
@@ -263,9 +279,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 12,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -289,6 +305,20 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/inkling-2-small",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/inkling-2-small",
+        "weight": 2,
+        "kind": "evaluation",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
         "weight": 0,
@@ -296,7 +326,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
     {
@@ -326,15 +356,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 76.4,
+      "score": 79.4,
       "coverage": 4,
       "weights": {
         "syndication": 15,
@@ -346,11 +376,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 15,
-          "contribution": 12
+          "contribution": 15
         },
         {
           "key": "performance",
@@ -451,12 +481,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

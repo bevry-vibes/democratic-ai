@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14",
+  "updated_at": "2026-11-26",
   "x_list": {
     "id": "2084302656580034676",
     "name": "Democratic AI",
     "description": "AIs that are for the people, not empire",
     "url": "https://x.com/i/lists/2084302656580034676",
     "owner_id": "49753661",
-    "member_count": 47,
+    "member_count": 56,
     "private": false,
     "created_at": "2026-08-03T15:37:32.000Z",
-    "fetched_at": "2026-11-14"
+    "fetched_at": "2026-11-26"
   },
   "members": [
     {
@@ -21,7 +21,8 @@
         "model-lab"
       ],
       "x": [
-        "UnderdogAI"
+        "UnderdogAI",
+        "loyal"
       ],
       "x_url": "https://x.com/UnderdogAI",
       "website": "https://underdog.ai/",
@@ -35,8 +36,8 @@
       ],
       "x_bio": "Your Private Personal AI. 100% on device\nAsk your friend for an invite to Underdog 🦴\nthe Dog host of the Dogpark Podcast",
       "x_followers": 10126,
-      "notes": "Consumer on-device models; the Saluki 27B build is a 2-bit Qwen3.8 derivative.",
-      "verified_at": "2026-11-14",
+      "notes": "Consumer on-device models; the Saluki 27B build is a 2-bit Qwen3.8 derivative. Renamed on X to Loyal AI; @UnderdogAI is the old handle.",
+      "verified_at": "2026-11-26",
       "hf_followed": false
     },
     {
@@ -1349,6 +1350,79 @@
       "x_followers": 887600,
       "notes": "Meta's open-weight model org: Muse Spark Open (816B-A42B) and Muse Glimmer 30B, with quantised builds.",
       "verified_at": "2026-11-23",
+      "hf_followed": false
+    },
+    {
+      "id": "trelis-research",
+      "name": "Trelis Research",
+      "kind": "organization",
+      "roles": [
+        "model-lab",
+        "researcher"
+      ],
+      "x": [
+        "TrelisResearch"
+      ],
+      "x_url": "https://x.com/TrelisResearch",
+      "website": null,
+      "hugging_face": "Trelis",
+      "github": null,
+      "domains": [
+        "speech"
+      ],
+      "contexts": [
+        "on-device"
+      ],
+      "x_bio": "🎥 ML content: https://t.co/BPo1FyRuz9\n🗣️ Training speech models",
+      "x_followers": 2153,
+      "notes": "Full-duplex speech research: Duplex-1 (200M and 1.2B, Apache-2.0), a voice isolator, and an Egyptian Arabic TTS fine-tune. Publishes its training datasets.",
+      "verified_at": "2026-11-26",
+      "hf_followed": false
+    },
+    {
+      "id": "ishiki-labs",
+      "name": "Ishiki Labs",
+      "kind": "organization",
+      "roles": [
+        "model-lab"
+      ],
+      "x": [],
+      "hugging_face": "ishiki-labs",
+      "github": null,
+      "domains": [
+        "speech"
+      ],
+      "contexts": [],
+      "notes": "Speech-recognition lab: ishiki-asr-1.0, a 13.3B CC-BY-4.0 model built by weight-space programming seven open ASR models into one checkpoint.",
+      "verified_at": "2026-11-26",
+      "hf_followed": false
+    },
+    {
+      "id": "thestage-ai",
+      "name": "TheStage AI",
+      "kind": "organization",
+      "roles": [
+        "infrastructure",
+        "model-lab"
+      ],
+      "x": [
+        "TheStageAI"
+      ],
+      "x_url": "https://x.com/TheStageAI",
+      "website": null,
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "speech"
+      ],
+      "contexts": [
+        "on-device",
+        "edge"
+      ],
+      "x_bio": "Automated Enterprise Inference Stack & Research Lab",
+      "x_followers": 547,
+      "notes": "On-device speech stack: Edgent dictation and meeting app, and the ASRKit SDK. Its HF org carries Elastic inference builds rather than root weights, so it is followed on X only.",
+      "verified_at": "2026-11-26",
       "hf_followed": false
     }
   ],

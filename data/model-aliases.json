@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14",
+  "updated_at": "2026-11-26",
   "note": "When a release is the same model under a new name, or a later update of the same lineage, the older record folds into the canonical page. The alias keeps a redirect and a release-history entry. A build is still a build, never a model page.",
   "aliases": [
     {
@@ -26,6 +26,22 @@
       "canonical_hugging_face": "inclusionAI/Ling-3.1-flash-1019",
       "relation": "previous release",
       "note": "1019 is the 27 October 2026 update of Ling-3.1-flash."
+    },
+    {
+      "id": "duplex-0",
+      "canonical_id": "duplex-1-200m",
+      "hugging_face": "Trelis/duplex-0",
+      "canonical_hugging_face": "Trelis/duplex-1-200m",
+      "relation": "previous release",
+      "note": "Duplex 1 · 200M replaces Duplex 0 with 10,747 hours of pretraining audio instead of 732."
+    },
+    {
+      "id": "ishiki-asr-0-5",
+      "canonical_id": "ishiki-asr-1-0",
+      "hugging_face": "ishiki-labs/ishiki-asr-0.5",
+      "canonical_hugging_face": "ishiki-labs/ishiki-asr-1.0",
+      "relation": "previous release",
+      "note": "Ishiki-ASR-1.0 replaces the 27.5B Nemotron-based v0.5 with a 13.3B single checkpoint assembled from seven open ASR models."
     }
   ]
 }

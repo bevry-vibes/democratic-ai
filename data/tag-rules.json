@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-14",
+  "updated_at": "2026-11-26",
   "notes": "Rules for the first tagging pass. High precision first: a rule publishes a tag only when the source field or the text is specific. Everything else goes to needs_review. A human accepts the vocabulary before any tag is written to a model record.",
   "pipelines": {
     "text-generation": [
@@ -627,7 +627,9 @@
       "-coreai",
       "-lora",
       "-peft",
-      "-transformers"
+      "-transformers",
+      "-mxfp4",
+      "-eagle"
     ],
     "status:probe": [
       "-singprobe"
@@ -654,7 +656,8 @@
       "-q3k",
       "-q4k",
       "-q5k",
-      "-q6k"
+      "-q6k",
+      "-mxfp4"
     ],
     "relation:conversion": [
       "-mlx",
@@ -663,7 +666,9 @@
       "-ov",
       "-litert-lm",
       "-coreai",
-      "-transformers"
+      "-transformers",
+      "-eagle",
+      "-bf16"
     ],
     "relation:probe": [
       "-singprobe"
@@ -815,6 +820,144 @@
       "task:image-segmentation",
       "domain:vision",
       "modality:image"
+    ],
+    "baidu/ERNIE-5.5-Flash-Preview": [
+      "task:text-generation",
+      "task:tool-calling",
+      "task:reasoning",
+      "domain:language",
+      "modality:text"
+    ],
+    "inclusionAI/Ling-3.2-air": [
+      "task:text-generation",
+      "task:tool-calling",
+      "task:reasoning",
+      "domain:language",
+      "modality:text"
+    ],
+    "Trelis/duplex-1-200m": [
+      "task:speech-synthesis",
+      "task:real-time-interaction",
+      "domain:speech",
+      "modality:audio",
+      "access:python"
+    ],
+    "Trelis/duplex-1-1.2b": [
+      "task:speech-synthesis",
+      "task:real-time-interaction",
+      "domain:speech",
+      "modality:audio",
+      "access:python"
+    ],
+    "Trelis/duplex-0": [
+      "task:speech-synthesis",
+      "task:real-time-interaction",
+      "domain:speech",
+      "modality:audio",
+      "access:python"
+    ],
+    "Trelis/egyptian-arabic-tts-research": [
+      "task:speech-synthesis",
+      "domain:speech",
+      "modality:audio",
+      "access:python"
+    ],
+    "Trelis/voice-isolator": [
+      "task:speech-enhancement",
+      "task:speech-separation",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "status:gated"
+    ],
+    "Trelis/barge-in-detector": [
+      "task:voice-activity-detection",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "status:gated"
+    ],
+    "ishiki-labs/ishiki-asr-1.0": [
+      "task:transcription",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "language:en"
+    ],
+    "ishiki-labs/ishiki-asr-0.5": [
+      "task:transcription",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "language:en"
+    ],
+    "ishiki-labs/ishiki-deepfake-0.5": [
+      "task:audio-classification",
+      "domain:speech",
+      "modality:audio"
+    ],
+    "Xenova/yolos-tiny": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-7B-Instruct-v0.1": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-7B-Instruct-v0.2": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mixtral-8x7B-Instruct-v0.1": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-Large-Instruct-2411": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-Small-24B-Instruct-2501": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-Small-3.1-24B-Instruct-2503": [
+      "status:out-of-window"
+    ],
+    "mistralai/Ministral-3-14B-Instruct-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Ministral-3-14B-Reasoning-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Ministral-3-8B-Instruct-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Ministral-3-8B-Reasoning-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Ministral-3-3B-Instruct-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Ministral-3-3B-Reasoning-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Devstral-2-123B-Instruct-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Devstral-Small-2-24B-Instruct-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-Large-3-675B-Instruct-2512": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-Small-4-119B-2603": [
+      "status:out-of-window"
+    ],
+    "mistralai/Leanstral-2603": [
+      "status:out-of-window"
+    ],
+    "mistralai/Leanstral-1.5-119B-A6B": [
+      "status:out-of-window"
+    ],
+    "mistralai/Mistral-Medium-3.5-128B": [
+      "status:out-of-window"
+    ],
+    "mistralai/Shieldstral-1.0-3B": [
+      "status:out-of-window"
     ]
   },
   "packager_orgs": [

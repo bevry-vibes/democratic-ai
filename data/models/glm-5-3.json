@@ -84,12 +84,15 @@
       "aihubmix",
       "aimlapi",
       "aki-io",
+      "alibaba",
       "alibaba-cn",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "amazon-bedrock",
       "arcee",
       "augure",
+      "azure",
+      "azure-cognitive-services",
       "baseten",
       "bothub",
       "boundless",
@@ -103,6 +106,7 @@
       "concentrate",
       "cortecs",
       "crossmodel",
+      "databricks",
       "deepinfra",
       "digitalocean",
       "doubleword",
@@ -151,7 +155,6 @@
       "neon",
       "neuralwatt",
       "novita-ai",
-      "nvidia",
       "oathbreaker",
       "obscurify",
       "ofox",
@@ -183,6 +186,7 @@
       "synthorai",
       "teamorouter",
       "tencent-token-plan",
+      "tencent-tokenhub",
       "tensorx",
       "tenstorrent",
       "thinkingmachines",
@@ -314,6 +318,17 @@
           }
         }
       ],
+      "alibaba": [
+        {
+          "id": "glm-5.3-prime",
+          "name": "GLM-5.3 Prime",
+          "cost": {
+            "input": 2.8,
+            "output": 8.8,
+            "cache_read": 0.56
+          }
+        }
+      ],
       "alibaba-cn": [
         {
           "id": "glm-5.3",
@@ -323,6 +338,14 @@
             "output": 3.851,
             "cache_read": 0.275,
             "cache_write": 0
+          }
+        },
+        {
+          "id": "glm-5.3-prime",
+          "name": "GLM-5.3 Prime",
+          "cost": {
+            "input": 2.395461,
+            "output": 8.384113
           }
         }
       ],
@@ -390,6 +413,28 @@
           "cost": {
             "input": 2.14,
             "output": 4.99
+          }
+        }
+      ],
+      "azure": [
+        {
+          "id": "fw-glm-5.3",
+          "name": "FW-GLM-5.3",
+          "cost": {
+            "input": 1.75,
+            "output": 5.5,
+            "cache_read": 0.325
+          }
+        }
+      ],
+      "azure-cognitive-services": [
+        {
+          "id": "fw-glm-5.3",
+          "name": "FW-GLM-5.3",
+          "cost": {
+            "input": 1.75,
+            "output": 5.5,
+            "cache_read": 0.325
           }
         }
       ],
@@ -544,6 +589,17 @@
           }
         }
       ],
+      "databricks": [
+        {
+          "id": "databricks-glm-5-3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
+          }
+        }
+      ],
       "deepinfra": [
         {
           "id": "zai-org/GLM-5.3",
@@ -580,12 +636,30 @@
       ],
       "edenai": [
         {
-          "id": "zai/glm-5.3",
+          "id": "~glm-latest",
+          "name": "GLM Latest (GLM-5.3)",
+          "cost": {
+            "input": 0.2,
+            "output": 0.64,
+            "cache_read": 0.018
+          }
+        },
+        {
+          "id": "glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 1.4,
-            "output": 4.4,
-            "cache_read": 0.26
+            "input": 0.2,
+            "output": 0.64,
+            "cache_read": 0.018
+          }
+        },
+        {
+          "id": "glm-5.3-fast",
+          "name": "GLM-5.3 (glm-5.3-fast)",
+          "cost": {
+            "input": 2.1,
+            "output": 6.6,
+            "cache_read": 0.39
           }
         }
       ],
@@ -653,12 +727,30 @@
           }
         },
         {
+          "id": "accounts/fireworks/routers/glm-5p3-flex",
+          "name": "GLM 5.3 Flex",
+          "cost": {
+            "input": 0.7,
+            "output": 2.2,
+            "cache_read": 0.13
+          }
+        },
+        {
           "id": "accounts/fireworks/routers/glm-5p3-spot",
           "name": "GLM 5.3 Spot",
           "cost": {
             "input": 0.7,
             "output": 2.2,
             "cache_read": 0.13
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/glm-5p3-us",
+          "name": "GLM 5.3 (US)",
+          "cost": {
+            "input": 2.1,
+            "output": 6.6,
+            "cache_read": 0.39
           }
         },
         {
@@ -750,8 +842,8 @@
           "id": "zai-org/GLM-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 1.4,
-            "output": 4.4
+            "input": 0.0699,
+            "output": 1.4
           }
         }
       ],
@@ -771,9 +863,9 @@
           "id": "zai-org/GLM-5.3",
           "name": "GLM 5.3",
           "cost": {
-            "input": 1.05,
-            "output": 3.25,
-            "cache_read": 0.1776,
+            "input": 1,
+            "output": 3.5,
+            "cache_read": 0.1295,
             "cache_write": 0
           }
         }
@@ -1306,16 +1398,6 @@
           }
         }
       ],
-      "nvidia": [
-        {
-          "id": "z-ai/glm-5.3",
-          "name": "GLM-5.3",
-          "cost": {
-            "input": 0,
-            "output": 0
-          }
-        }
-      ],
       "oathbreaker": [
         {
           "id": "oathbreaker-glm-5.3",
@@ -1685,6 +1767,17 @@
           }
         }
       ],
+      "tencent-tokenhub": [
+        {
+          "id": "glm-5.3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
+          }
+        }
+      ],
       "tensorx": [
         {
           "id": "z-ai/glm-5.3",
@@ -2024,9 +2117,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 12,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -2050,6 +2143,20 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/glm-5.3",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/glm-5-3",
+        "weight": 2,
+        "kind": "evaluation",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/zai-org/GLM-5.3",
         "weight": 0,
@@ -2057,7 +2164,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
     {
@@ -2091,7 +2198,7 @@
         "python"
       ],
       "quantization": "BF16",
-      "relation": null,
+      "relation": "conversion",
       "status": "build"
     }
   ],
@@ -2099,15 +2206,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "3 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 75,
+      "score": 78.6,
       "coverage": 3,
       "weights": {
         "syndication": 15,
@@ -2119,11 +2226,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 17.6,
-          "contribution": 14.1
+          "contribution": 17.6
         },
         {
           "key": "performance",
@@ -2216,12 +2323,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

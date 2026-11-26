@@ -35,8 +35,8 @@
     ],
     "tool_calling": true,
     "reasoning": true,
-    "structured_output": false,
-    "context_tokens": 256000
+    "structured_output": true,
+    "context_tokens": 262144
   },
   "footprint": {
     "params_b": null,
@@ -61,7 +61,7 @@
   "lineage": [
     {
       "base": "inclusionAI/Ling-3.0-flash",
-      "relation": "derivative",
+      "relation": "finetune",
       "license_inherited": null
     }
   ],
@@ -70,11 +70,22 @@
     "models_dev": "https://models.dev/models/inclusionai/ling-3.0-flash-fin",
     "agent_detect": "https://agent-detect.bevry.me/model/ling30flash",
     "providers": [
+      "huggingface",
       "novita-ai",
       "opencode",
       "vercel"
     ],
     "provider_models": {
+      "huggingface": [
+        {
+          "id": "inclusionAI/Ling-3.0-flash-Fin",
+          "name": "Ling 3.0 Flash Fin",
+          "cost": {
+            "input": 0.075,
+            "output": 0.22
+          }
+        }
+      ],
       "novita-ai": [
         {
           "id": "inclusionai/ling-3.0-flash-fin",
@@ -112,9 +123,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 6,
-    "points": 6,
-    "band": "moderate",
+    "score": 10,
+    "points": 10,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -131,6 +142,20 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/ling-3.0-flash-fin",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/ling-3-0-flash-fin",
+        "weight": 2,
+        "kind": "evaluation",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin",
         "weight": 0,
@@ -138,22 +163,50 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
-  "builds": [],
+  "builds": [
+    {
+      "id": "inclusionAI/Ling-3.0-flash-Fin-fp8",
+      "name": "inclusionAI/Ling-3.0-flash-Fin-fp8",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin-fp8",
+      "runtime": [],
+      "quantization": "FP8",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
+      "id": "inclusionAI/Ling-3.0-flash-Fin-int4",
+      "name": "inclusionAI/Ling-3.0-flash-Fin-int4",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin-int4",
+      "runtime": [],
+      "quantization": "INT4",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
+      "id": "inclusionAI/Ling-3.0-flash-Fin-fp4",
+      "name": "inclusionAI/Ling-3.0-flash-Fin-fp4",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin-fp4",
+      "runtime": [],
+      "quantization": "FP4",
+      "relation": "quantized",
+      "status": "build"
+    }
+  ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
-  "notes": "",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
+  "notes": "3 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 62.6,
+      "score": 69.6,
       "coverage": 3,
       "weights": {
         "syndication": 15,
@@ -165,11 +218,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 60,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 17.6,
-          "contribution": 10.6
+          "contribution": 17.6
         },
         {
           "key": "performance",
@@ -319,12 +372,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 6,
+      "score": 10,
       "max": 10,
-      "band": "moderate",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

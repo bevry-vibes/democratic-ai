@@ -51,7 +51,7 @@
   "lineage": [
     {
       "base": "SupersonicLabs/Julia-2",
-      "relation": "derivative",
+      "relation": "finetune",
       "license_inherited": null
     }
   ],
@@ -76,28 +76,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [],
-  "usage": [
-    {
-      "language": "bash",
-      "code": "hf download SupersonicLabs/Julia-2-Nano --local-dir Julia-2-Nano && cd Julia-2-Nano\ncc -O2 -o nano_text c/nano_text.c -lm\ncc -O2 -o nano_image c/nano_image.c -lm\ncc -O2 -o nano_speech c/nano_speech.c -lm"
-    },
-    {
-      "language": "bash",
-      "code": "./nano_text text/nano_text.bin items.bin        # one CHOICE line per item\n./nano_image image/nano_image.bin photos.bin    # one LOGITS line per photo\n./nano_speech speech/nano_speech.bin clips.bin  # one INTENT line per clip"
-    }
-  ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/SupersonicLabs/Julia-2-Nano",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -207,7 +197,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

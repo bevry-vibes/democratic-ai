@@ -71,7 +71,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [],
   "usage": [
@@ -84,19 +84,19 @@
       "code": "import ai.desertant.tongue.Tongue\n\n// Android: pass the Context. On a bare JVM pass null: Tongue.bundled(null).\nval tongue = Tongue.bundled(context)\nval detection = tongue.detect(\"kann ich das haben\")\ndetection.language                               // \"de\"\ndetection.isTooCloseToCall                       // false"
     },
     {
-      "language": "ts",
-      "code": "import { Tongue } from \"@desert-ant-labs/tongue\";\n\nconst tongue = await Tongue.load();                    // Node: reads the bundled model\nconst detection = tongue.detect(\"kann ich das haben\");\ndetection.language;                                    // \"de\"\ndetection.isTooCloseToCall;                            // false"
+      "language": "kotlin",
+      "code": "import ai.desertant.tongue.DesertAnt\n\nDesertAnt.configure(apiKey, deviceIdSecret)      // on a server; in an app: DesertAnt.configure(apiKey)\nval tongue = Tongue.bundled(null)                // on a server; in an app: Tongue.bundled(context)\ntongue.detect(text, request.deviceId)\ntongue.flushLicenses()                           // before a short-lived process exits; it blocks"
     }
   ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/desert-ant-labs/tongue",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -206,7 +206,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

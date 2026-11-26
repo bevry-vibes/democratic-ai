@@ -40,7 +40,7 @@
     "tool_calling": true,
     "reasoning": true,
     "structured_output": true,
-    "context_tokens": 1024000
+    "context_tokens": 1048576
   },
   "footprint": {
     "params_b": null,
@@ -138,17 +138,8 @@
       ],
       "edenai": [
         {
-          "id": "deepinfra/tencent/Hy4-preview",
-          "name": "Hy4 preview (Deep Infra)",
-          "cost": {
-            "input": 0.834,
-            "output": 2.501,
-            "cache_read": 0.042
-          }
-        },
-        {
-          "id": "tencent/hy4-preview",
-          "name": "Hy4 preview (Tencent)",
+          "id": "hy4-preview",
+          "name": "Hy4 preview",
           "cost": {
             "input": 0.834,
             "output": 2.501,
@@ -277,9 +268,9 @@
           "id": "hy4-preview",
           "name": "Hy4 preview",
           "cost": {
-            "input": 0.90078512,
-            "output": 2.70235537,
-            "cache_read": 0.04503926
+            "input": 0.898298,
+            "output": 2.694894,
+            "cache_read": 0.044915
           }
         }
       ],
@@ -341,9 +332,9 @@
     "gated": false
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 10,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -367,6 +358,13 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/hy4-preview",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/tencent/Hy4-preview",
         "weight": 0,
@@ -374,7 +372,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
     {
@@ -393,15 +391,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/tencent/Hy4-preview",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 66.7,
+      "score": 73.3,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -413,11 +411,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 26.7
+          "contribution": 33.3
         },
         {
           "key": "performance",
@@ -502,12 +500,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

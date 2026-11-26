@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-23T14:03:50.234Z",
-  "generated_on": "2026-11-23",
+  "updated_at": "2026-11-26T10:42:42.477Z",
+  "generated_on": "2026-11-26",
   "title": "Democratic AI Scorecard",
   "as_of": "2026-11-14",
-  "models": 271,
-  "openness_scored": 271,
+  "models": 279,
+  "openness_scored": 279,
   "performance_scored": 37,
   "research_scored": 13,
-  "average_overall": 42.5,
-  "overall_scored": 271,
+  "average_overall": 43.9,
+  "overall_scored": 279,
   "note": "Current values only. The scorecard computes openness from release terms and takes performance and research from current task benchmarks. Missing axes stay missing; they are not zero.",
   "applied": [
     {
@@ -16,84 +16,203 @@
       "openness": 60,
       "performance": 90.6,
       "research": null,
-      "overall": 77.9
+      "overall": 81.5
     },
     {
       "id": "glm-5-2",
       "openness": 60,
       "performance": 72.4,
       "research": null,
-      "overall": 69.4
+      "overall": 72.9
     },
     {
       "id": "glm-5-3",
       "openness": 55,
       "performance": 88.2,
       "research": null,
-      "overall": 75
+      "overall": 78.6
     },
     {
       "id": "glm-5-3-flash",
       "openness": 60,
       "performance": 84.3,
       "research": null,
-      "overall": 75
+      "overall": 78.5
     },
     {
       "id": "hy4-flash",
       "openness": 55,
       "performance": null,
       "research": null,
-      "overall": 63.3
+      "overall": 70
     },
     {
       "id": "hy4-preview",
       "openness": 60,
       "performance": null,
       "research": null,
-      "overall": 66.7
+      "overall": 73.3
+    },
+    {
+      "id": "inkling-2-mini",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 73.3
     },
     {
       "id": "inkling-2-small",
       "openness": 60,
       "performance": 82.2,
       "research": 90.2,
-      "overall": 76.4
+      "overall": 79.4
     },
     {
       "id": "kimi-k2-5",
       "openness": 55,
       "performance": null,
       "research": null,
-      "overall": 63.3
+      "overall": 70
     },
     {
       "id": "kimi-k3",
       "openness": 55,
       "performance": 88.3,
       "research": 93.1,
-      "overall": 77.8
+      "overall": 80.8
     },
     {
       "id": "kimi-k3-1-pro",
       "openness": 55,
       "performance": 88.3,
       "research": 92.1,
-      "overall": 77.6
+      "overall": 80.6
     },
     {
       "id": "ling-3-0-flash",
       "openness": 60,
       "performance": 65.5,
       "research": 72.9,
-      "overall": 67.1
+      "overall": 70.1
+    },
+    {
+      "id": "ling-3-0-flash-fin",
+      "openness": 60,
+      "performance": 65.5,
+      "research": null,
+      "overall": 69.6
     },
     {
       "id": "ling-3-0-flash-vl",
       "openness": 60,
       "performance": 64.4,
       "research": null,
-      "overall": 65.6
+      "overall": 69.1
+    },
+    {
+      "id": "mimo-v2-5-pro",
+      "openness": 60,
+      "performance": 61,
+      "research": null,
+      "overall": 67.5
+    },
+    {
+      "id": "minimax-m2-5",
+      "openness": 55,
+      "performance": 67.8,
+      "research": 76.3,
+      "overall": 70.1
+    },
+    {
+      "id": "minimax-m2-7",
+      "openness": 55,
+      "performance": 56.6,
+      "research": null,
+      "overall": 63.7
+    },
+    {
+      "id": "minimax-m3",
+      "openness": 55,
+      "performance": 68.5,
+      "research": 83.5,
+      "overall": 71.4
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "openness": 55,
+      "performance": 68.5,
+      "research": null,
+      "overall": 69.3
+    },
+    {
+      "id": "motif-3",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 73.3
+    },
+    {
+      "id": "qwen3-6-27b",
+      "openness": 60,
+      "performance": 68.5,
+      "research": null,
+      "overall": 71.1
+    },
+    {
+      "id": "qwen3-8-27b",
+      "openness": 60,
+      "performance": 75,
+      "research": null,
+      "overall": 74.1
+    },
+    {
+      "id": "step-5-preview",
+      "openness": 55,
+      "performance": 35.9,
+      "research": null,
+      "overall": 54
+    },
+    {
+      "id": "granite-4-2-8b",
+      "openness": 60,
+      "performance": 40.2,
+      "research": null,
+      "overall": 56
+    },
+    {
+      "id": "qwen3-5-27b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 70
+    },
+    {
+      "id": "qwen3-5-35b-a3b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 70
+    },
+    {
+      "id": "qwen3-6-35b-a3b",
+      "openness": 60,
+      "performance": 63.7,
+      "research": 60.1,
+      "overall": 66
+    },
+    {
+      "id": "qwen3-8-2-4t-a95b",
+      "openness": 55,
+      "performance": 77.2,
+      "research": null,
+      "overall": 71.6
+    },
+    {
+      "id": "longcat-2-5",
+      "openness": 60,
+      "performance": 88.4,
+      "research": 77.7,
+      "overall": 77
     },
     {
       "id": "mimo-v2-5",
@@ -103,67 +222,74 @@
       "overall": 56.9
     },
     {
-      "id": "mimo-v2-5-pro",
+      "id": "ripple-65b-preview",
       "openness": 60,
-      "performance": 61,
+      "performance": null,
       "research": null,
-      "overall": 64
+      "overall": 66.7
     },
     {
-      "id": "minimax-m2-5",
-      "openness": 55,
-      "performance": 67.8,
-      "research": 76.3,
-      "overall": 67.1
-    },
-    {
-      "id": "minimax-m2-7",
-      "openness": 55,
-      "performance": 56.6,
-      "research": null,
-      "overall": 60.2
-    },
-    {
-      "id": "minimax-m3",
-      "openness": 55,
-      "performance": 68.5,
-      "research": 83.5,
-      "overall": 68.4
-    },
-    {
-      "id": "minimax-m3-1-flash",
-      "openness": 55,
-      "performance": 68.5,
-      "research": null,
-      "overall": 65.8
-    },
-    {
-      "id": "qwen3-6-27b",
+      "id": "beam-1-0-501b-a23b",
       "openness": 60,
-      "performance": 68.5,
-      "research": null,
-      "overall": 67.5
+      "performance": 79,
+      "research": 78.7,
+      "overall": 71.9
     },
     {
-      "id": "qwen3-8-27b",
+      "id": "ernie-5-5-flash-preview",
       "openness": 60,
-      "performance": 75,
+      "performance": null,
       "research": null,
-      "overall": 70.6
+      "overall": 63.3
     },
     {
-      "id": "step-5-preview",
+      "id": "lfm3-1-7b",
       "openness": 55,
-      "performance": 35.9,
+      "performance": 43.3,
       "research": null,
-      "overall": 50.4
+      "overall": 52.1
     },
     {
-      "id": "ling-3-0-flash-fin",
+      "id": "ling-3-0-tiny",
       "openness": 60,
-      "performance": 65.5,
+      "performance": 27.7,
       "research": null,
-      "overall": 62.6
+      "overall": 46.6
+    },
+    {
+      "id": "mimo-v2-flash",
+      "openness": 60,
+      "performance": 64.2,
+      "research": 58.3,
+      "overall": 62.9
+    },
+    {
+      "id": "minimax-m2",
+      "openness": 55,
+      "performance": 76.2,
+      "research": 44,
+      "overall": 64.1
+    },
+    {
+      "id": "minimax-m2-1",
+      "openness": 55,
+      "performance": 72.5,
+      "research": 62,
+      "overall": 65.3
+    },
+    {
+      "id": "muse-glimmer-30b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 63.3
+    },
+    {
+      "id": "qwen3-8-flash-next",
+      "openness": 55,
+      "performance": 77.2,
+      "research": null,
+      "overall": 68.1
     },
     {
       "id": "ling-3-0-flash-sante",
@@ -173,18 +299,18 @@
       "overall": 60
     },
     {
-      "id": "longcat-2-5",
-      "openness": 60,
-      "performance": 88.4,
-      "research": 77.7,
-      "overall": 74
-    },
-    {
       "id": "mimo-v2-6-pro-rl",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 60
+    },
+    {
+      "id": "mistral-large-4-1t-a52b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 56.7
     },
     {
       "id": "muse-spark-open-816b-a42b",
@@ -194,39 +320,25 @@
       "overall": 56.7
     },
     {
-      "id": "beam-1-0-501b-a23b",
-      "openness": 60,
-      "performance": 79,
-      "research": 78.7,
-      "overall": 68.9
-    },
-    {
-      "id": "granite-4-2-8b",
-      "openness": 60,
-      "performance": 40.2,
-      "research": null,
-      "overall": 48.9
-    },
-    {
-      "id": "ling-3-0-tiny",
-      "openness": 60,
-      "performance": 27.7,
-      "research": null,
-      "overall": 43
-    },
-    {
-      "id": "motif-3",
+      "id": "daisyrose-27b",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 56.7
     },
     {
-      "id": "muse-glimmer-30b",
+      "id": "ling-2-6-1t",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 56.7
+    },
+    {
+      "id": "minimax-h3",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 53.3
     },
     {
       "id": "nex-n2-6",
@@ -236,32 +348,11 @@
       "overall": 56.7
     },
     {
-      "id": "qwen3-5-27b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 56.7
-    },
-    {
-      "id": "qwen3-5-35b-a3b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 56.7
-    },
-    {
-      "id": "qwen3-6-35b-a3b",
-      "openness": 60,
-      "performance": 63.7,
-      "research": 60.1,
-      "overall": 60
-    },
-    {
-      "id": "qwen3-8-2-4t-a95b",
+      "id": "lfm3-vl-2b",
       "openness": 55,
-      "performance": 77.2,
+      "performance": null,
       "research": null,
-      "overall": 64.6
+      "overall": 50
     },
     {
       "id": "flint",
@@ -271,21 +362,21 @@
       "overall": 50
     },
     {
-      "id": "lfm2-24b-a2b",
-      "openness": 55,
+      "id": "lingsante-3-1-air-vl",
+      "openness": 60,
       "performance": null,
       "research": null,
-      "overall": 46.7
+      "overall": 50
     },
     {
-      "id": "lfm3-1-7b",
-      "openness": 55,
-      "performance": 43.3,
+      "id": "lingsante-3-1-flash",
+      "openness": 60,
+      "performance": null,
       "research": null,
-      "overall": 45.1
+      "overall": 50
     },
     {
-      "id": "ling-2-6-1t",
+      "id": "lingsante-pulse-1-0",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -299,41 +390,6 @@
       "overall": 50
     },
     {
-      "id": "mimo-v2-flash",
-      "openness": 60,
-      "performance": 64.2,
-      "research": 58.3,
-      "overall": 56.9
-    },
-    {
-      "id": "minimax-h3",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 46.7
-    },
-    {
-      "id": "minimax-m2",
-      "openness": 55,
-      "performance": 76.2,
-      "research": 44,
-      "overall": 58.1
-    },
-    {
-      "id": "minimax-m2-1",
-      "openness": 55,
-      "performance": 72.5,
-      "research": 62,
-      "overall": 59.3
-    },
-    {
-      "id": "mistral-large-4-1t-a52b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 46.7
-    },
-    {
       "id": "ornith-1-5-122b",
       "openness": 60,
       "performance": 80.9,
@@ -341,28 +397,105 @@
       "overall": 64.5
     },
     {
-      "id": "qwen3-8-flash-next",
+      "id": "lfm2-24b-a2b",
       "openness": 55,
-      "performance": 77.2,
+      "performance": null,
       "research": null,
-      "overall": 61
+      "overall": 43.3
     },
     {
-      "id": "daisyrose-27b",
+      "id": "lfm2-5-1-2b-instruct",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "lfm2-5-1-2b-thinking",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "lfm2-5-2-6b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "lfm2-5-8b-a1b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "lfm2-8b-a1b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "ling-1t",
+      "openness": 60,
+      "performance": 67.7,
+      "research": null,
+      "overall": 56.6
+    },
+    {
+      "id": "ling-2-6-flash",
+      "openness": 60,
+      "performance": 24.3,
+      "research": null,
+      "overall": 36.1
+    },
+    {
+      "id": "ling-3-2-air",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 46.7
     },
     {
-      "id": "inkling-2-mini",
+      "id": "ling-flash-2-0",
+      "openness": 60,
+      "performance": 58.9,
+      "research": null,
+      "overall": 52.4
+    },
+    {
+      "id": "ling-mini-2-0",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 46.7
     },
     {
-      "id": "ripple-65b-preview",
+      "id": "mimo-v2-6-flash-mopd",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 46.7
+    },
+    {
+      "id": "ring-1t",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 46.7
+    },
+    {
+      "id": "ring-2-6-1t",
+      "openness": 60,
+      "performance": 43.1,
+      "research": null,
+      "overall": 45
+    },
+    {
+      "id": "ring-flash-2-0",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -409,6 +542,13 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "barge-in-detector",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "bert-base-ner",
@@ -537,6 +677,20 @@
       "overall": 36.7
     },
     {
+      "id": "duplex-1-1-2b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "duplex-1-200m",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "ear",
       "openness": 55,
       "performance": null,
@@ -563,6 +717,13 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "egyptian-arabic-tts-research",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "emo",
@@ -675,6 +836,20 @@
       "performance": null,
       "research": null,
       "overall": 36.7
+    },
+    {
+      "id": "ishiki-asr-1-0",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "ishiki-deepfake-0-5",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "julia-1",
@@ -797,10 +972,10 @@
     },
     {
       "id": "lemondecider",
-      "openness": 60,
+      "openness": 50,
       "performance": null,
       "research": null,
-      "overall": 40
+      "overall": 33.3
     },
     {
       "id": "lfm2-1-2b-longevity",
@@ -811,27 +986,6 @@
     },
     {
       "id": "lfm2-2-6b-longevity",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "lfm2-5-1-2b-instruct",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "lfm2-5-1-2b-thinking",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "lfm2-5-2-6b",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -866,13 +1020,6 @@
       "overall": 36.7
     },
     {
-      "id": "lfm2-5-8b-a1b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
       "id": "lfm2-5-audio-1-5b",
       "openness": 55,
       "performance": null,
@@ -888,13 +1035,6 @@
     },
     {
       "id": "lfm2-5-vl-3b-dspark",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "lfm2-8b-a1b",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -922,13 +1062,6 @@
       "overall": 36.7
     },
     {
-      "id": "lfm3-vl-2b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
       "id": "lidstral-arabic",
       "openness": 60,
       "performance": null,
@@ -936,25 +1069,11 @@
       "overall": 40
     },
     {
-      "id": "ling-1t",
-      "openness": 60,
-      "performance": 67.7,
-      "research": null,
-      "overall": 53
-    },
-    {
       "id": "ling-2-5-1t",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 40
-    },
-    {
-      "id": "ling-2-6-flash",
-      "openness": 60,
-      "performance": 24.3,
-      "research": null,
-      "overall": 32.6
     },
     {
       "id": "ling-3-0-flash-dspark",
@@ -986,48 +1105,6 @@
     },
     {
       "id": "ling-3-1-flash-base",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "ling-flash-2-0",
-      "openness": 60,
-      "performance": 58.9,
-      "research": null,
-      "overall": 48.9
-    },
-    {
-      "id": "ling-mini-2-0",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "lingsante-3-1-air-vl",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "lingsante-3-1-flash",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "lingsante-3-1-flash-mxfp4",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "lingsante-pulse-1-0",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -1203,13 +1280,6 @@
     },
     {
       "id": "mimo-v2-6-distill-qwen-9b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mimo-v2-6-flash-mopd",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -1503,28 +1573,7 @@
       "overall": 36.7
     },
     {
-      "id": "ring-1t",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
       "id": "ring-2-5-1t",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "ring-2-6-1t",
-      "openness": 60,
-      "performance": 43.1,
-      "research": null,
-      "overall": 41.5
-    },
-    {
-      "id": "ring-flash-2-0",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -1644,6 +1693,13 @@
     },
     {
       "id": "toxic",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "trelis-voice-isolator",
       "openness": 55,
       "performance": null,
       "research": null,

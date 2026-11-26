@@ -77,6 +77,7 @@
     "providers": [
       "abacus",
       "aiand",
+      "alibaba-cn",
       "ambient",
       "chutes",
       "concentrate",
@@ -101,7 +102,6 @@
       "siliconflow",
       "siliconflow-cn",
       "stackit",
-      "thinkingmachines",
       "venice",
       "vercel"
     ],
@@ -124,6 +124,16 @@
             "input": 0.32,
             "output": 3.2,
             "cache_read": 0.2
+          }
+        }
+      ],
+      "alibaba-cn": [
+        {
+          "id": "qwen3.6-27b",
+          "name": "Qwen3.6 27B",
+          "cost": {
+            "input": 0.449149,
+            "output": 2.694894
           }
         }
       ],
@@ -207,8 +217,8 @@
           "id": "Qwen/Qwen3.6-27B",
           "name": "Qwen3.6 27B",
           "cost": {
-            "input": 0.47,
-            "output": 3.19
+            "input": 0.32,
+            "output": 3.2
           }
         }
       ],
@@ -227,8 +237,9 @@
           "id": "qwen/qwen3.6-27b",
           "name": "Qwen3.6 27B",
           "cost": {
-            "input": 0.6,
-            "output": 3.6
+            "input": 0.25,
+            "output": 2,
+            "cache_read": 0.025
           }
         }
       ],
@@ -267,18 +278,18 @@
           "id": "qwen/qwen3.6-27b",
           "name": "Qwen3.6 27B",
           "cost": {
-            "input": 0.203,
-            "output": 2.24,
-            "cache_read": 0.1015
+            "input": 0.25,
+            "output": 2,
+            "cache_read": 0.025
           }
         },
         {
           "id": "qwen/qwen3.6-27b:thinking",
           "name": "Qwen3.6 27B Thinking",
           "cost": {
-            "input": 0.203,
-            "output": 2.24,
-            "cache_read": 0.1015
+            "input": 0.25,
+            "output": 2,
+            "cache_read": 0.025
           }
         },
         {
@@ -400,24 +411,13 @@
           }
         }
       ],
-      "thinkingmachines": [
-        {
-          "id": "Qwen/Qwen3.6-27B",
-          "name": "Qwen3.6 27B",
-          "cost": {
-            "input": 1.86,
-            "output": 5.595,
-            "cache_read": 0.372
-          }
-        }
-      ],
       "venice": [
         {
           "id": "qwen3-6-27b",
           "name": "Qwen 3.6 27B",
           "cost": {
-            "input": 0.325,
-            "output": 3.25
+            "input": 0.32,
+            "output": 3.2
           }
         }
       ],
@@ -435,9 +435,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 12,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -461,6 +461,20 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/qwen3.6-27b",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "artificial-analysis",
+        "url": "https://artificialanalysis.ai/models/qwen3-6-27b",
+        "weight": 2,
+        "kind": "evaluation",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
         "weight": 0,
@@ -468,7 +482,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
     {
@@ -498,15 +512,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 67.5,
+      "score": 71.1,
       "coverage": 3,
       "weights": {
         "syndication": 15,
@@ -518,11 +532,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 17.6,
-          "contribution": 14.1
+          "contribution": 17.6
         },
         {
           "key": "performance",
@@ -636,12 +650,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

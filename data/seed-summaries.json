@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-11-26",
   "note": "Curated one-line descriptions for seeded roots whose cards do not yield a clean opening sentence.",
   "summaries": {
     "google/madlad400-3b-mt": "MADLAD-400-3B-MT is a multilingual machine translation model based on T5, trained on 1 trillion tokens across more than 450 languages.",
@@ -19,6 +19,15 @@
     "SupersonicLabs/Julia-2-Nano": "The microcontroller build of Julia 2: 15 MB of weights, runs in C, with ESP32-S3 firmware for text decisions.",
     "RadixArk/DaisyRose-27B": "RadixArk's 27B multimodal model for visual analysis, planning, and tool use, built on a Qwen base.",
     "ricursiveAI/Ripple-65B-Preview": "Ricursive AI's 65B dense model with a 1M-token context, pretrained on 12 trillion tokens and tuned for agentic coding.",
-    "Motif-Technologies/Motif-3": "Motif Technologies' MIT-licensed reasoning model for multi-step problem solving and tool use."
+    "Motif-Technologies/Motif-3": "Motif Technologies' MIT-licensed reasoning model for multi-step problem solving and tool use.",
+    "baidu/ERNIE-5.5-Flash-Preview": "Baidu's 280B-parameter (14B active) MoE post-training checkpoint with a 1M-token context, released under Apache-2.0 while ERNIE 5.5 Flash training continues.",
+    "inclusionAI/Ling-3.2-air": "Ant Ling's 124B-parameter (5.5B active) hybrid-linear MoE for document reasoning and workflow automation, MIT-licensed and built on the Ling-3.0-flash-VL architecture.",
+    "Trelis/duplex-1-200m": "Trelis's 200M full-duplex speech-to-speech research model, trained from scratch on 10,700 hours of English conversation with its Mimi-token datasets released.",
+    "Trelis/duplex-1-1.2b": "Trelis's 1.2B full-duplex speech-to-speech research model, trained on the same 10,700-hour English conversation corpus as the 200M checkpoint.",
+    "Trelis/egyptian-arabic-tts-research": "A CC-BY-NC-4.0 VoxCPM2 fine-tune that speaks Cairene Egyptian Arabic, with a synthetic default voice and voice cloning from a short reference.",
+    "Trelis/voice-isolator": "Trelis's gated voice isolator for speech agents and transcription, improved for background-noise removal with less damage to clean speech.",
+    "Trelis/barge-in-detector": "Trelis's gated barge-in detector for voice agents, for deciding when a user interruption should stop the assistant's speech.",
+    "ishiki-labs/ishiki-asr-1.0": "Ishiki Labs's 13.3B English ASR model, built by weight-space programming seven open speech models into one CC-BY-4.0 checkpoint.",
+    "ishiki-labs/ishiki-deepfake-0.5": "Ishiki Labs's MIT-licensed audio deepfake and anti-spoofing detector, with 86.8M and 318M checkpoints built on Wav2Vec2-XLS-R and AASIST."
   }
 }

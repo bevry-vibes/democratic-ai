@@ -66,10 +66,12 @@
     "models_dev": "https://models.dev/models/reflection/beam-1.0-501b-a23b",
     "agent_detect": null,
     "providers": [
+      "baseten",
       "cloudflare-ai-gateway",
       "commandcode",
       "concentrate",
       "edenai",
+      "huggingface",
       "infersia",
       "kenari",
       "kilo",
@@ -87,6 +89,17 @@
       "wandb"
     ],
     "provider_models": {
+      "baseten": [
+        {
+          "id": "reflection/Beam-1.0",
+          "name": "Beam",
+          "cost": {
+            "input": 0.4,
+            "output": 1.2,
+            "cache_read": 0.04
+          }
+        }
+      ],
       "cloudflare-ai-gateway": [
         {
           "id": "reflection-ai/beam-1.0-501b-a23b",
@@ -122,12 +135,22 @@
       ],
       "edenai": [
         {
-          "id": "together_ai/reflection/Beam-1.0-501B-A23B",
-          "name": "Beam 1.0 501B A23B (Together AI)",
+          "id": "beam",
+          "name": "Beam 1.0 501B A23B (beam)",
           "cost": {
-            "input": 0.4,
-            "output": 1.2,
-            "cache_read": 0.04
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0.25
+          }
+        }
+      ],
+      "huggingface": [
+        {
+          "id": "reflection/Beam-1.0-501B-A23B",
+          "name": "Beam 1.0 501B A23B",
+          "cost": {
+            "input": 0.25,
+            "output": 1
           }
         }
       ],
@@ -241,9 +264,9 @@
           "id": "reflection/beam-1.0-501b-a23b",
           "name": "Beam 1.0 501B A23B",
           "cost": {
-            "input": 0.25,
+            "input": 0.3,
             "output": 1,
-            "cache_read": 0.05
+            "cache_read": 0.04
           }
         }
       ],
@@ -302,9 +325,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 5,
-    "points": 5,
-    "band": "moderate",
+    "score": 7,
+    "points": 7,
+    "band": "strong",
     "sources": [
       {
         "id": "models.dev",
@@ -321,6 +344,13 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/beam-1.0-501b-a23b",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
         "weight": 0,
@@ -328,7 +358,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
     {
@@ -374,15 +404,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "4 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 68.9,
+      "score": 71.9,
       "coverage": 4,
       "weights": {
         "syndication": 15,
@@ -394,11 +424,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 50,
+          "score": 70,
           "weight": 15,
           "included": true,
           "effective_weight": 15,
-          "contribution": 7.5
+          "contribution": 10.5
         },
         {
           "key": "performance",
@@ -527,12 +557,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 5,
+      "score": 7,
       "max": 10,
-      "band": "moderate",
+      "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

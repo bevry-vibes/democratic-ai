@@ -73,6 +73,8 @@
     "agent_detect": "https://agent-detect.bevry.me/model/hy4flash",
     "providers": [
       "crossmodel",
+      "deepinfra",
+      "fireworks-ai",
       "huggingface",
       "kenari",
       "kilo",
@@ -83,6 +85,8 @@
       "opencode",
       "opencode-go",
       "openrouter",
+      "tencent-token-plan",
+      "tencent-tokenhub",
       "vercel",
       "vivgrid"
     ],
@@ -99,13 +103,35 @@
           }
         }
       ],
+      "deepinfra": [
+        {
+          "id": "tencent/Hy4-flash",
+          "name": "Hy4 flash",
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "fireworks-ai": [
+        {
+          "id": "accounts/fireworks/models/hy4-flash",
+          "name": "Hy4 flash",
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          }
+        }
+      ],
       "huggingface": [
         {
           "id": "tencent/Hy4-flash",
           "name": "Hy4 flash",
           "cost": {
-            "input": 0.035,
-            "output": 0.1405
+            "input": 0.07,
+            "output": 0.281
           }
         }
       ],
@@ -151,6 +177,15 @@
         }
       ],
       "llmgateway-providers": [
+        {
+          "id": "deepinfra/hy4-flash",
+          "name": "Hy4 Flash (DeepInfra)",
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          }
+        },
         {
           "id": "tencent/hy4-flash",
           "name": "Hy4 Flash (Tencent Cloud)",
@@ -216,6 +251,28 @@
           }
         }
       ],
+      "tencent-token-plan": [
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "cost": {
+            "input": 0.074858,
+            "output": 0.299433,
+            "cache_read": 0.002994
+          }
+        }
+      ],
+      "tencent-tokenhub": [
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          }
+        }
+      ],
       "vercel": [
         {
           "id": "tencent/hy4-flash",
@@ -242,9 +299,9 @@
     "gated": false
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 10,
+    "points": 10,
+    "band": "very-strong",
     "sources": [
       {
         "id": "models.dev",
@@ -268,6 +325,13 @@
         "self": false
       },
       {
+        "id": "llm-stats",
+        "url": "https://llm-stats.com/models/hy4-flash",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
         "id": "hugging-face",
         "url": "https://huggingface.co/tencent/Hy4-flash",
         "weight": 0,
@@ -275,7 +339,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-23"
+    "checked_at": "2026-11-26"
   },
   "builds": [
     {
@@ -349,15 +413,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/tencent/Hy4-flash",
-      "retrieved_at": "2026-11-23"
+      "retrieved_at": "2026-11-26"
     }
   ],
-  "verified_at": "2026-11-23",
-  "updated_at": "2026-11-23",
+  "verified_at": "2026-11-26",
+  "updated_at": "2026-11-26",
   "notes": "6 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 63.3,
+      "score": 70,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -369,11 +433,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 100,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 26.7
+          "contribution": 33.3
         },
         {
           "key": "performance",
@@ -458,12 +522,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 10,
       "max": 10,
-      "band": "strong",
+      "band": "very-strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-23",
+    "as_of": "2026-11-26",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }
