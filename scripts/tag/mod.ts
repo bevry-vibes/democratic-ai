@@ -16,6 +16,7 @@ interface TagRuleFile {
   build_markers: Record<string, string[]>
   relation_markers: Record<string, string[]>
   model_overrides: Record<string, string[]>
+  model_pipeline_exclusions: Record<string, string[]>
   packager_orgs: string[]
 }
 
@@ -195,6 +196,7 @@ function tagItem(item: PullItem, rules: TagRuleFile, orgMap: Map<string, string>
   for (const tag of sourceTags) {
     if (tag.startsWith("pipeline:")) {
       const pipeline = tag.slice("pipeline:".length)
+      if (rules.model_pipeline_exclusions[item.source_id]?.includes(pipeline)) continue
       for (const mapped of rules.pipelines[pipeline] ?? []) {
         tags.add(mapped, 0.9, "source-native", tag)
       }
