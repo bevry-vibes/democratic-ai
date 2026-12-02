@@ -12,7 +12,7 @@ The owner's [Democratic AI list](https://x.com/i/lists/2084302656580034676) has 
 
 ## Bookmark review
 
-The 200 most recently bookmarked posts are cached at `~/.local/share/opencode/files/memory/projects/democratic-ai/x-bookmarks/2026-12-03.json`, outside the repository. Bookmarks are ordered by bookmark time, not tweet date, so the review uses the latest 200 rather than a date cutoff. The cache is local and is not committed.
+The 200 most recently bookmarked posts are cached as `x-bookmarks/2026-12-03.json` in the agent's persistent files workspace, outside the repository. Bookmarks are ordered by bookmark time, not tweet date, so the review uses the latest 200 rather than a date cutoff. The cache is local and is not committed.
 
 The review surfaced open-weight releases from Amazon, Cactus Compute, Sperid Labs, Xiaomi Research, Baidu, Ant Ling, Tencent, Qwen, Ai2, Reflection, Mistral, Trelis, Sahil Mahendrakar, and VelvetVoice. Those with weights and licences are in the catalogue; hosted-only launches stay off it:
 
