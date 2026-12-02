@@ -7,7 +7,7 @@
     "description": "AIs that are for the people, not empire",
     "url": "https://x.com/i/lists/2084302656580034676",
     "owner_id": "49753661",
-    "member_count": 56,
+    "member_count": 59,
     "private": false,
     "created_at": "2026-08-03T15:37:32.000Z",
     "fetched_at": "2026-12-03"
@@ -1450,6 +1450,94 @@
       "x_bio": "AI Lead Researcher @ Docling.ai in Zurich. Vocalist, and Guitarist.",
       "x_followers": 634,
       "notes": "AI lead researcher at Docling, the open-source document-conversion toolkit; added from the X list on 3 December 2026.",
+      "verified_at": "2026-12-03",
+      "hf_followed": false
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "kind": "organization",
+      "roles": [
+        "runtime",
+        "tooling"
+      ],
+      "x": [
+        "ollama"
+      ],
+      "x_url": "https://x.com/ollama",
+      "website": "https://ollama.com/",
+      "hugging_face": null,
+      "github": "ollama/ollama",
+      "domains": [
+        "language",
+        "vision",
+        "speech"
+      ],
+      "contexts": [
+        "on-device",
+        "offline",
+        "sovereign",
+        "privacy"
+      ],
+      "x_bio": "https://ollama.com",
+      "x_followers": 190408,
+      "notes": "Open-source local model runtime; owner-approved for the X list on 3 December 2026.",
+      "verified_at": "2026-12-03",
+      "hf_followed": false
+    },
+    {
+      "id": "modelscope",
+      "name": "ModelScope",
+      "kind": "organization",
+      "roles": [
+        "platform"
+      ],
+      "x": [
+        "ModelScope2022"
+      ],
+      "x_url": "https://x.com/ModelScope2022",
+      "website": "https://modelscope.cn/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling",
+        "language",
+        "vision"
+      ],
+      "contexts": [
+        "sovereign"
+      ],
+      "x_bio": "Driving innovations with open communities. Join our Discord: https://discord.gg/hgKcfgXHAQ",
+      "x_followers": 18662,
+      "notes": "Alibaba's open model hub; owner-vetted for the X list on 3 December 2026. Its timeline is overwhelmingly about open models.",
+      "verified_at": "2026-12-03",
+      "hf_followed": false
+    },
+    {
+      "id": "tencent-hunyuan",
+      "name": "Tencent Hy",
+      "kind": "organization",
+      "roles": [
+        "model-lab"
+      ],
+      "x": [
+        "TencentHunyuan"
+      ],
+      "x_url": "https://x.com/TencentHunyuan",
+      "website": "https://hy.tencent.ai/",
+      "hugging_face": "tencent",
+      "github": null,
+      "domains": [
+        "language",
+        "vision",
+        "speech"
+      ],
+      "contexts": [
+        "sovereign"
+      ],
+      "x_bio": "Tencent's foundation model for text, image, video, and 3D generation.",
+      "x_followers": 61398,
+      "notes": "Tencent's Hy foundation-model lab; open Hy4, Hy-MT3, WeMM, and WePocket releases. Owner-vetted for the X list on 3 December 2026.",
       "verified_at": "2026-12-03",
       "hf_followed": false
     }

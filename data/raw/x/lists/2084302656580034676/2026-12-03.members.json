@@ -945,10 +945,49 @@
       "url": "https://docling.ai/",
       "username": "AsNassar",
       "verified": false
+    },
+    {
+      "created_at": "2023-08-07T04:42:08.000Z",
+      "description": "https://ollama.com",
+      "id": "1688410127378829312",
+      "name": "ollama",
+      "public_metrics": {
+        "followers_count": 190408,
+        "following_count": 742
+      },
+      "url": "https://ollama.com",
+      "username": "ollama",
+      "verified": false
+    },
+    {
+      "created_at": "2024-04-28T08:06:49.000Z",
+      "description": "Driving innovations with open communities. Join our Discord: https://discord.gg/hgKcfgXHAQ",
+      "id": "1784494412913049600",
+      "name": "ModelScope",
+      "public_metrics": {
+        "followers_count": 18662,
+        "following_count": 209
+      },
+      "url": "https://modelscope.cn",
+      "username": "ModelScope2022",
+      "verified": false
+    },
+    {
+      "created_at": "2024-07-10T07:06:45.000Z",
+      "description": "Tencent's foundation model for text, image, video, and 3D generation.",
+      "id": "1810933558703493120",
+      "name": "Tencent Hy",
+      "public_metrics": {
+        "followers_count": 61398,
+        "following_count": 4
+      },
+      "url": "https://hy.tencent.ai",
+      "username": "TencentHunyuan",
+      "verified": false
     }
   ],
   "meta": {
-    "result_count": 56,
+    "result_count": 59,
     "fetched_at": "2026-12-03"
   }
 }
