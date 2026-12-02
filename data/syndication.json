@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26T10:38:36.344Z",
-  "pull_id": "20261126T103133Z",
+  "updated_at": "2026-12-02T18:30:24.036Z",
+  "pull_id": "20261202T182808Z",
   "method": {
     "note": "A count of independent listings and evidence. It is not a quality score, a reciprocity tier, or a measure of weights openness.",
     "weights": {
@@ -32,75 +32,29 @@
     }
   ],
   "counts": {
-    "models": 305,
-    "builds_and_probes_skipped": 455,
-    "average_score": 1.76,
+    "models": 327,
+    "builds_and_probes_skipped": 449,
+    "average_score": 1.16,
     "bands": {
-      "self-only": 219,
-      "weak": 17,
-      "moderate": 12,
-      "emerging": 13,
-      "very-strong": 30,
-      "strong": 14
+      "self-only": 255,
+      "moderate": 19,
+      "emerging": 25,
+      "strong": 24,
+      "weak": 4
     },
     "sources": {
-      "hugging-face": 305,
-      "openrouter": 38,
-      "models.dev": 59,
-      "agent-detect": 40,
-      "llm-stats": 46,
-      "artificial-analysis": 50,
-      "research": 5
+      "hugging-face": 327,
+      "models.dev": 62,
+      "agent-detect": 38,
+      "openrouter": 36,
+      "research": 6
     }
   },
   "models": {
-    "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1017",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/deepseekv4flash",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/deepseek-v4-flash-vision-exp",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
     "deepseek-ai/DeepSeek-V4.1-Flash": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -124,20 +78,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/deepseek-v4.1-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
           "weight": 0,
@@ -145,12 +85,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -174,20 +114,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/deepseek-v4.1-flash-1017",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
           "weight": 0,
@@ -195,12 +121,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.0-flash": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -224,20 +150,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/ling-3.0-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-flash",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash",
           "weight": 0,
@@ -245,55 +157,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ling-3.0-flash-Fin": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/inclusionai/ling-3.0-flash-fin",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/ling30flash",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/ling-3.0-flash-fin",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-fin",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.0-flash-VL": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -317,13 +186,6 @@
           "self": false
         },
         {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-flash-vl",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-VL",
           "weight": 0,
@@ -331,12 +193,48 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/LingSante-3.1-air-VL": {
+      "score": 8,
+      "points": 8,
+      "band": "strong",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/inclusionai/lingsante-3.1-air-vl",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/lingsante31airvl",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "MiniMaxAI/MiniMax-M2.5": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -360,20 +258,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/minimax-m2.5",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/minimax-m2-5",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
           "weight": 0,
@@ -381,12 +265,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "MiniMaxAI/MiniMax-M2.7": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -410,20 +294,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/minimax-m2.7",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/minimax-m2-7",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
           "weight": 0,
@@ -431,12 +301,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "MiniMaxAI/MiniMax-M3": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -460,20 +330,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/minimax-m3",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/minimax-m3",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
           "weight": 0,
@@ -481,12 +337,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "MiniMaxAI/MiniMax-M3.1-Flash": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -510,20 +366,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/minimax-m3.1-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/minimax-m3-1-flash",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
           "weight": 0,
@@ -531,12 +373,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "moonshotai/Kimi-K2.5": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -560,20 +402,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/kimi-k2.5",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/kimi-k2-5",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
           "weight": 0,
@@ -581,12 +409,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "moonshotai/Kimi-K3": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -610,20 +438,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/kimi-k3",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/kimi-k3",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
           "weight": 0,
@@ -631,12 +445,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "moonshotai/Kimi-K3.1-Pro": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -660,20 +474,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/kimi-k3.1-pro",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/kimi-k3-1-pro",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
           "weight": 0,
@@ -681,12 +481,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Motif-Technologies/Motif-3": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -710,13 +510,6 @@
           "self": false
         },
         {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/motif-3",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/Motif-Technologies/Motif-3",
           "weight": 0,
@@ -724,12 +517,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen3.6-27B": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -753,20 +546,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/qwen3.6-27b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/qwen3-6-27b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
           "weight": 0,
@@ -774,12 +553,12 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen3.8-27B": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
+      "score": 8,
+      "points": 8,
+      "band": "strong",
       "sources": [
         {
           "id": "models.dev",
@@ -803,20 +582,6 @@
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/qwen3.8-27b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/qwen3-8-27b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
           "weight": 0,
@@ -824,680 +589,43 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "stepfun-ai/Step-5-Preview": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/stepfun/step-5-preview",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/step5preview",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/stepfun/step-5-preview",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/step-5-preview",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/stepfun-ai/Step-5-Preview",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "tencent/Hy4-flash": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/tencent/hy4-flash",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/hy4flash",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/tencent/hy4-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/hy4-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/tencent/Hy4-flash",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "tencent/Hy4-preview": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/tencent/hy4-preview",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/hy4preview",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/tencent/hy4-preview",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/hy4-preview",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/tencent/Hy4-preview",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "thinkingmachines/Inkling-2-Mini": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/thinkingmachines/inkling-2-mini",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/inkling2mini",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/inkling-2-mini",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/inkling-2-mini",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "thinkingmachines/Inkling-2-Small": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/thinkingmachines/inkling-2-small",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/inkling2small",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/inkling-2-small",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/inkling-2-small",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "XiaomiMiMo/MiMo-V2.5-Pro": {
-      "score": 10,
-      "points": 10,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/xiaomi/mimo-v2.5-pro",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/mimov25pro",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/mimo-v2.5-pro",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/mimo-v2-5-pro",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "zai-org/GLM-5.2": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/zhipuai/glm-5.2",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/glm52",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/z-ai/glm-5.2",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/glm-5.2",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/glm-5-2",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/zai-org/GLM-5.2",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "zai-org/GLM-5.3": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/zhipuai/glm-5.3",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/glm53",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/z-ai/glm-5.3",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/glm-5.3",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/glm-5-3",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/zai-org/GLM-5.3",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "zai-org/GLM-5.3-Flash": {
-      "score": 10,
-      "points": 12,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/zhipuai/glm-5.3-flash",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/glm53flash",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/glm-5.3-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/glm-5-3-flash",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "Qwen/Qwen3.5-27B": {
-      "score": 9,
-      "points": 9,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/alibaba/qwen3.5-27b",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/qwen/qwen3.5-27b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/qwen3.5-27b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/qwen3-5-27b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "Qwen/Qwen3.5-35B-A3B": {
-      "score": 9,
-      "points": 9,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/alibaba/qwen3.5-35b-a3b",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/qwen3.5-35b-a3b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/qwen3-5-35b-a3b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "Qwen/Qwen3.6-35B-A3B": {
-      "score": 9,
-      "points": 9,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/alibaba/qwen3.6-35b-a3b",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/qwen3.6-35b-a3b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/qwen3-6-35b-a3b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "Qwen/Qwen3.8-2.4T-A95B": {
-      "score": 9,
-      "points": 9,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/alibaba/qwen3.8-2.4t-a95b",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/qwen3.8-2.4t-a95b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/qwen3-8-2-4t-a95b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "webAI-Official/granite-4.2-8B": {
-      "score": 9,
-      "points": 9,
-      "band": "very-strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/ibm/granite-4.2-8b",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/granite-4.2-8b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/granite-4-2-8b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/webAI-Official/granite-4.2-8B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "meituan-longcat/LongCat-2.5": {
+    "RadixArk/DaisyRose-27B": {
       "score": 8,
       "points": 8,
       "band": "strong",
       "sources": [
         {
           "id": "models.dev",
-          "url": "https://models.dev/models/meituan/longcat-2.5",
+          "url": "https://models.dev/models/radixark/daisyrose-27b",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
           "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/longcat25",
+          "url": "https://agent-detect.bevry.me/model/daisyrose27b",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/longcat-2.5",
+          "id": "openrouter",
+          "url": "https://openrouter.ai/radixark/daisyrose-27b",
           "weight": 2,
           "kind": "aggregator",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+          "url": "https://huggingface.co/RadixArk/DaisyRose-27B",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "ricursiveAI/Ripple-65B-Preview": {
       "score": 8,
@@ -1533,439 +661,288 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "XiaomiMiMo/MiMo-V2.5": {
+    "stepfun-ai/Step-5-Preview": {
       "score": 8,
       "points": 8,
       "band": "strong",
       "sources": [
         {
           "id": "models.dev",
-          "url": "https://models.dev/models/xiaomi/mimo-v2.5",
+          "url": "https://models.dev/models/stepfun/step-5-preview",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
           "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/mimov25",
+          "url": "https://agent-detect.bevry.me/model/step5preview",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/mimo-v2.5",
+          "id": "openrouter",
+          "url": "https://openrouter.ai/stepfun/step-5-preview",
           "weight": 2,
           "kind": "aggregator",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5",
+          "url": "https://huggingface.co/stepfun-ai/Step-5-Preview",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "baidu/ERNIE-5.5-Flash-Preview": {
-      "score": 7,
-      "points": 7,
+    "tencent/Hy4-flash": {
+      "score": 8,
+      "points": 8,
       "band": "strong",
       "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/tencent/hy4-flash",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
         {
           "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/ernie55flashpreview",
+          "url": "https://agent-detect.bevry.me/model/hy4flash",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
           "id": "openrouter",
-          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/ernie-5.5-flash-preview",
+          "url": "https://openrouter.ai/tencent/hy4-flash",
           "weight": 2,
           "kind": "aggregator",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "url": "https://huggingface.co/tencent/Hy4-flash",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "inclusionAI/Ling-3.0-tiny": {
-      "score": 7,
-      "points": 7,
+    "tencent/Hy4-preview": {
+      "score": 8,
+      "points": 8,
       "band": "strong",
       "sources": [
         {
           "id": "models.dev",
-          "url": "https://models.dev/models/inclusionai/ling-3.0-tiny",
+          "url": "https://models.dev/models/tencent/hy4-preview",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/inclusionai/ling-3.0-tiny",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-3-0-tiny",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.0-tiny",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ling-3.1-flash": {
-      "score": 7,
-      "points": 7,
-      "band": "strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/inclusionai/ling-3.1-flash",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-3-1-flash",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM3-1.7B": {
-      "score": 7,
-      "points": 7,
-      "band": "strong",
-      "sources": [
         {
           "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/lfm317b",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/lfm3-1.7b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm3-1-7b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "meta-models/Muse-Glimmer-30B": {
-      "score": 7,
-      "points": 7,
-      "band": "strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/meta/muse-glimmer-30b",
+          "url": "https://agent-detect.bevry.me/model/hy4preview",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
           "id": "openrouter",
-          "url": "https://openrouter.ai/meta/muse-glimmer-30b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/muse-glimmer-30b",
+          "url": "https://openrouter.ai/tencent/hy4-preview",
           "weight": 2,
           "kind": "aggregator",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+          "url": "https://huggingface.co/tencent/Hy4-preview",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "MiniMaxAI/MiniMax-M2": {
-      "score": 7,
-      "points": 7,
+    "thinkingmachines/Inkling-2-Mini": {
+      "score": 8,
+      "points": 8,
       "band": "strong",
       "sources": [
         {
           "id": "models.dev",
-          "url": "https://models.dev/models/minimax/MiniMax-M2",
+          "url": "https://models.dev/models/thinkingmachines/inkling-2-mini",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/minimax-m2",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/minimax-m2",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "MiniMaxAI/MiniMax-M2.1": {
-      "score": 7,
-      "points": 7,
-      "band": "strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/minimax/MiniMax-M2.1",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/minimax-m2.1",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/minimax-m2-1",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "mistralai/Mistral-Small-24B-Instruct-2501": {
-      "score": 7,
-      "points": 7,
-      "band": "strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/mistral/mistral-small-24b-instruct-2501",
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/inkling2mini",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
           "id": "openrouter",
-          "url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/mistral-small-24b-instruct-2501",
+          "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
           "weight": 2,
           "kind": "aggregator",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "Qwen/Qwen3.8-Flash-Next": {
-      "score": 7,
-      "points": 7,
+    "thinkingmachines/Inkling-2-Small": {
+      "score": 8,
+      "points": 8,
       "band": "strong",
       "sources": [
         {
           "id": "models.dev",
-          "url": "https://models.dev/models/alibaba/qwen3.8-flash-next",
+          "url": "https://models.dev/models/thinkingmachines/inkling-2-small",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/qwen3.8-flash-next",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/qwen3-8-flash-next",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "reflection/Beam-1.0-501B-A23B": {
-      "score": 7,
-      "points": 7,
-      "band": "strong",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/reflection/beam-1.0-501b-a23b",
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/inkling2small",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
           "id": "openrouter",
-          "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/beam-1.0-501b-a23b",
+          "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
           "weight": 2,
           "kind": "aggregator",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "XiaomiMiMo/MiMo-V2-Flash": {
-      "score": 7,
-      "points": 7,
+    "zai-org/GLM-5.3": {
+      "score": 8,
+      "points": 8,
       "band": "strong",
       "sources": [
         {
           "id": "models.dev",
-          "url": "https://models.dev/models/xiaomi/mimo-v2-flash",
+          "url": "https://models.dev/models/zhipuai/glm-5.3",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/mimo-v2-flash",
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/glm53",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/z-ai/glm-5.3",
           "weight": 2,
           "kind": "aggregator",
           "self": false
         },
         {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/mimo-v2-flash",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
           "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash",
+          "url": "https://huggingface.co/zai-org/GLM-5.3",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "zai-org/GLM-5.3-Flash": {
+      "score": 8,
+      "points": 8,
+      "band": "strong",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/zhipuai/glm-5.3-flash",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/glm53flash",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-3.0-flash-Fin": {
+      "score": 6,
+      "points": 6,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/inclusionai/ling-3.0-flash-fin",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/ling30flash",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-Fin",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.0-flash-Sante": {
       "score": 6,
@@ -1994,7 +971,36 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "meituan-longcat/LongCat-2.5": {
+      "score": 6,
+      "points": 6,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/meituan/longcat-2.5",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/longcat25",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "meta-models/Muse-Spark-Open-816B-A42B": {
       "score": 6,
@@ -2023,115 +1029,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
-    },
-    "mistralai/Ministral-3-14B-Instruct-2512": {
-      "score": 6,
-      "points": 6,
-      "band": "moderate",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/mistral/ministral-3-14b-instruct-2512",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/ministral-3-14b-instruct-2512",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "research",
-          "url": "https://arxiv.org/abs/2601.08584",
-          "weight": 1,
-          "kind": "research",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "mistralai/Ministral-3-3B-Instruct-2512": {
-      "score": 6,
-      "points": 6,
-      "band": "moderate",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/mistral/ministral-3-3b-instruct-2512",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/ministral-3-3b-instruct-2512",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "research",
-          "url": "https://arxiv.org/abs/2601.08584",
-          "weight": 1,
-          "kind": "research",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "mistralai/Ministral-3-8B-Instruct-2512": {
-      "score": 6,
-      "points": 6,
-      "band": "moderate",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/mistral/ministral-3-8b-instruct-2512",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/ministral-3-8b-instruct-2512",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "research",
-          "url": "https://arxiv.org/abs/2601.08584",
-          "weight": 1,
-          "kind": "research",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Mistral-Large-4-1T-A52B": {
       "score": 6,
@@ -2160,7 +1058,65 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-V2.5": {
+      "score": 6,
+      "points": 6,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/xiaomi/mimo-v2.5",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/mimov25",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-V2.5-Pro": {
+      "score": 6,
+      "points": 6,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/xiaomi/mimo-v2.5-pro",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/mimov25pro",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2.6-Pro-RL": {
       "score": 6,
@@ -2189,25 +1145,446 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "inclusionAI/Ling-2.6-1T": {
+    "baidu/ERNIE-5.5-Flash-Preview": {
       "score": 5,
       "points": 5,
       "band": "moderate",
       "sources": [
         {
           "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/ling261t",
+          "url": "https://agent-detect.bevry.me/model/ernie55flashpreview",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-2-6-1t",
+          "id": "openrouter",
+          "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview",
           "weight": 2,
-          "kind": "evaluation",
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-3.1-flash": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/inclusionai/ling-3.1-flash",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "meta-models/Muse-Glimmer-30B": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/meta/muse-glimmer-30b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/meta/muse-glimmer-30b",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Mistral-Small-24B-Instruct-2501": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/mistral/mistral-small-24b-instruct-2501",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Qwen/Qwen3.5-27B": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/alibaba/qwen3.5-27b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/qwen/qwen3.5-27b",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Qwen/Qwen3.5-35B-A3B": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/alibaba/qwen3.5-35b-a3b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Qwen/Qwen3.6-35B-A3B": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/alibaba/qwen3.6-35b-a3b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/qwen/qwen3.6-35b-a3b",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Qwen/Qwen3.8-2.4T-A95B": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/alibaba/qwen3.8-2.4t-a95b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/qwen/qwen3.8-2.4t-a95b",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "reflection/Beam-1.0-501B-A23B": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/reflection/beam-1.0-501b-a23b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "webAI-Official/granite-4.2-8B": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/ibm/granite-4.2-8b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/ibm-granite/granite-4.2-8b",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/webAI-Official/granite-4.2-8B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/xiaomi/mimo-v2.6-flash-mopd",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Ministral-3-14B-Instruct-2512": {
+      "score": 4,
+      "points": 4,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/mistral/ministral-3-14b-instruct-2512",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2601.08584",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Ministral-3-3B-Instruct-2512": {
+      "score": 4,
+      "points": 4,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/mistral/ministral-3-3b-instruct-2512",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2601.08584",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Ministral-3-8B-Instruct-2512": {
+      "score": 4,
+      "points": 4,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/mistral/ministral-3-8b-instruct-2512",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2601.08584",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Amazon-FMR/Ergo": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/amazon/ergo-1.0",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Amazon-FMR/Ergo",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-2.6-1T": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/ling261t",
+          "weight": 3,
+          "kind": "registry",
           "self": false
         },
         {
@@ -2218,174 +1595,51 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "MiniMaxAI/MiniMax-H3": {
-      "score": 5,
-      "points": 5,
-      "band": "moderate",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/minimax/MiniMax-H3",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/minimax-h3",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "mistralai/Mistral-Small-3.1-24B-Instruct-2503": {
-      "score": 5,
-      "points": 5,
-      "band": "moderate",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/mistral/mistral-small-3-1-24b-instruct-2503",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/mistral-small-3.1-24b-instruct-2503",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "nex-agi/Nex-N2.6": {
-      "score": 5,
-      "points": 5,
-      "band": "moderate",
-      "sources": [
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/nexn26",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/nex-agi/nex-n2.6",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/nex-agi/Nex-N2.6",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "RadixArk/DaisyRose-27B": {
-      "score": 5,
-      "points": 5,
-      "band": "moderate",
-      "sources": [
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/daisyrose27b",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/radixark/daisyrose-27b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/RadixArk/DaisyRose-27B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM3-VL-2B": {
-      "score": 4,
-      "points": 4,
-      "band": "emerging",
-      "sources": [
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/lfm3-vl-2b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm3-vl-2b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/LingSante-3.1-air-VL": {
+    "inclusionAI/Ling-3.0-tiny": {
       "score": 3,
       "points": 3,
       "band": "emerging",
       "sources": [
         {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/lingsante31airvl",
+          "id": "models.dev",
+          "url": "https://models.dev/models/inclusionai/ling-3.0-tiny",
           "weight": 3,
           "kind": "registry",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.0-tiny",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-3.1-flash-1019": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/inclusionai/ling-3.1-flash-1019",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LingSante-3.1-flash": {
       "score": 3,
@@ -2407,7 +1661,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LingSante-Pulse-1.0": {
       "score": 3,
@@ -2429,7 +1683,117 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2.5-24B-A2B": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/liquid/lfm2.5-24b-a2b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM3-1.7B": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/lfm317b",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "MiniMaxAI/MiniMax-H3": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/minimax/MiniMax-H3",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "MiniMaxAI/MiniMax-M2": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/minimax/MiniMax-M2",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "MiniMaxAI/MiniMax-M2.1": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/minimax/MiniMax-M2.1",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "mistralai/Devstral-2-123B-Instruct-2512": {
       "score": 3,
@@ -2451,29 +1815,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
-    },
-    "mistralai/Mistral-Large-Instruct-2411": {
-      "score": 3,
-      "points": 3,
-      "band": "emerging",
-      "sources": [
-        {
-          "id": "models.dev",
-          "url": "https://models.dev/models/mistral/mistral-large-2411",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Mistral-Large-Instruct-2411",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Mistral-Medium-3.5-128B": {
       "score": 3,
@@ -2495,7 +1837,29 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Mistral-Small-3.1-24B-Instruct-2503": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/mistral/mistral-small-3-1-24b-instruct-2503",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "mistralai/Mistral-Small-4-119B-2603": {
       "score": 3,
@@ -2517,7 +1881,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Mixtral-8x7B-Instruct-v0.1": {
       "score": 3,
@@ -2539,36 +1903,29 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "mistralai/Shieldstral-1.0-3B": {
+    "nex-agi/Nex-N2.6": {
       "score": 3,
       "points": 3,
       "band": "emerging",
       "sources": [
         {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/shieldstral-1.0-3b",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "research",
-          "url": "https://arxiv.org/abs/2607.25857",
-          "weight": 1,
-          "kind": "research",
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/nexn26",
+          "weight": 3,
+          "kind": "registry",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Shieldstral-1.0-3B",
+          "url": "https://huggingface.co/nex-agi/Nex-N2.6",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "ornith-ai/Ornith-1.5-122B": {
       "score": 3,
@@ -2590,7 +1947,29 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "Qwen/Qwen3.8-Flash-Next": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/alibaba/qwen3.8-flash-next",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "RecursiveSI/flint": {
       "score": 3,
@@ -2612,7 +1991,29 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-V2-Flash": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/xiaomi/mimo-v2-flash",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2.6-Flash-RL": {
       "score": 3,
@@ -2634,51 +2035,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ling-1T": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-1t",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-1T",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ling-2.6-flash": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-2-6-flash",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-2.6-flash",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.2-air": {
       "score": 2,
@@ -2686,10 +2043,10 @@
       "band": "weak",
       "sources": [
         {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-3-2-air",
+          "id": "openrouter",
+          "url": "https://openrouter.ai/inclusionai/ling-3.2-air",
           "weight": 2,
-          "kind": "evaluation",
+          "kind": "aggregator",
           "self": false
         },
         {
@@ -2700,293 +2057,29 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "inclusionAI/Ling-flash-2.0": {
-      "score": 2,
-      "points": 2,
+    "inclusionAI/ARGenSeg-8B": {
+      "score": 1,
+      "points": 1,
       "band": "weak",
       "sources": [
         {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-flash-2-0",
-          "weight": 2,
-          "kind": "evaluation",
+          "id": "research",
+          "url": "https://arxiv.org/abs/2510.20803",
+          "weight": 1,
+          "kind": "research",
           "self": false
         },
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-flash-2.0",
+          "url": "https://huggingface.co/inclusionAI/ARGenSeg-8B",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ling-mini-2.0": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ling-mini-2-0",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-mini-2.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ring-1T": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ring-1t",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ring-1T",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ring-2.6-1T": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ring-2-6-1t",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ring-flash-2.0": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/ring-flash-2-0",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ring-flash-2.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM2-24B-A2B": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm2-24b-a2b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2-24B-A2B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM2-8B-A1B": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm2-8b-a1b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2-8B-A1B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM2.5-1.2B-Instruct": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm2-5-1-2b-instruct",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM2.5-1.2B-Thinking": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm2-5-1-2b-thinking",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM2.5-2.6B": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm2-5-2-6b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2.5-2.6B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "LiquidAI/LFM2.5-8B-A1B": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "artificial-analysis",
-          "url": "https://artificialanalysis.ai/models/lfm2-5-8b-a1b",
-          "weight": 2,
-          "kind": "evaluation",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "mistralai/Mistral-Large-3-675B-Instruct-2512": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "llm-stats",
-          "url": "https://llm-stats.com/models/mistral-large-3-675b-instruct-2512-nvfp4",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
-      "score": 2,
-      "points": 2,
-      "band": "weak",
-      "sources": [
-        {
-          "id": "openrouter",
-          "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
-          "weight": 2,
-          "kind": "aggregator",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Devstral-Small-2-24B-Instruct-2512": {
       "score": 1,
@@ -3008,7 +2101,44 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Shieldstral-1.0-3B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2607.25857",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Shieldstral-1.0-3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "allenai/DR-Tulu2-4B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "badtheorylabs/Tinfield-1": {
       "score": 0,
@@ -3023,7 +2153,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "baidu/ERNIE-5.5-Flash-Base": {
       "score": 0,
@@ -3038,7 +2168,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "baidu/Unlimited-OCR": {
       "score": 0,
@@ -3053,7 +2183,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "baidu/Unlimited-OCR-2": {
       "score": 0,
@@ -3068,7 +2198,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "baidu/Unlimited-SVG": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "bosonai/higgs-audio-v2-tokenizer": {
       "score": 0,
@@ -3083,7 +2228,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "bosonai/higgs-tts-3-4b": {
       "score": 0,
@@ -3098,262 +2243,37 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "ConwayResearch/dsv4-flash-0731-vision": {
+    "Cactus-Compute/mirage": {
       "score": 0,
       "points": 0,
       "band": "self-only",
       "sources": [
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/dsv4-flash-0731-vision",
+          "url": "https://huggingface.co/Cactus-Compute/mirage",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "ConwayResearch/husky-flash": {
+    "davanstrien/ocr-decision-0.8b": {
       "score": 0,
       "points": 0,
       "band": "self-only",
       "sources": [
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/husky-flash",
+          "url": "https://huggingface.co/davanstrien/ocr-decision-0.8b",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-27B-1.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-27B-1.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-27B-1.1": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-27B-1.1",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Bark-0.8B-1.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Bark-0.8B-1.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Bark-3.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Bark-3.0-Clean": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Clean",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Bark-3.0-Plus": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Plus",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Bark-3.0-Pro": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Bark-3.0-Pro",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Poodle-4B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Poodle-4B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Saluki-27B-1.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Saluki-27B-1.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Ternary-1.1": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Ternary-1.1",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Woof": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Woof",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Woof-2B-1.1": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Woof-2B-1.1",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Woof-4B-1.1": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Woof-4B-1.1",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/Underdog-Woof-Japanese": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/Underdog-Woof-Japanese",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
-    },
-    "ConwayResearch/woof-1.0-4B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/ConwayResearch/woof-1.0-4B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/align": {
       "score": 0,
@@ -3368,7 +2288,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/clear": {
       "score": 0,
@@ -3383,7 +2303,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/clips": {
       "score": 0,
@@ -3398,7 +2318,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/ear": {
       "score": 0,
@@ -3413,7 +2333,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/emo": {
       "score": 0,
@@ -3428,7 +2348,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/eye": {
       "score": 0,
@@ -3443,7 +2363,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/face": {
       "score": 0,
@@ -3458,7 +2378,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/gist": {
       "score": 0,
@@ -3473,7 +2393,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/moderator": {
       "score": 0,
@@ -3488,7 +2408,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/redact": {
       "score": 0,
@@ -3503,7 +2423,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/schemer": {
       "score": 0,
@@ -3518,7 +2438,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/shapes": {
       "score": 0,
@@ -3533,7 +2453,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/title": {
       "score": 0,
@@ -3548,7 +2468,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/tongue": {
       "score": 0,
@@ -3563,7 +2483,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/toxic": {
       "score": 0,
@@ -3578,7 +2498,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/uhm": {
       "score": 0,
@@ -3593,7 +2513,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/voz": {
       "score": 0,
@@ -3608,7 +2528,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "desert-ant-labs/who": {
       "score": 0,
@@ -3623,7 +2543,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Edge0/Audio8-ASR-Infinite": {
       "score": 0,
@@ -3638,7 +2558,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Edge0/Audio8-TTS-Preview-0.1b": {
       "score": 0,
@@ -3653,7 +2573,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Edge0/Audio8-TTS-Preview-0.6b": {
       "score": 0,
@@ -3668,7 +2588,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Edge0/Audio8-TTS-Realistic-Air": {
       "score": 0,
@@ -3683,7 +2603,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Edge0/Edge0-35B-A3B-preview": {
       "score": 0,
@@ -3698,7 +2618,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Edge0/Edge0-8B-A1B-preview": {
       "score": 0,
@@ -3713,7 +2633,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "facebook/nllb-200-3.3B": {
       "score": 0,
@@ -3728,7 +2648,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "facebook/nllb-200-distilled-1.3B": {
       "score": 0,
@@ -3743,7 +2663,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "facebook/nllb-200-distilled-600M": {
       "score": 0,
@@ -3758,7 +2678,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "facebook/seamless-m4t-v2-large": {
       "score": 0,
@@ -3773,7 +2693,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "FluidInference/ace-step-webgpu-models": {
       "score": 0,
@@ -3788,7 +2708,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "FluidInference/clef-text-0.6b": {
       "score": 0,
@@ -3803,7 +2723,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "FluidInference/clef-vision-0.8b": {
       "score": 0,
@@ -3818,7 +2738,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "FluidInference/fluidaudio-web": {
       "score": 0,
@@ -3833,7 +2753,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "FluidVoice-Labs/fluid-speech-pro": {
       "score": 0,
@@ -3848,7 +2768,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "FunAudioLLM/Qwen-Audio-3.1-Jev": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "google/madlad400-10b-mt": {
       "score": 0,
@@ -3863,7 +2798,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "google/madlad400-3b-mt": {
       "score": 0,
@@ -3878,7 +2813,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Helsinki-NLP/opus-mt-en-id": {
       "score": 0,
@@ -3893,7 +2828,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Helsinki-NLP/opus-mt-id-en": {
       "score": 0,
@@ -3908,7 +2843,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "higurashi-ai/FastDialogueSidon": {
       "score": 0,
@@ -3923,7 +2858,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "higurashi-ai/Haru-4B": {
       "score": 0,
@@ -3938,7 +2873,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Duo-1.0-causal-base": {
       "score": 0,
@@ -3953,7 +2888,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Duo-1.0-distill": {
       "score": 0,
@@ -3968,7 +2903,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Duo-1.2-causal-base": {
       "score": 0,
@@ -3983,7 +2918,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/invoker-render-1.0": {
       "score": 0,
@@ -3998,7 +2933,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LBS-27B": {
       "score": 0,
@@ -4013,7 +2948,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LemonDecider": {
       "score": 0,
@@ -4028,7 +2963,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-1T": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-1T",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-2.5-1T": {
       "score": 0,
@@ -4043,7 +2993,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-2.6-flash": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-2.6-flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.0-flash-dspark": {
       "score": 0,
@@ -4058,7 +3023,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.0-flash-UBTree": {
       "score": 0,
@@ -4073,7 +3038,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.0-tiny-UBTree": {
       "score": 0,
@@ -4088,22 +3053,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
-    },
-    "inclusionAI/Ling-3.1-flash-1019": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ling-3.1-flash-base": {
       "score": 0,
@@ -4118,7 +3068,37 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-flash-2.0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-flash-2.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-mini-2.0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-mini-2.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LLaDA-Image": {
       "score": 0,
@@ -4133,7 +3113,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LLaDA-Image-Turbo": {
       "score": 0,
@@ -4148,7 +3128,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LLaDA-UI": {
       "score": 0,
@@ -4163,7 +3143,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LLaDA2.2-flash": {
       "score": 0,
@@ -4178,7 +3158,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/LLaDA2.2-mini": {
       "score": 0,
@@ -4193,7 +3173,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-3.0-asr-tiny": {
       "score": 0,
@@ -4208,7 +3188,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-3.0-audio-flash": {
       "score": 0,
@@ -4223,7 +3203,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-3.0-audio-tiny": {
       "score": 0,
@@ -4238,7 +3218,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-3.0-tts-0.5B": {
       "score": 0,
@@ -4253,7 +3233,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-3.0-tts-tiny": {
       "score": 0,
@@ -4268,7 +3248,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-flash-omni-2.0": {
       "score": 0,
@@ -4283,7 +3263,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-flash-omni-Preview": {
       "score": 0,
@@ -4298,7 +3278,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-Image-0.1-Design": {
       "score": 0,
@@ -4313,7 +3293,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-Image-0.1-Design-Layer": {
       "score": 0,
@@ -4328,7 +3308,37 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ming-Image-0.2-Design": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ming-Image-0.2-Design-Layer": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-UniAudio-16B-A3B": {
       "score": 0,
@@ -4343,7 +3353,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-UniAudio-16B-A3B-Edit": {
       "score": 0,
@@ -4358,7 +3368,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ming-UniVision-16B-A3B": {
       "score": 0,
@@ -4373,7 +3383,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Realtime-Venus": {
       "score": 0,
@@ -4388,7 +3398,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ring-1T": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ring-1T",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ring-2.5-1T": {
       "score": 0,
@@ -4403,7 +3428,37 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ring-2.6-1T": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ring-flash-2.0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ring-flash-2.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/Ring-mini-2.0": {
       "score": 0,
@@ -4418,7 +3473,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/SingVL_S1_27B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/SingVL_S1_27B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/SingVL_S1_4B": {
       "score": 0,
@@ -4433,22 +3503,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "inclusionAI/UI-Venus-2-9B": {
+    "inclusionAI/Skill-Venus-Embedding-0.6B": {
       "score": 0,
       "points": 0,
       "band": "self-only",
       "sources": [
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/UI-Venus-2-9B",
+          "url": "https://huggingface.co/inclusionAI/Skill-Venus-Embedding-0.6B",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/ZoomGain-4B": {
       "score": 0,
@@ -4463,7 +3533,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/ZoomGain-9B": {
       "score": 0,
@@ -4478,7 +3548,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/ZwZ-2B": {
       "score": 0,
@@ -4493,7 +3563,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/ZwZ2-27B": {
       "score": 0,
@@ -4508,7 +3578,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/ZwZ2-27B-Qwen3.8": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/ZwZ2-4B": {
       "score": 0,
@@ -4523,7 +3608,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inclusionAI/ZwZ2-9B": {
       "score": 0,
@@ -4538,7 +3623,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inworld/sava": {
       "score": 0,
@@ -4553,7 +3638,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "inworld/voice-isolator": {
       "score": 0,
@@ -4568,7 +3653,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "ishiki-labs/ishiki-asr-0.5": {
       "score": 0,
@@ -4583,7 +3668,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "ishiki-labs/ishiki-asr-1.0": {
       "score": 0,
@@ -4598,7 +3683,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "ishiki-labs/ishiki-deepfake-0.5": {
       "score": 0,
@@ -4613,7 +3698,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/d1-2B": {
       "score": 0,
@@ -4628,7 +3713,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/d1-3B": {
       "score": 0,
@@ -4643,7 +3728,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/d1-Omni-2B": {
       "score": 0,
@@ -4658,7 +3743,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/d1-omni-600M": {
       "score": 0,
@@ -4673,7 +3758,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LeapBundles": {
       "score": 0,
@@ -4688,7 +3773,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2-1.2B-Longevity": {
       "score": 0,
@@ -4703,7 +3788,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2-2.6B-Longevity": {
       "score": 0,
@@ -4718,22 +3803,82 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "LiquidAI/LFM2.5-24B-A2B": {
+    "LiquidAI/LFM2-24B-A2B": {
       "score": 0,
       "points": 0,
       "band": "self-only",
       "sources": [
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
+          "url": "https://huggingface.co/LiquidAI/LFM2-24B-A2B",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2-8B-A1B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2-8B-A1B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2.5-1.2B-Instruct": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2.5-1.2B-Thinking": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-1.2B-Thinking",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2.5-2.6B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-2.6B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2.5-24B-A2B-Base": {
       "score": 0,
@@ -4748,7 +3893,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2.5-24B-A2B-DSpark": {
       "score": 0,
@@ -4763,7 +3908,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2.5-350M": {
       "score": 0,
@@ -4778,7 +3923,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2.5-8B-A1B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-8B-A1B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2.5-Audio-1.5B": {
       "score": 0,
@@ -4793,7 +3953,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2.5-VL-3B": {
       "score": 0,
@@ -4808,7 +3968,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM2.5-VL-3B-DSpark": {
       "score": 0,
@@ -4823,7 +3983,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM3-1.7B-Base": {
       "score": 0,
@@ -4838,7 +3998,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM3-Audio-2B": {
       "score": 0,
@@ -4853,7 +4013,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/LFM3-Omni-2B": {
       "score": 0,
@@ -4868,7 +4028,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM3-VL-2B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "LiquidAI/Liquid-Codec": {
       "score": 0,
@@ -4883,7 +4058,262 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/dsv4-flash-0731-vision": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/dsv4-flash-0731-vision",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/husky-flash": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/husky-flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-27B-1.0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-27B-1.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-27B-1.1": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-27B-1.1",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Bark-0.8B-1.0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Bark-0.8B-1.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Bark-3.0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Bark-3.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Bark-3.0-Clean": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Bark-3.0-Clean",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Bark-3.0-Plus": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Bark-3.0-Plus",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Bark-3.0-Pro": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Bark-3.0-Pro",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Poodle-4B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Poodle-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Saluki-27B-1.0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Saluki-27B-1.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Ternary-1.1": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Ternary-1.1",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Woof": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Woof",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Woof-2B-1.1": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Woof-2B-1.1",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Woof-4B-1.1": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Woof-4B-1.1",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Woof-Japanese": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Woof-Japanese",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/woof-1.0-4B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/woof-1.0-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "meituan-longcat/LongCat-Next": {
       "score": 0,
@@ -4898,7 +4328,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "meituan-longcat/LongCat-Video-Avatar-1.6": {
       "score": 0,
@@ -4913,7 +4343,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "meta-models/Muse-Glimmer-30B-assistant": {
       "score": 0,
@@ -4928,7 +4358,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "MiniMaxAI/MiniMax-H3-Image": {
       "score": 0,
@@ -4943,7 +4373,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "MiniMaxAI/MiniMax-H3-Image-PE": {
       "score": 0,
@@ -4958,7 +4388,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "MiniMaxAI/MiniMax-Music3": {
       "score": 0,
@@ -4973,7 +4403,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Leanstral-1.5-119B-A6B": {
       "score": 0,
@@ -4988,7 +4418,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Leanstral-2603": {
       "score": 0,
@@ -5003,7 +4433,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/LIDstral-Arabic": {
       "score": 0,
@@ -5018,7 +4448,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Ministral-3-14B-Reasoning-2512": {
       "score": 0,
@@ -5033,7 +4463,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Ministral-3-3B-Reasoning-2512": {
       "score": 0,
@@ -5048,7 +4478,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Ministral-3-8B-Reasoning-2512": {
       "score": 0,
@@ -5063,7 +4493,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Mistral-7B-Instruct-v0.1": {
       "score": 0,
@@ -5078,7 +4508,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Mistral-7B-Instruct-v0.2": {
       "score": 0,
@@ -5093,7 +4523,52 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Mistral-Large-3-675B-Instruct-2512": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Mistral-Large-Instruct-2411": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Mistral-Large-Instruct-2411",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "mistralai/Mistral-Multimodal-Embed-1B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "mistralai/Timestral-123M": {
       "score": 0,
@@ -5108,7 +4583,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Timestral-209M": {
       "score": 0,
@@ -5123,7 +4598,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Timestral-28M": {
       "score": 0,
@@ -5138,7 +4613,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Timestral-5M": {
       "score": 0,
@@ -5153,7 +4628,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "mistralai/Voxtral-Mini-4B-Realtime-Arabic": {
       "score": 0,
@@ -5168,7 +4643,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/drex-dlm": {
       "score": 0,
@@ -5183,7 +4658,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/drex-max-v1": {
       "score": 0,
@@ -5198,7 +4673,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/drex-v1.5": {
       "score": 0,
@@ -5213,7 +4688,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/drex-v2.0": {
       "score": 0,
@@ -5228,7 +4703,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-27b": {
       "score": 0,
@@ -5243,7 +4718,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-35b": {
       "score": 0,
@@ -5258,7 +4733,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-4b": {
       "score": 0,
@@ -5273,7 +4748,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-9b": {
       "score": 0,
@@ -5288,7 +4763,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-bolt": {
       "score": 0,
@@ -5303,7 +4778,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-clover": {
       "score": 0,
@@ -5318,7 +4793,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-dory": {
       "score": 0,
@@ -5333,7 +4808,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-flint": {
       "score": 0,
@@ -5348,7 +4823,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-lightning": {
       "score": 0,
@@ -5363,7 +4838,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "nace-ai/kapitsa-super": {
       "score": 0,
@@ -5378,22 +4853,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
-    "Qwen/Qwen-Drive-1.0-4B": {
+    "ornith-ai/Ornith-1.5-397B": {
       "score": 0,
       "points": 0,
       "band": "self-only",
       "sources": [
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/Qwen/Qwen-Drive-1.0-4B",
+          "url": "https://huggingface.co/ornith-ai/Ornith-1.5-397B",
           "weight": 0,
           "kind": "host",
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen-Image-2.1": {
       "score": 0,
@@ -5408,7 +4883,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen-Image-2.1-PE-I2I": {
       "score": 0,
@@ -5423,7 +4898,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen-Image-2.1-PE-T2I": {
       "score": 0,
@@ -5438,7 +4913,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen-Image-2.1-Turbo": {
       "score": 0,
@@ -5453,7 +4928,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen2-1.5B-Instruct": {
       "score": 0,
@@ -5468,7 +4943,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen2-VL-2B-Instruct": {
       "score": 0,
@@ -5483,7 +4958,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen3Guard-Stream-0.6B": {
       "score": 0,
@@ -5498,7 +4973,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen3Guard-Stream-4B": {
       "score": 0,
@@ -5513,7 +4988,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Qwen/Qwen3Guard-Stream-8B": {
       "score": 0,
@@ -5528,7 +5003,37 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "reflection/Iris-Content-Guard": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/reflection/Iris-Content-Guard",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "reflection/Iris-Cyber-Probe": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/reflection/Iris-Cyber-Probe",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "Reson8/Rumble-2-Flash": {
       "score": 0,
@@ -5543,7 +5048,52 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "sahilmahendrakar/Earlybird-29M": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/sahilmahendrakar/Earlybird-29M",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "sahilmahendrakar/Paradee-8M-v1.3": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "speridlabs/idol": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/speridlabs/idol",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "SupersonicLabs/Julia-1": {
       "score": 0,
@@ -5558,7 +5108,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "SupersonicLabs/Julia-1.5": {
       "score": 0,
@@ -5573,7 +5123,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "SupersonicLabs/Julia-2": {
       "score": 0,
@@ -5588,7 +5138,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "SupersonicLabs/Julia-2-Flash": {
       "score": 0,
@@ -5603,7 +5153,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "SupersonicLabs/Julia-2-Nano": {
       "score": 0,
@@ -5618,7 +5168,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "SyzygyResearch/Mach-2-Additive-Medium": {
       "score": 0,
@@ -5633,7 +5183,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "SyzygyResearch/Mach-Boom": {
       "score": 0,
@@ -5648,7 +5198,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "tencent/Hy-MT3-30B-A3B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "tencent/Hy4-flash-base": {
       "score": 0,
@@ -5663,7 +5228,52 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "tencent/OmniEVIE-4B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/OmniEVIE-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "tencent/WeMM-Video-35BA3B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/WeMM-Video-35BA3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "tencent/WePocketModel1.0-4B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/WePocketModel1.0-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "thinkingmachines/TML-d24-varloop-research": {
       "score": 0,
@@ -5678,7 +5288,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Trelis/barge-in-detector": {
       "score": 0,
@@ -5693,7 +5303,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Trelis/duplex-0": {
       "score": 0,
@@ -5708,7 +5318,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Trelis/duplex-1-1.2b": {
       "score": 0,
@@ -5723,7 +5333,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Trelis/duplex-1-200m": {
       "score": 0,
@@ -5738,7 +5348,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Trelis/egyptian-arabic-tts-research": {
       "score": 0,
@@ -5753,7 +5363,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "Trelis/tara": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Trelis/tara",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "Trelis/voice-isolator": {
       "score": 0,
@@ -5768,7 +5393,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "webAI-Official/Echo-Air": {
       "score": 0,
@@ -5783,7 +5408,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "webAI-Official/Parakeet-Air": {
       "score": 0,
@@ -5798,7 +5423,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "webAI-Official/TwIL-8B": {
       "score": 0,
@@ -5813,7 +5438,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "webAI-Official/TwIL-LM2": {
       "score": 0,
@@ -5828,7 +5453,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "webAI-Official/TwIL-LM3": {
       "score": 0,
@@ -5843,7 +5468,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "webAI-Official/TwIL-LM3-Pro": {
       "score": 0,
@@ -5858,7 +5483,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Xenova/bert-base-NER": {
       "score": 0,
@@ -5873,7 +5498,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Xenova/clip-vit-base-patch32": {
       "score": 0,
@@ -5888,7 +5513,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Xenova/swin2SR-classical-sr-x2-64": {
       "score": 0,
@@ -5903,7 +5528,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Xenova/trocr-small-handwritten": {
       "score": 0,
@@ -5918,7 +5543,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Xenova/vit-gpt2-image-captioning": {
       "score": 0,
@@ -5933,7 +5558,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Xenova/yolos-tiny": {
       "score": 0,
@@ -5948,7 +5573,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "xiaomi-research/xiaomi-lens-0": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/xiaomi-research/xiaomi-lens-0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-7B-Base": {
       "score": 0,
@@ -5963,7 +5603,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-7B-MTPs": {
       "score": 0,
@@ -5978,7 +5618,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-7B-RL": {
       "score": 0,
@@ -5993,7 +5633,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-7B-RL-0530": {
       "score": 0,
@@ -6008,7 +5648,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-7B-RL-Zero": {
       "score": 0,
@@ -6023,7 +5663,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-7B-SFT": {
       "score": 0,
@@ -6038,7 +5678,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-Audio-7B-Base": {
       "score": 0,
@@ -6053,7 +5693,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-Audio-7B-Instruct": {
       "score": 0,
@@ -6068,7 +5708,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-Audio-Tokenizer": {
       "score": 0,
@@ -6083,7 +5723,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2-Flash-Base": {
       "score": 0,
@@ -6098,7 +5738,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2.5-ASR": {
       "score": 0,
@@ -6113,7 +5753,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2.5-Base": {
       "score": 0,
@@ -6128,7 +5768,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2.5-Pro-Base": {
       "score": 0,
@@ -6143,7 +5783,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B": {
       "score": 0,
@@ -6158,7 +5798,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-V2.6-Pro-MOPD": {
       "score": 0,
@@ -6173,7 +5813,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-VL-7B-RL": {
       "score": 0,
@@ -6188,7 +5828,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-VL-7B-RL-2508": {
       "score": 0,
@@ -6203,7 +5843,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-VL-7B-SFT": {
       "score": 0,
@@ -6218,7 +5858,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "XiaomiMiMo/MiMo-VL-7B-SFT-2508": {
       "score": 0,
@@ -6233,7 +5873,22 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
+    },
+    "YatharthS/VelvetVoice": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/YatharthS/VelvetVoice",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
     },
     "zai-org/GLM-OCR": {
       "score": 0,
@@ -6248,7 +5903,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Zyphra/fusealign": {
       "score": 0,
@@ -6263,7 +5918,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Zyphra/ZAC-1": {
       "score": 0,
@@ -6278,7 +5933,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     },
     "Zyphra/ZONOS3-Mini": {
       "score": 0,
@@ -6293,7 +5948,7 @@
           "self": true
         }
       ],
-      "checked_at": "2026-11-26"
+      "checked_at": "2026-12-02"
     }
   }
 }

@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/ggml-org/llama.cpp/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/ggml-org/llama.cpp/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/ggml-org/llama.cpp/releases.atom"/>
+  <title>Release notes from llama.cpp</title>
+  <updated>2026-12-02T08:22:35Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12931</id>
+    <updated>2026-12-02T08:22:35Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12931"/>
+    <title>b12931: rpc : add SUPPORTS_OP command (#32532)</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;rpc : add SUPPORTS_OP command&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The RPC device used to report every op as supported, so the scheduler&lt;br&gt;
+and llama&#39;s fused-op probes could pick ops the remote backend cannot&lt;br&gt;
+run. One case is flash attention over K/V rows on Vulkan.&lt;/p&gt;
+&lt;p&gt;Add RPC_CMD_SUPPORTS_OP, which takes a serialized graph in the same&lt;br&gt;
+format as GRAPH_COMPUTE and returns one support flag per node.&lt;/p&gt;
+&lt;p&gt;On the client, answers are cached per device under two keys:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;exact: op, op params, types and the ne/nb of the op and its srcs&lt;/li&gt;
+&lt;li&gt;coarse: op, op params and types only, AND-ed over all nodes that&lt;br&gt;
+share it. It answers shapes that were not seen during reserve,&lt;br&gt;
+e.g. a different n_kv or n_tokens at inference.&lt;br&gt;
+Ops not found in either cache are queried one at a time.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Add an optional ggml_backend_dev_graph_preprocess proc address and&lt;br&gt;
+call it from llama_context::graph_reserve(), so the RPC backend sends&lt;br&gt;
+each reserve graph in a single round trip instead of one per node.&lt;/p&gt;
+&lt;p&gt;Testing done:&lt;br&gt;
+&lt;code&gt;test-llama-archs&lt;/code&gt; passes with an RPC server running each of CUDA,&lt;br&gt;
+Vulkan and Metal&lt;/p&gt;
+&lt;p&gt;Co-authored-by: Kevin Hopper &lt;a href=&quot;mailto:no-reply@maestro.press&quot;&gt;no-reply@maestro.press&lt;/a&gt;&lt;br&gt;
+Co-authored-by: ZihaoMu &lt;a href=&quot;mailto:zmu@amd.com&quot;&gt;zmu@amd.com&lt;/a&gt;&lt;br&gt;
+Co-authored-by: Yonghye Kwon &lt;a href=&quot;mailto:developer.0hye@gmail.com&quot;&gt;developer.0hye@gmail.com&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;address review comments&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;remove coarse cache&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;Co-authored-by: Kevin Hopper &lt;a href=&quot;mailto:no-reply@maestro.press&quot;&gt;no-reply@maestro.press&lt;/a&gt;&lt;br&gt;
+Co-authored-by: ZihaoMu &lt;a href=&quot;mailto:zmu@amd.com&quot;&gt;zmu@amd.com&lt;/a&gt;&lt;br&gt;
+Co-authored-by: Yonghye Kwon &lt;a href=&quot;mailto:developer.0hye@gmail.com&quot;&gt;developer.0hye@gmail.com&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>rgerganov</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/271616?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12930</id>
+    <updated>2026-12-02T07:19:34Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12930"/>
+    <title>b12930: vulkan: update topk_moe to handle bias rather than clamp (#32957)</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;vulkan: update topk_moe to handle bias rather than clamp&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;use log1p in topk_moe&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>jeffbolznv</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/8260565?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12929</id>
+    <updated>2026-12-02T18:14:38Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12929"/>
+    <title>b12929</title>
+    <content type="html">&lt;details open=&quot;&quot;&gt;
+&lt;p&gt;CUDA: reject non-contiguous src in XIELU and LEAKY_RELU supports_op (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6699262097&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33383&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/33383/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/33383&quot;&gt;#33383&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;ggml_cuda_op_xielu and ggml_cuda_op_leaky_relu assert a contiguous src0,&lt;br&gt;
+but supports_op accepted strided views and the process aborted instead of&lt;br&gt;
+falling back to another backend.&lt;/p&gt;
+&lt;p&gt;Add test-backend-ops cases with a non-contiguous src for both ops.&lt;/p&gt;
+&lt;p&gt;Fixes &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6649220414&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33200&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/issues/33200/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/issues/33200&quot;&gt;#33200&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Assisted-by: Claude Opus 5.5&lt;/p&gt;
+&lt;/details&gt;
+&lt;p&gt;&lt;strong&gt;Website:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://llama.app&quot; rel=&quot;nofollow&quot;&gt;https://llama.app&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attestations:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/attestations/75348590&quot;&gt;https://github.com/ggml-org/llama.cpp/attestations/75348590&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;macOS/iOS:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-macos-arm64.tar.gz&quot;&gt;macOS Apple Silicon (arm64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon (arm64, KleidiAI enabled) &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23780/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-macos-x64.tar.gz&quot;&gt;macOS Intel (x64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-xcframework.zip&quot;&gt;iOS XCFramework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Linux:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-x64.tar.gz&quot;&gt;Ubuntu x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-s390x.tar.gz&quot;&gt;Ubuntu 24.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-26.04-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-zdnn-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (zDNN)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-vulkan-x64.tar.gz&quot;&gt;Ubuntu x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-vulkan-arm64.tar.gz&quot;&gt;Ubuntu arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/cudart-llama-b12929-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;CUDA 12.8 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/cudart-llama-b12929-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/cudart-llama-b12929-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-rocm-10.0-x64.tar.gz&quot;&gt;Ubuntu x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-openvino-2026.5-x64.tar.gz&quot;&gt;Ubuntu x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-sycl-fp32-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP32)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-ubuntu-sycl-fp16-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP16)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-linux-arm64-snapdragon.tar.gz&quot;&gt;Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Android:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-android-arm64.tar.gz&quot;&gt;Android arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-android-arm64-snapdragon.tar.gz&quot;&gt;Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-cpu-x64.zip&quot;&gt;Windows x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-cpu-arm64.zip&quot;&gt;Windows arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-opencl-adreno-arm64.zip&quot;&gt;Windows arm64 (OpenCL Adreno)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-cuda-12.4-x64.zip&quot;&gt;Windows x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/cudart-llama-bin-win-cuda-12.4-x64.zip&quot;&gt;CUDA 12.4 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-cuda-13.5-x64.zip&quot;&gt;Windows x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/cudart-llama-bin-win-cuda-13.5-x64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-cuda-13.5-arm64.zip&quot;&gt;Windows arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/cudart-llama-bin-win-cuda-13.5-arm64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-vulkan-x64.zip&quot;&gt;Windows x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-vulkan-arm64.zip&quot;&gt;Windows arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-openvino-2026.5-x64.zip&quot;&gt;Windows x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-sycl-x64.zip&quot;&gt;Windows x64 (SYCL)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-bin-win-rocm-10.0-x64.zip&quot;&gt;Windows x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;openEuler:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23705&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23705/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;openEuler x86 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler x86 (910b, ACL Graph)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (910b, ACL Graph)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;UI:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12929/llama-b12929-ui.tar.gz&quot;&gt;UI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12928</id>
+    <updated>2026-12-02T17:52:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12928"/>
+    <title>b12928</title>
+    <content type="html">&lt;details open=&quot;&quot;&gt;
+&lt;p&gt;CUDA: do not use &lt;strong&gt;restrict&lt;/strong&gt; in FA vec helpers with PDL (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6699377022&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33384&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/33384/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/33384&quot;&gt;#33384&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;ggml_cuda_memcpy_1 and the vec FA dot product / dequantize helpers take&lt;br&gt;
+&lt;strong&gt;restrict&lt;/strong&gt; pointers. Once inlined, nvcc emits the Q loads of&lt;br&gt;
+flash_attn_ext_vec as read-only (ld.global.nc) loads and hoists them&lt;br&gt;
+above ggml_cuda_pdl_sync() (griddepcontrol.wait). With PDL the vec&lt;br&gt;
+kernel calls ggml_cuda_pdl_lc() at its start, so it can then read Q&lt;br&gt;
+before the producing kernel has finished.&lt;/p&gt;
+&lt;p&gt;On GB10 this shows up as a Gemma-4 MTP draft acceptance drop with an&lt;br&gt;
+F8_E4M3 KV cache (single-token draft decode uses the F8 vec kernel),&lt;br&gt;
+fixed by GGML_CUDA_PDL=0 or by not launching the vec kernel with PDL.&lt;/p&gt;
+&lt;p&gt;Use GGML_CUDA_RESTRICT for these helpers, as was done for the kernel&lt;br&gt;
+pointers in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;4572887726&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/24030&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/24030/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/24030&quot;&gt;#24030&lt;/a&gt;. No vec instance loads global memory before the&lt;br&gt;
+dependency wait any more.&lt;/p&gt;
+&lt;p&gt;Fixes &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6628578546&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33126&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/issues/33126/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/issues/33126&quot;&gt;#33126&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Assisted-by: Claude Opus 5.5&lt;/p&gt;
+&lt;/details&gt;
+&lt;p&gt;&lt;strong&gt;Website:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://llama.app&quot; rel=&quot;nofollow&quot;&gt;https://llama.app&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attestations:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/attestations/75342577&quot;&gt;https://github.com/ggml-org/llama.cpp/attestations/75342577&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;macOS/iOS:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-macos-arm64.tar.gz&quot;&gt;macOS Apple Silicon (arm64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon (arm64, KleidiAI enabled) &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23780/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-macos-x64.tar.gz&quot;&gt;macOS Intel (x64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-xcframework.zip&quot;&gt;iOS XCFramework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Linux:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-x64.tar.gz&quot;&gt;Ubuntu x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-s390x.tar.gz&quot;&gt;Ubuntu 24.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-26.04-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-zdnn-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (zDNN)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-vulkan-x64.tar.gz&quot;&gt;Ubuntu x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-vulkan-arm64.tar.gz&quot;&gt;Ubuntu arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/cudart-llama-b12928-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;CUDA 12.8 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/cudart-llama-b12928-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/cudart-llama-b12928-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-rocm-10.0-x64.tar.gz&quot;&gt;Ubuntu x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-openvino-2026.5-x64.tar.gz&quot;&gt;Ubuntu x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-sycl-fp32-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP32)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-ubuntu-sycl-fp16-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP16)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-linux-arm64-snapdragon.tar.gz&quot;&gt;Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Android:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-android-arm64.tar.gz&quot;&gt;Android arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-android-arm64-snapdragon.tar.gz&quot;&gt;Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-cpu-x64.zip&quot;&gt;Windows x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-cpu-arm64.zip&quot;&gt;Windows arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-opencl-adreno-arm64.zip&quot;&gt;Windows arm64 (OpenCL Adreno)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-cuda-12.4-x64.zip&quot;&gt;Windows x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/cudart-llama-bin-win-cuda-12.4-x64.zip&quot;&gt;CUDA 12.4 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-cuda-13.5-x64.zip&quot;&gt;Windows x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/cudart-llama-bin-win-cuda-13.5-x64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-cuda-13.5-arm64.zip&quot;&gt;Windows arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/cudart-llama-bin-win-cuda-13.5-arm64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-vulkan-x64.zip&quot;&gt;Windows x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-vulkan-arm64.zip&quot;&gt;Windows arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-openvino-2026.5-x64.zip&quot;&gt;Windows x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-sycl-x64.zip&quot;&gt;Windows x64 (SYCL)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-bin-win-rocm-10.0-x64.zip&quot;&gt;Windows x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;openEuler:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23705&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23705/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;openEuler x86 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler x86 (910b, ACL Graph)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (910b, ACL Graph)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;UI:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12928/llama-b12928-ui.tar.gz&quot;&gt;UI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12927</id>
+    <updated>2026-12-02T14:11:25Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12927"/>
+    <title>b12927</title>
+    <content type="html">&lt;details open=&quot;&quot;&gt;
+&lt;p&gt;CUDA: fix grid-stride loop step in k_get_rows (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6630951712&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33140&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/33140/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/33140&quot;&gt;#33140&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2*(blockIdx.y&lt;em&gt;blockDim.x + threadIdx.x)), so the loop stride must be 2&lt;/em&gt;gridDim.y&lt;em&gt;blockDim.x instead of gridDim.y&lt;/em&gt;blockDim.x to avoid redundant iterations and overlapping writes when ne00 &amp;gt; 256.&lt;/p&gt;
+&lt;/details&gt;
+&lt;p&gt;&lt;strong&gt;Website:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://llama.app&quot; rel=&quot;nofollow&quot;&gt;https://llama.app&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attestations:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/attestations/75239852&quot;&gt;https://github.com/ggml-org/llama.cpp/attestations/75239852&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;macOS/iOS:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-macos-arm64.tar.gz&quot;&gt;macOS Apple Silicon (arm64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon (arm64, KleidiAI enabled) &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23780/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-macos-x64.tar.gz&quot;&gt;macOS Intel (x64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-xcframework.zip&quot;&gt;iOS XCFramework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Linux:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-x64.tar.gz&quot;&gt;Ubuntu x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-s390x.tar.gz&quot;&gt;Ubuntu 24.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-26.04-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-zdnn-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (zDNN)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-vulkan-x64.tar.gz&quot;&gt;Ubuntu x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-vulkan-arm64.tar.gz&quot;&gt;Ubuntu arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/cudart-llama-b12927-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;CUDA 12.8 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/cudart-llama-b12927-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/cudart-llama-b12927-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-rocm-10.0-x64.tar.gz&quot;&gt;Ubuntu x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-openvino-2026.4.1-x64.tar.gz&quot;&gt;Ubuntu x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-sycl-fp32-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP32)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-ubuntu-sycl-fp16-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP16)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-linux-arm64-snapdragon.tar.gz&quot;&gt;Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Android:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-android-arm64.tar.gz&quot;&gt;Android arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-android-arm64-snapdragon.tar.gz&quot;&gt;Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-cpu-x64.zip&quot;&gt;Windows x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-cpu-arm64.zip&quot;&gt;Windows arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-opencl-adreno-arm64.zip&quot;&gt;Windows arm64 (OpenCL Adreno)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-cuda-12.4-x64.zip&quot;&gt;Windows x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/cudart-llama-bin-win-cuda-12.4-x64.zip&quot;&gt;CUDA 12.4 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-cuda-13.5-x64.zip&quot;&gt;Windows x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/cudart-llama-bin-win-cuda-13.5-x64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-cuda-13.5-arm64.zip&quot;&gt;Windows arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/cudart-llama-bin-win-cuda-13.5-arm64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-vulkan-x64.zip&quot;&gt;Windows x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-vulkan-arm64.zip&quot;&gt;Windows arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-openvino-2026.4.1-x64.zip&quot;&gt;Windows x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-sycl-x64.zip&quot;&gt;Windows x64 (SYCL)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-bin-win-rocm-10.0-x64.zip&quot;&gt;Windows x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;openEuler:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23705&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23705/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;openEuler x86 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler x86 (910b, ACL Graph)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (910b, ACL Graph)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;UI:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12927/llama-b12927-ui.tar.gz&quot;&gt;UI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12926</id>
+    <updated>2026-12-02T13:25:51Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12926"/>
+    <title>b12926</title>
+    <content type="html">&lt;details open=&quot;&quot;&gt;
+&lt;p&gt;server : avoid re-verifying tokens on checkpoint replay at temp 0 (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6696722191&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33373&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/33373/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/33373&quot;&gt;#33373&lt;/a&gt;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;server : re-accept replayed draft tokens at temp 0 (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;4468669809&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/23268&quot; data-hovercard-type=&quot;issue&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/issues/23268/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/issues/23268&quot;&gt;#23268&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Assisted-by: Claude Opus 5.5&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Update tools/server/server-context.cpp&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;cont : remove comment&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;p&gt;Co-authored-by: Ruixiang Wang &lt;a href=&quot;mailto:wangruixiang07@outlook.com&quot;&gt;wangruixiang07@outlook.com&lt;/a&gt;&lt;br&gt;
+Co-authored-by: Georgi Gerganov &lt;a href=&quot;mailto:ggerganov@gmail.com&quot;&gt;ggerganov@gmail.com&lt;/a&gt;&lt;/p&gt;
+&lt;/details&gt;
+&lt;p&gt;&lt;strong&gt;Website:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://llama.app&quot; rel=&quot;nofollow&quot;&gt;https://llama.app&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attestations:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/attestations/75219357&quot;&gt;https://github.com/ggml-org/llama.cpp/attestations/75219357&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;macOS/iOS:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-macos-arm64.tar.gz&quot;&gt;macOS Apple Silicon (arm64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon (arm64, KleidiAI enabled) &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23780/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-macos-x64.tar.gz&quot;&gt;macOS Intel (x64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-xcframework.zip&quot;&gt;iOS XCFramework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Linux:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-x64.tar.gz&quot;&gt;Ubuntu x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-s390x.tar.gz&quot;&gt;Ubuntu 24.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-26.04-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-zdnn-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (zDNN)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-vulkan-x64.tar.gz&quot;&gt;Ubuntu x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-vulkan-arm64.tar.gz&quot;&gt;Ubuntu arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/cudart-llama-b12926-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;CUDA 12.8 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/cudart-llama-b12926-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/cudart-llama-b12926-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-rocm-10.0-x64.tar.gz&quot;&gt;Ubuntu x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-openvino-2026.4.1-x64.tar.gz&quot;&gt;Ubuntu x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-sycl-fp32-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP32)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-ubuntu-sycl-fp16-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP16)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-linux-arm64-snapdragon.tar.gz&quot;&gt;Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Android:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-android-arm64.tar.gz&quot;&gt;Android arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-android-arm64-snapdragon.tar.gz&quot;&gt;Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-cpu-x64.zip&quot;&gt;Windows x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-cpu-arm64.zip&quot;&gt;Windows arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-opencl-adreno-arm64.zip&quot;&gt;Windows arm64 (OpenCL Adreno)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-cuda-12.4-x64.zip&quot;&gt;Windows x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/cudart-llama-bin-win-cuda-12.4-x64.zip&quot;&gt;CUDA 12.4 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-cuda-13.5-x64.zip&quot;&gt;Windows x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/cudart-llama-bin-win-cuda-13.5-x64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-cuda-13.5-arm64.zip&quot;&gt;Windows arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/cudart-llama-bin-win-cuda-13.5-arm64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-vulkan-x64.zip&quot;&gt;Windows x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-vulkan-arm64.zip&quot;&gt;Windows arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-openvino-2026.4.1-x64.zip&quot;&gt;Windows x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-sycl-x64.zip&quot;&gt;Windows x64 (SYCL)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-bin-win-rocm-10.0-x64.zip&quot;&gt;Windows x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;openEuler:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23705&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23705/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;openEuler x86 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler x86 (910b, ACL Graph)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (910b, ACL Graph)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;UI:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12926/llama-b12926-ui.tar.gz&quot;&gt;UI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12925</id>
+    <updated>2026-12-02T12:47:54Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12925"/>
+    <title>b12925</title>
+    <content type="html">&lt;details open=&quot;&quot;&gt;
+&lt;p&gt;hexagon : fix F8_E4M3 INF scale handling in matmul epilogue (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6733947902&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33497&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/33497/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/33497&quot;&gt;#33497&lt;/a&gt;)&lt;/p&gt;
+&lt;p&gt;Move F8_E4M3 HMX-FP16 scaling from weight dequant to the F32 epilogue,&lt;br&gt;
+add hvx_vec_mul_f32_f32_ieee for pre-v79 to properly handle INF in scales.&lt;br&gt;
+Also move shared qf32 vector helpers into hvx-base.h.&lt;/p&gt;
+&lt;/details&gt;
+&lt;p&gt;&lt;strong&gt;Website:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://llama.app&quot; rel=&quot;nofollow&quot;&gt;https://llama.app&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attestations:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/attestations/75203448&quot;&gt;https://github.com/ggml-org/llama.cpp/attestations/75203448&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;macOS/iOS:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-macos-arm64.tar.gz&quot;&gt;macOS Apple Silicon (arm64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon (arm64, KleidiAI enabled) &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23780/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-macos-x64.tar.gz&quot;&gt;macOS Intel (x64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-xcframework.zip&quot;&gt;iOS XCFramework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Linux:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-x64.tar.gz&quot;&gt;Ubuntu x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-s390x.tar.gz&quot;&gt;Ubuntu 24.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-26.04-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-zdnn-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (zDNN)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-vulkan-x64.tar.gz&quot;&gt;Ubuntu x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-vulkan-arm64.tar.gz&quot;&gt;Ubuntu arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/cudart-llama-b12925-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;CUDA 12.8 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/cudart-llama-b12925-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/cudart-llama-b12925-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-rocm-10.0-x64.tar.gz&quot;&gt;Ubuntu x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-openvino-2026.4.1-x64.tar.gz&quot;&gt;Ubuntu x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-sycl-fp32-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP32)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-ubuntu-sycl-fp16-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP16)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-linux-arm64-snapdragon.tar.gz&quot;&gt;Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Android:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-android-arm64.tar.gz&quot;&gt;Android arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-android-arm64-snapdragon.tar.gz&quot;&gt;Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-cpu-x64.zip&quot;&gt;Windows x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-cpu-arm64.zip&quot;&gt;Windows arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-opencl-adreno-arm64.zip&quot;&gt;Windows arm64 (OpenCL Adreno)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-cuda-12.4-x64.zip&quot;&gt;Windows x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/cudart-llama-bin-win-cuda-12.4-x64.zip&quot;&gt;CUDA 12.4 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-cuda-13.5-x64.zip&quot;&gt;Windows x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/cudart-llama-bin-win-cuda-13.5-x64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-cuda-13.5-arm64.zip&quot;&gt;Windows arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/cudart-llama-bin-win-cuda-13.5-arm64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-vulkan-x64.zip&quot;&gt;Windows x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-vulkan-arm64.zip&quot;&gt;Windows arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-openvino-2026.4.1-x64.zip&quot;&gt;Windows x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-sycl-x64.zip&quot;&gt;Windows x64 (SYCL)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-bin-win-rocm-10.0-x64.zip&quot;&gt;Windows x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;openEuler:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23705&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23705/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;openEuler x86 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler x86 (910b, ACL Graph)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (910b, ACL Graph)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;UI:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12925/llama-b12925-ui.tar.gz&quot;&gt;UI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12924</id>
+    <updated>2026-12-02T11:52:18Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12924"/>
+    <title>b12924</title>
+    <content type="html">&lt;details open=&quot;&quot;&gt;
+&lt;p&gt;sycl: extend K-type validation to V-types for flash attention (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6521571407&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/32703&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/32703/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/32703&quot;&gt;#32703&lt;/a&gt;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;sycl: extend K-type validation to V-types for flash attention&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Same fix as the one done for CUDA in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;4629778525&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/24403&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/24403/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/24403&quot;&gt;#24403&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Assisted-by: Claude Opus 5.5&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;sycl: moved KV-type support check before MKL path.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/details&gt;
+&lt;p&gt;&lt;strong&gt;Website:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://llama.app&quot; rel=&quot;nofollow&quot;&gt;https://llama.app&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attestations:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/attestations/75179337&quot;&gt;https://github.com/ggml-org/llama.cpp/attestations/75179337&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;macOS/iOS:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-macos-arm64.tar.gz&quot;&gt;macOS Apple Silicon (arm64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon (arm64, KleidiAI enabled) &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23780/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-macos-x64.tar.gz&quot;&gt;macOS Intel (x64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-xcframework.zip&quot;&gt;iOS XCFramework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Linux:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-x64.tar.gz&quot;&gt;Ubuntu x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-s390x.tar.gz&quot;&gt;Ubuntu 24.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-26.04-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-zdnn-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (zDNN)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-vulkan-x64.tar.gz&quot;&gt;Ubuntu x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-vulkan-arm64.tar.gz&quot;&gt;Ubuntu arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/cudart-llama-b12924-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;CUDA 12.8 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/cudart-llama-b12924-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/cudart-llama-b12924-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-rocm-10.0-x64.tar.gz&quot;&gt;Ubuntu x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-openvino-2026.4.1-x64.tar.gz&quot;&gt;Ubuntu x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-sycl-fp32-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP32)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-ubuntu-sycl-fp16-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP16)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-linux-arm64-snapdragon.tar.gz&quot;&gt;Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Android:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-android-arm64.tar.gz&quot;&gt;Android arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-android-arm64-snapdragon.tar.gz&quot;&gt;Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-cpu-x64.zip&quot;&gt;Windows x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-cpu-arm64.zip&quot;&gt;Windows arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-opencl-adreno-arm64.zip&quot;&gt;Windows arm64 (OpenCL Adreno)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-cuda-12.4-x64.zip&quot;&gt;Windows x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/cudart-llama-bin-win-cuda-12.4-x64.zip&quot;&gt;CUDA 12.4 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-cuda-13.5-x64.zip&quot;&gt;Windows x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/cudart-llama-bin-win-cuda-13.5-x64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-cuda-13.5-arm64.zip&quot;&gt;Windows arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/cudart-llama-bin-win-cuda-13.5-arm64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-vulkan-x64.zip&quot;&gt;Windows x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-vulkan-arm64.zip&quot;&gt;Windows arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-openvino-2026.4.1-x64.zip&quot;&gt;Windows x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-sycl-x64.zip&quot;&gt;Windows x64 (SYCL)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-bin-win-rocm-10.0-x64.zip&quot;&gt;Windows x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;openEuler:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23705&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23705/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;openEuler x86 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler x86 (910b, ACL Graph)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (910b, ACL Graph)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;UI:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12924/llama-b12924-ui.tar.gz&quot;&gt;UI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12923</id>
+    <updated>2026-12-02T11:14:35Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12923"/>
+    <title>b12923</title>
+    <content type="html">&lt;details open=&quot;&quot;&gt;
+&lt;p&gt;app : set distinct PDB_NAME for llama-app (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6637294493&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/33156&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/33156/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/33156&quot;&gt;#33156&lt;/a&gt;)&lt;/p&gt;
+&lt;h2&gt;Overview&lt;/h2&gt;
+
+&lt;p&gt;On Windows shared builds (&lt;code&gt;BUILD_SHARED_LIBS=ON&lt;/code&gt; and &lt;code&gt;LLAMA_BUILD_APP=ON&lt;/code&gt;),&lt;br&gt;
+both &lt;code&gt;llama&lt;/code&gt; (&lt;code&gt;llama.dll&lt;/code&gt;) and &lt;code&gt;llama-app&lt;/code&gt; (&lt;code&gt;OUTPUT_NAME llama&lt;/code&gt;, producing&lt;br&gt;
+&lt;code&gt;llama.exe&lt;/code&gt;) write to &lt;code&gt;CMAKE_RUNTIME_OUTPUT_DIRECTORY&lt;/code&gt; (&lt;code&gt;bin/&amp;lt;Config&amp;gt;&lt;/code&gt;) with&lt;br&gt;
+the default linker PDB name &lt;code&gt;llama.pdb&lt;/code&gt;. When &lt;code&gt;llama.exe&lt;/code&gt; links after&lt;br&gt;
+&lt;code&gt;llama.dll&lt;/code&gt;, MSVC &lt;code&gt;link.exe&lt;/code&gt; updates &lt;code&gt;llama.pdb&lt;/code&gt; in place (bumping its PDB&lt;br&gt;
+age from 1 to 2 and overwriting &lt;code&gt;llama.dll&lt;/code&gt;&#39;s DBI/symbol streams), which&lt;br&gt;
+breaks symbol loading when debugging &lt;code&gt;llama.dll&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;Set &lt;code&gt;PDB_NAME ${TARGET}&lt;/code&gt; on &lt;code&gt;llama-app&lt;/code&gt; so &lt;code&gt;llama.exe&lt;/code&gt; emits &lt;code&gt;llama-app.pdb&lt;/code&gt;&lt;br&gt;
+while &lt;code&gt;llama.dll&lt;/code&gt; keeps &lt;code&gt;llama.pdb&lt;/code&gt;.&lt;/p&gt;
+&lt;h2&gt;Additional information&lt;/h2&gt;
+
+&lt;p&gt;Refs &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;4472496395&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/ggml-org/llama.cpp/issues/23296&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23296/hovercard&quot; href=&quot;https://github.com/ggml-org/llama.cpp/pull/23296&quot;&gt;#23296&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Validation on Windows x64 (VS 2022, MSVC 19.40):&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;cmake -S . -B build-pdb-check -G &quot;Visual Studio 17 2022&quot; -A x64 -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_OPENSSL=OFF&lt;/code&gt; (passed)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;cmake --build build-pdb-check --config Debug --target llama llama-app -j&lt;/code&gt; (passed)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;dumpbin /headers&lt;/code&gt; on &lt;code&gt;llama.dll&lt;/code&gt; and &lt;code&gt;llama.exe&lt;/code&gt; confirmed distinct RSDS GUIDs at age 1 (&lt;code&gt;llama.pdb&lt;/code&gt; and &lt;code&gt;llama-app.pdb&lt;/code&gt;), and &lt;code&gt;llama.exe --version&lt;/code&gt; passed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Requirements&lt;/h2&gt;
+
+&lt;ul&gt;
+&lt;li&gt;I have read and agree with the &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/CONTRIBUTING.md&quot;&gt;contributing guidelines&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;AI usage disclosure:  YES - used GitHub Copilot to inspect the PDB collision and update &lt;code&gt;app/CMakeLists.txt&lt;/code&gt; (please review and edit in your own words before submitting)&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Assisted-by: GitHub Copilot&lt;/p&gt;
+&lt;/details&gt;
+&lt;p&gt;&lt;strong&gt;Website:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://llama.app&quot; rel=&quot;nofollow&quot;&gt;https://llama.app&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Attestations:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/attestations/75162212&quot;&gt;https://github.com/ggml-org/llama.cpp/attestations/75162212&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;macOS/iOS:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-macos-arm64.tar.gz&quot;&gt;macOS Apple Silicon (arm64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;macOS Apple Silicon (arm64, KleidiAI enabled) &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23780/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-macos-x64.tar.gz&quot;&gt;macOS Intel (x64)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-xcframework.zip&quot;&gt;iOS XCFramework&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Linux:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-x64.tar.gz&quot;&gt;Ubuntu x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-s390x.tar.gz&quot;&gt;Ubuntu 24.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-26.04-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-zdnn-s390x.tar.gz&quot;&gt;Ubuntu 26.04 s390x (zDNN)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-vulkan-x64.tar.gz&quot;&gt;Ubuntu x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-vulkan-arm64.tar.gz&quot;&gt;Ubuntu arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/cudart-llama-b12923-bin-ubuntu-cuda-12.8-x64.tar.gz&quot;&gt;CUDA 12.8 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;Ubuntu x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/cudart-llama-b12923-bin-ubuntu-cuda-13.5-x64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;Ubuntu arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/cudart-llama-b12923-bin-ubuntu-cuda-13.5-arm64.tar.gz&quot;&gt;CUDA 13.5 libraries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-rocm-10.0-x64.tar.gz&quot;&gt;Ubuntu x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-openvino-2026.4.1-x64.tar.gz&quot;&gt;Ubuntu x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-sycl-fp32-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP32)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-ubuntu-sycl-fp16-x64.tar.gz&quot;&gt;Ubuntu x64 (SYCL FP16)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-linux-arm64-snapdragon.tar.gz&quot;&gt;Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/linux.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Android:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-android-arm64.tar.gz&quot;&gt;Android arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-android-arm64-snapdragon.tar.gz&quot;&gt;Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/README.md&quot;&gt;setup guide&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Windows:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-cpu-x64.zip&quot;&gt;Windows x64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-cpu-arm64.zip&quot;&gt;Windows arm64 (CPU)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-opencl-adreno-arm64.zip&quot;&gt;Windows arm64 (OpenCL Adreno)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-cuda-12.4-x64.zip&quot;&gt;Windows x64 (CUDA 12)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/cudart-llama-bin-win-cuda-12.4-x64.zip&quot;&gt;CUDA 12.4 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-cuda-13.5-x64.zip&quot;&gt;Windows x64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/cudart-llama-bin-win-cuda-13.5-x64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-cuda-13.5-arm64.zip&quot;&gt;Windows arm64 (CUDA 13)&lt;/a&gt; - &lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/cudart-llama-bin-win-cuda-13.5-arm64.zip&quot;&gt;CUDA 13.5 DLLs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-vulkan-x64.zip&quot;&gt;Windows x64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-vulkan-arm64.zip&quot;&gt;Windows arm64 (Vulkan)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-openvino-2026.4.1-x64.zip&quot;&gt;Windows x64 (OpenVINO)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-sycl-x64.zip&quot;&gt;Windows x64 (SYCL)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-bin-win-rocm-10.0-x64.zip&quot;&gt;Windows x64 (ROCm 10.0)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;openEuler:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/pull/23705&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ggml-org/llama.cpp/pull/23705/hovercard&quot;&gt;DISABLED&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;openEuler x86 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler x86 (910b, ACL Graph)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (310p)&lt;/li&gt;
+&lt;li&gt;openEuler aarch64 (910b, ACL Graph)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;UI:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/ggml-org/llama.cpp/releases/download/b12923/llama-b12923-ui.tar.gz&quot;&gt;UI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/612354784/b12922</id>
+    <updated>2026-12-02T05:03:35Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ggml-org/llama.cpp/releases/tag/b12922"/>
+    <title>b12922: CUDA: few-row MMQ for NVFP4 (#32610)</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;CUDA: few-row MMQ for NVFP4&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;CUDA: few-row NVFP4 review fixes and faster W4A8 scale conversion&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;CUDA: few-row NVFP4 env precision override and test fixes&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;CUDA: few-row NVFP4 strided src1 tests, docs and threshold cleanup&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;CUDA: few-row NVFP4 8-bit src1 by default&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;CUDA: few-row NVFP4 tests for BF16 src1 and weight scale views&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>anujj</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/884109?s=60&amp;v=4"/>
+  </entry>
+</feed>

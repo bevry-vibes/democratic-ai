@@ -83,7 +83,7 @@
       "aki-io",
       "ambient",
       "amd",
-      "berget",
+      "amd-tokenlab",
       "blueclaw",
       "cedarllm",
       "cerebras",
@@ -105,7 +105,6 @@
       "hetzner",
       "huggingface",
       "hyper",
-      "iteracompute",
       "keln",
       "kilo",
       "klavo",
@@ -113,9 +112,9 @@
       "liquid",
       "llmgateway",
       "llmgateway-providers",
-      "llmtech",
       "lyceum",
       "merge-gateway",
+      "modular",
       "munito",
       "munito-eu",
       "nano-gpt",
@@ -144,6 +143,8 @@
       "tensorx",
       "tenstorrent",
       "thinkingmachines",
+      "tokenharbor",
+      "tokenwatt",
       "trustedtokens",
       "venice",
       "vercel",
@@ -218,13 +219,14 @@
           }
         }
       ],
-      "berget": [
+      "amd-tokenlab": [
         {
-          "id": "Qwen/Qwen3.8-27B-FP8",
+          "id": "Qwen3.8-27B",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.46,
-            "output": 3.48
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
           }
         }
       ],
@@ -258,6 +260,15 @@
         }
       ],
       "chutes": [
+        {
+          "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+          "name": "Qwen3.8 27B Uncensored TEE",
+          "cost": {
+            "input": 0.039,
+            "output": 1.25,
+            "cache_read": 0.0039
+          }
+        },
         {
           "id": "Qwen/Qwen3.8-27B-TEE",
           "name": "Qwen3.8 27B TEE",
@@ -317,9 +328,9 @@
           "id": "Qwen/Qwen3.8-27B",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.2,
-            "output": 2.5,
-            "cache_read": 0.05
+            "input": 0.15,
+            "output": 1.875,
+            "cache_read": 0.0375
           }
         }
       ],
@@ -453,17 +464,6 @@
           }
         }
       ],
-      "iteracompute": [
-        {
-          "id": "qwen/qwen3.8-27b",
-          "name": "Qwen3.8 27B",
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cache_read": 0
-          }
-        }
-      ],
       "keln": [
         {
           "id": "qwen/qwen3.8-27b",
@@ -560,17 +560,6 @@
           }
         }
       ],
-      "llmtech": [
-        {
-          "id": "nvidia/Qwen3.8-27B-NVFP4",
-          "name": "Qwen3.8 27B",
-          "cost": {
-            "input": 0.25,
-            "output": 2.09,
-            "cache_read": 0.04
-          }
-        }
-      ],
       "lyceum": [
         {
           "id": "qwen/qwen3.8-27b",
@@ -589,6 +578,17 @@
           "cost": {
             "input": 0.4,
             "output": 3,
+            "cache_read": 0.05
+          }
+        }
+      ],
+      "modular": [
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.45,
+            "output": 2.5,
             "cache_read": 0.05
           }
         }
@@ -720,9 +720,9 @@
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.16575,
-            "output": 0.7735,
-            "cache_read": 0.0442
+            "input": 0.195,
+            "output": 0.91,
+            "cache_read": 0.052
           }
         }
       ],
@@ -753,9 +753,9 @@
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.035,
-            "output": 1.5,
-            "cache_read": 0.0175
+            "input": 0.06,
+            "output": 1.96,
+            "cache_read": 0.059
           }
         }
       ],
@@ -826,6 +826,15 @@
         {
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.24,
+            "output": 2.2,
+            "cache_read": 0.05
+          }
+        },
+        {
+          "id": "qwen/qwen3.8-27b-fast",
+          "name": "Qwen3.8 27B (fast)",
           "cost": {
             "input": 0.45,
             "output": 3.2,
@@ -963,6 +972,29 @@
           }
         }
       ],
+      "tokenharbor": [
+        {
+          "id": "qwen3.8-27b",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.35,
+            "output": 2.1,
+            "cache_read": 0.1,
+            "cache_write": 0.4375
+          }
+        }
+      ],
+      "tokenwatt": [
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.06,
+            "output": 2,
+            "cache_read": 0.03
+          }
+        }
+      ],
       "trustedtokens": [
         {
           "id": "Qwen/Qwen3.8-27B",
@@ -1027,9 +1059,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 10,
-    "points": 12,
-    "band": "very-strong",
+    "score": 8,
+    "points": 8,
+    "band": "strong",
     "sources": [
       {
         "id": "models.dev",
@@ -1053,20 +1085,6 @@
         "self": false
       },
       {
-        "id": "llm-stats",
-        "url": "https://llm-stats.com/models/qwen3.8-27b",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
-        "id": "artificial-analysis",
-        "url": "https://artificialanalysis.ai/models/qwen3-8-27b",
-        "weight": 2,
-        "kind": "evaluation",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
         "weight": 0,
@@ -1074,9 +1092,20 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-02"
   },
   "builds": [
+    {
+      "id": "inclusionAI/Qwen3.8-27B-UBTree",
+      "name": "inclusionAI/Qwen3.8-27B-UBTree",
+      "url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree",
+      "runtime": [
+        "sglang"
+      ],
+      "quantization": null,
+      "relation": "conversion",
+      "status": "build"
+    },
     {
       "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -1252,15 +1281,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-02"
     }
   ],
-  "verified_at": "2026-11-26",
-  "updated_at": "2026-11-26",
-  "notes": "16 builds are attached.",
+  "verified_at": "2026-12-02",
+  "updated_at": "2026-12-02",
+  "notes": "17 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 74.1,
+      "score": 70.6,
       "coverage": 3,
       "weights": {
         "syndication": 15,
@@ -1272,11 +1301,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 100,
+          "score": 80,
           "weight": 15,
           "included": true,
           "effective_weight": 17.6,
-          "contribution": 17.6
+          "contribution": 14.1
         },
         {
           "key": "performance",
@@ -1383,12 +1412,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 10,
+      "score": 8,
       "max": 10,
-      "band": "very-strong",
+      "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-02",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

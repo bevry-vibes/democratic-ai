@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "note": "When a release is the same model under a new name, or a later update of the same lineage, the older record folds into the canonical page. The alias keeps a redirect and a release-history entry. A build is still a build, never a model page.",
   "aliases": [
     {
@@ -42,6 +42,22 @@
       "canonical_hugging_face": "ishiki-labs/ishiki-asr-1.0",
       "relation": "previous release",
       "note": "Ishiki-ASR-1.0 replaces the 27.5B Nemotron-based v0.5 with a 13.3B single checkpoint assembled from seven open ASR models."
+    },
+    {
+      "id": "ming-image-0-1-design",
+      "canonical_id": "ming-image-0-2-design",
+      "hugging_face": "inclusionAI/Ming-Image-0.1-Design",
+      "canonical_hugging_face": "inclusionAI/Ming-Image-0.2-Design",
+      "relation": "previous release",
+      "note": "Ming-Image 0.2 Design upgrades 0.1 with improved composition, lighting, text rendering, and finer layer decomposition."
+    },
+    {
+      "id": "ming-image-0-1-design-layer",
+      "canonical_id": "ming-image-0-2-design-layer",
+      "hugging_face": "inclusionAI/Ming-Image-0.1-Design-Layer",
+      "canonical_hugging_face": "inclusionAI/Ming-Image-0.2-Design-Layer",
+      "relation": "previous release",
+      "note": "Ming-Image 0.2 Design-Layer supersedes the 0.1 layer model with finer character and object decomposition."
     }
   ]
 }

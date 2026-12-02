@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "note": "Curated one-line descriptions for seeded roots whose cards do not yield a clean opening sentence.",
   "summaries": {
     "google/madlad400-3b-mt": "MADLAD-400-3B-MT is a multilingual machine translation model based on T5, trained on 1 trillion tokens across more than 450 languages.",
@@ -28,6 +28,29 @@
     "Trelis/voice-isolator": "Trelis's gated voice isolator for speech agents and transcription, improved for background-noise removal with less damage to clean speech.",
     "Trelis/barge-in-detector": "Trelis's gated barge-in detector for voice agents, for deciding when a user interruption should stop the assistant's speech.",
     "ishiki-labs/ishiki-asr-1.0": "Ishiki Labs's 13.3B English ASR model, built by weight-space programming seven open speech models into one CC-BY-4.0 checkpoint.",
-    "ishiki-labs/ishiki-deepfake-0.5": "Ishiki Labs's MIT-licensed audio deepfake and anti-spoofing detector, with 86.8M and 318M checkpoints built on Wav2Vec2-XLS-R and AASIST."
+    "ishiki-labs/ishiki-deepfake-0.5": "Ishiki Labs's MIT-licensed audio deepfake and anti-spoofing detector, with 86.8M and 318M checkpoints built on Wav2Vec2-XLS-R and AASIST.",
+    "Amazon-FMR/Ergo": "Amazon's 1.1T-parameter (55B active) open-weight model for software engineering and agentic workflows, released under the Amazon Ergo Open-Weights License with a $20M model-as-a-service threshold.",
+    "Cactus-Compute/mirage": "Cactus Compute's 22 MB vision model for on-device scene description, object detection, OCR, segmentation, and structured extraction in a single pass.",
+    "speridlabs/idol": "Sperid Labs' 600M-parameter image-to-3D model that turns one photo into up to a million 3D Gaussian splats in about two seconds on a consumer GPU.",
+    "xiaomi-research/xiaomi-lens-0": "Xiaomi's 4B multimodal model for visual grounding, segmentation, and region-grounded reasoning, built on Qwen3.5-4B.",
+    "YatharthS/VelvetVoice": "A one-step flow-matching text-to-speech model with voice cloning, text-prompted voices, and 60x-600x realtime synthesis on GPU.",
+    "sahilmahendrakar/Earlybird-29M": "Sahil Mahendrakar's 29M-parameter streaming speech-to-text model that predicts words before the speaker finishes them, fine-tuned from Moonshine Tiny.",
+    "sahilmahendrakar/Paradee-8M-v1.3": "An 8M-parameter multilingual text-to-speech model distilled from Kokoro-82M, speaking English, Hindi, French, and Spanish on CPU.",
+    "tencent/Hy-MT3-30B-A3B": "Tencent's 30B-parameter (3B active) multilingual translation MoE covering more than 90 languages, with Apache-2.0 weights.",
+    "tencent/OmniEVIE-4B": "Tencent's 4.5B multi-vector embedding model for text, image, visual-document, video, and tool retrieval with a compressed index.",
+    "tencent/WeMM-Video-35BA3B": "Tencent's 35B-parameter (3B active) bilingual audio-visual model for joint video, audio, image, and text understanding.",
+    "tencent/WePocketModel1.0-4B": "Tencent's 4.5B on-device vision-language model combining generation, multimodal embedding, and structured decisions in one backbone.",
+    "allenai/DR-Tulu2-4B": "Ai2's 4B deep-research agent, trained with the DR-Anything framework in simulated search environments, with its datasets and code released.",
+    "inclusionAI/SingVL_S1_27B": "Ant Ling's 27B multimodal decision model for typed choices, yes/no propositions, and scored ratings over text and up to four images.",
+    "inclusionAI/Skill-Venus-Embedding-0.6B": "Ant Ling's 0.6B embedding model for agent-oriented skill search, trained on the released Skill-Venus data.",
+    "inclusionAI/ZwZ2-27B-Qwen3.8": "Ant Ling's ZwZ2 visual-reasoning model rebased on Qwen3.8-27B, connecting evidence across image regions without zoom tools.",
+    "inclusionAI/Ming-Image-0.2-Design": "Ant Ling's 6B visual-design generator with RGBA output, improved composition and text rendering, and finer layer decomposition.",
+    "inclusionAI/Ming-Image-0.2-Design-Layer": "Ant Ling's companion layer-decomposition model for Ming-Image 0.2, separating design images into transparent character and object layers.",
+    "baidu/Unlimited-SVG": "Baidu's 3.3B vision model that reconstructs images as editable SVG by understanding objects, outlines, colours, and their relations.",
+    "FunAudioLLM/Qwen-Audio-3.1-Jev": "Qwen's 34.8B audio decision model built on Qwen3.5-35B-A3B, answering typed choice, yes/no, and score questions over audio without generating text.",
+    "davanstrien/ocr-decision-0.8b": "A 0.8B Apache-2.0 decision model for pre-OCR page triage, PDF text-layer auditing, and post-OCR verification in one forward pass.",
+    "reflection/Iris-Content-Guard": "Reflection's open-weight safety classifier for user-assistant conversations, scoring content against a policy with earlier messages as context in one forward pass.",
+    "reflection/Iris-Cyber-Probe": "Reflection's open-weight safety probe for Beam 1.0 that reads internal activations and emits a cyber-offence logit per scored token.",
+    "mistralai/Mistral-Multimodal-Embed-1B": "Mistral's 1.24B open-weight dual encoder mapping multilingual text, images, and video into one embedding space for retrieval and zero-shot classification."
   }
 }

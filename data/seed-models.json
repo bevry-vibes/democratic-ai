@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23",
+  "updated_at": "2026-12-03",
   "note": "Curated roots for coverage gaps that the watchlist does not reach. They enter the normal pull, tagging, indexing, and scorecard pipeline.",
   "models": [
     "facebook/nllb-200-distilled-600M",
@@ -24,6 +24,26 @@
     "RadixArk/DaisyRose-27B-FP8",
     "RadixArk/DaisyRose-27B-NVFP4",
     "ricursiveAI/Ripple-65B-Preview",
-    "Motif-Technologies/Motif-3"
+    "Motif-Technologies/Motif-3",
+    "Amazon-FMR/Ergo",
+    "Cactus-Compute/mirage",
+    "speridlabs/idol",
+    "xiaomi-research/xiaomi-lens-0",
+    "YatharthS/VelvetVoice",
+    "sahilmahendrakar/Earlybird-29M",
+    "sahilmahendrakar/Paradee-8M-v1.3",
+    "tencent/Hy-MT3-30B-A3B",
+    "tencent/OmniEVIE-4B",
+    "tencent/WeMM-Video-35BA3B",
+    "tencent/WePocketModel1.0-4B",
+    "allenai/DR-Tulu2-4B",
+    "inclusionAI/SingVL_S1_27B",
+    "inclusionAI/Skill-Venus-Embedding-0.6B",
+    "inclusionAI/ZwZ2-27B-Qwen3.8",
+    "inclusionAI/Ming-Image-0.2-Design",
+    "inclusionAI/Ming-Image-0.2-Design-Layer",
+    "baidu/Unlimited-SVG",
+    "FunAudioLLM/Qwen-Audio-3.1-Jev",
+    "davanstrien/ocr-decision-0.8b"
   ]
 }

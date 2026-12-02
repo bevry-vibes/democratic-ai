@@ -92,7 +92,6 @@
       "azure",
       "azure-cognitive-services",
       "baseten",
-      "berget",
       "boundless",
       "cheapaimodel",
       "cheapest-token",
@@ -119,13 +118,13 @@
       "huggingface",
       "hyper",
       "impossibl",
-      "inco",
       "inferris",
       "iteracompute",
       "jalapeno",
       "jzstoken",
       "kenari",
       "kilo",
+      "kimchi",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
       "korouter",
@@ -153,7 +152,6 @@
       "orcarouter",
       "perplexity-agent",
       "phala",
-      "pioneer",
       "prime",
       "requesty",
       "sandbase",
@@ -163,13 +161,14 @@
       "siliconflow",
       "standardcompute",
       "steadyrouter",
-      "synthetic",
       "synthorai",
       "tencent-token-plan",
+      "tencent-token-plan-intl",
       "tencent-tokenhub",
       "tensorx",
       "togetherai",
       "tokengo",
+      "tokenharbor",
       "uplinkswitch",
       "vancine",
       "venice",
@@ -264,9 +263,9 @@
           "id": "moonshot/kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 3,
+            "input": 0.6,
             "output": 15,
-            "cache_read": 0.3
+            "cache_read": 0.2
           }
         }
       ],
@@ -284,6 +283,15 @@
       "alibaba": [
         {
           "id": "kimi-k3",
+          "name": "Kimi K3",
+          "cost": {
+            "input": 3,
+            "output": 15,
+            "cache_read": 0.3
+          }
+        },
+        {
+          "id": "kimi/kimi-k3",
           "name": "Kimi K3",
           "cost": {
             "input": 3,
@@ -376,17 +384,6 @@
             "input": 3,
             "output": 15,
             "cache_read": 0.3
-          }
-        }
-      ],
-      "berget": [
-        {
-          "id": "moonshotai/Kimi-K3",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 3.3645,
-            "output": 16.8225,
-            "cache_read": 1.00935
           }
         }
       ],
@@ -564,18 +561,18 @@
           "id": "~kimi-latest",
           "name": "Kimi Latest (Kimi K3)",
           "cost": {
-            "input": 1.95,
-            "output": 9.75,
-            "cache_read": 0.195
+            "input": 2.85,
+            "output": 14.25,
+            "cache_read": 0.285
           }
         },
         {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 1.95,
-            "output": 9.75,
-            "cache_read": 0.195
+            "input": 2.85,
+            "output": 14.25,
+            "cache_read": 0.285
           }
         },
         {
@@ -604,9 +601,9 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 1.95,
-            "output": 9.75,
-            "cache_read": 0.195
+            "input": 0.4,
+            "output": 8.25,
+            "cache_read": 0.165
           }
         }
       ],
@@ -725,17 +722,6 @@
           }
         }
       ],
-      "inco": [
-        {
-          "id": "kimi-k3:fast",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 6,
-            "output": 30,
-            "cache_read": 0.6
-          }
-        }
-      ],
       "inferris": [
         {
           "id": "kimi-k3",
@@ -811,6 +797,17 @@
             "output": 22.5,
             "reasoning": 0,
             "cache_read": 0.45
+          }
+        }
+      ],
+      "kimchi": [
+        {
+          "id": "kimi-k3",
+          "name": "Kimi K3",
+          "cost": {
+            "input": 3,
+            "output": 15,
+            "cache_read": 0.3
           }
         }
       ],
@@ -1254,15 +1251,6 @@
       ],
       "perplexity-agent": [
         {
-          "id": "moonshot-ai/kimi-k3",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 3,
-            "output": 15,
-            "cache_read": 0.3
-          }
-        },
-        {
           "id": "perplexity/kimi-k3",
           "name": "Kimi K3",
           "cost": {
@@ -1280,28 +1268,6 @@
             "input": 3,
             "output": 15,
             "cache_read": 0.3
-          }
-        }
-      ],
-      "pioneer": [
-        {
-          "id": "moonshotai/Kimi-K3",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 3,
-            "output": 15,
-            "cache_read": 0.3,
-            "cache_write": 3
-          }
-        },
-        {
-          "id": "moonshotai/Kimi-K3-Fast",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 4.5,
-            "output": 22.5,
-            "cache_read": 0.45,
-            "cache_write": 4.5
           }
         }
       ],
@@ -1326,12 +1292,31 @@
           }
         },
         {
+          "id": "kimi-k3@apac",
+          "name": "Kimi K3 (APAC)",
+          "cost": {
+            "input": 3,
+            "output": 15,
+            "cache_read": 0.3
+          }
+        },
+        {
           "id": "kimi-k3@eu",
           "name": "Kimi K3 (EU)",
           "cost": {
             "input": 3,
             "output": 15,
             "cache_read": 0.75
+          }
+        },
+        {
+          "id": "kimi-k3@us",
+          "name": "Kimi K3 (US)",
+          "cost": {
+            "input": 3.3,
+            "output": 16.5,
+            "cache_read": 0.33,
+            "cache_write": 4.125
           }
         }
       ],
@@ -1408,17 +1393,6 @@
           "cost": null
         }
       ],
-      "synthetic": [
-        {
-          "id": "hf:moonshotai/Kimi-K3",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 3,
-            "output": 15,
-            "cache_read": 0.45
-          }
-        }
-      ],
       "synthorai": [
         {
           "id": "kimi-k3",
@@ -1440,6 +1414,13 @@
             "cache_read": 0.299433,
             "cache_write": 2.994326
           }
+        }
+      ],
+      "tencent-token-plan-intl": [
+        {
+          "id": "kimi-k3",
+          "name": "Kimi K3",
+          "cost": null
         }
       ],
       "tencent-tokenhub": [
@@ -1484,6 +1465,27 @@
             "input": 3,
             "output": 15,
             "cache_read": 0.3
+          }
+        }
+      ],
+      "tokenharbor": [
+        {
+          "id": "kimi-k3",
+          "name": "Kimi K3",
+          "cost": {
+            "input": 3,
+            "output": 15,
+            "cache_read": 0.3,
+            "cache_write": 3
+          }
+        },
+        {
+          "id": "kimi-k3-fast",
+          "name": "Kimi K3 Fast",
+          "cost": {
+            "input": 6,
+            "output": 22.5,
+            "cache_read": 0.6
           }
         }
       ],
@@ -1640,9 +1642,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 10,
-    "points": 12,
-    "band": "very-strong",
+    "score": 8,
+    "points": 8,
+    "band": "strong",
     "sources": [
       {
         "id": "models.dev",
@@ -1666,20 +1668,6 @@
         "self": false
       },
       {
-        "id": "llm-stats",
-        "url": "https://llm-stats.com/models/kimi-k3",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
-        "id": "artificial-analysis",
-        "url": "https://artificialanalysis.ai/models/kimi-k3",
-        "weight": 2,
-        "kind": "evaluation",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/moonshotai/Kimi-K3",
         "weight": 0,
@@ -1687,22 +1675,22 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-02"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/moonshotai/Kimi-K3",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-02"
     }
   ],
-  "verified_at": "2026-11-26",
-  "updated_at": "2026-11-26",
+  "verified_at": "2026-12-02",
+  "updated_at": "2026-12-02",
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 80.8,
+      "score": 77.8,
       "coverage": 4,
       "weights": {
         "syndication": 15,
@@ -1714,11 +1702,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 100,
+          "score": 80,
           "weight": 15,
           "included": true,
           "effective_weight": 15,
-          "contribution": 15
+          "contribution": 12
         },
         {
           "key": "performance",
@@ -1826,12 +1814,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 10,
+      "score": 8,
       "max": 10,
-      "band": "very-strong",
+      "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-02",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

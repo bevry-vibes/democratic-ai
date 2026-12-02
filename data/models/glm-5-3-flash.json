@@ -85,6 +85,7 @@
       "aiand",
       "aihubmix",
       "aimlapi",
+      "alibaba-cn",
       "amd",
       "arcee",
       "azure",
@@ -96,6 +97,7 @@
       "byteplus",
       "cheapaimodel",
       "cheapest-token",
+      "chutes",
       "cline-pass",
       "cloudcode",
       "commandcode",
@@ -116,6 +118,7 @@
       "friendli",
       "frogbot",
       "greenpt",
+      "hetzner",
       "huggingface",
       "hyper",
       "inceptron",
@@ -130,6 +133,7 @@
       "keln",
       "kenari",
       "kilo",
+      "kimchi",
       "kitani",
       "klavo",
       "korouter",
@@ -167,7 +171,6 @@
       "phala",
       "powerspring",
       "primalabs",
-      "prime",
       "privatemode-ai",
       "proxystacks",
       "refuseless",
@@ -186,12 +189,14 @@
       "stepping-stone",
       "synthetic",
       "tencent-token-plan",
+      "tencent-token-plan-intl",
       "tencent-tokenhub",
       "tensorx",
       "tenstorrent",
       "thinkingmachines",
       "togetherai",
       "tokengo",
+      "tokenharbor",
       "tokenify",
       "trustedtokens",
       "umans-ai",
@@ -323,6 +328,17 @@
           }
         }
       ],
+      "alibaba-cn": [
+        {
+          "id": "ZHIPU/GLM-5.3-Flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.11985,
+            "output": 0.419476,
+            "cache_read": 0.034457
+          }
+        }
+      ],
       "amd": [
         {
           "id": "GLM-5.3-Flash",
@@ -442,6 +458,17 @@
           }
         }
       ],
+      "chutes": [
+        {
+          "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+          "name": "GLM 5.3 Flash UNCENSORED TEE",
+          "cost": {
+            "input": 0.12,
+            "output": 0.45,
+            "cache_read": 0.012
+          }
+        }
+      ],
       "cline-pass": [
         {
           "id": "cline-pass/glm-5.3-flash",
@@ -534,9 +561,9 @@
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cache_read": 0.03
+            "input": 0.09,
+            "output": 0.3,
+            "cache_read": 0.018
           }
         }
       ],
@@ -700,6 +727,13 @@
           }
         }
       ],
+      "hetzner": [
+        {
+          "id": "zai-org/GLM-5.3-Flash",
+          "name": "GLM-5.3-Flash",
+          "cost": null
+        }
+      ],
       "huggingface": [
         {
           "id": "zai-org/GLM-5.3-Flash",
@@ -726,9 +760,9 @@
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM 5.3 Flash",
           "cost": {
-            "input": 0.185,
+            "input": 0.14,
             "output": 0.5,
-            "cache_read": 0.07,
+            "cache_read": 0.04,
             "cache_write": 0
           }
         }
@@ -844,6 +878,17 @@
       "kilo": [
         {
           "id": "z-ai/glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "kimchi": [
+        {
+          "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
             "input": 0.15,
@@ -1089,9 +1134,9 @@
           "id": "zai/glm-5.3-flash",
           "name": "GLM-5.3 Flash",
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cache_read": 0.03
+            "input": 0.075,
+            "output": 0.25,
+            "cache_read": 0.015
           }
         }
       ],
@@ -1141,9 +1186,9 @@
           "id": "morph-glm53flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.2,
-            "output": 0.7,
-            "cache_read": 0.04
+            "input": 0.18,
+            "output": 0.6,
+            "cache_read": 0.036
           }
         }
       ],
@@ -1288,8 +1333,8 @@
           "id": "oathbreaker-glm-5.3-flash",
           "name": "Oathbreaker GLM-5.3 Flash Abliterated",
           "cost": {
-            "input": 0.5,
-            "output": 1.5,
+            "input": 0.4,
+            "output": 1.2,
             "cache_read": 0.05
           }
         }
@@ -1299,8 +1344,8 @@
           "id": "z-ai/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.1105,
-            "output": 0.3315
+            "input": 0.0975,
+            "output": 0.26
           }
         }
       ],
@@ -1462,18 +1507,6 @@
           }
         }
       ],
-      "prime": [
-        {
-          "id": "z-ai/glm-5.3-flash",
-          "name": "GLM 5.3 Flash",
-          "cost": {
-            "input": 0.0525,
-            "output": 0.25,
-            "cache_read": 0.0105,
-            "cache_write": 0.0525
-          }
-        }
-      ],
       "privatemode-ai": [
         {
           "id": "glm-5.3-flash",
@@ -1525,6 +1558,15 @@
             "input": 0.2,
             "output": 0.6,
             "cache_read": 0.07
+          }
+        },
+        {
+          "id": "glm-5.3-flash@apac",
+          "name": "GLM-5.3-Flash (APAC)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
           }
         },
         {
@@ -1688,6 +1730,13 @@
           }
         }
       ],
+      "tencent-token-plan-intl": [
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "cost": null
+        }
+      ],
       "tencent-tokenhub": [
         {
           "id": "glm-5.3-flash",
@@ -1754,6 +1803,18 @@
           }
         }
       ],
+      "tokenharbor": [
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM 5.3 Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03,
+            "cache_write": 0
+          }
+        }
+      ],
       "tokenify": [
         {
           "id": "z-ai/glm-5.3-flash",
@@ -1803,7 +1864,8 @@
           "cost": {
             "input": 0.22,
             "output": 0.8,
-            "cache_read": 0.08
+            "cache_read": 0.08,
+            "cache_write": 0.22
           }
         }
       ],
@@ -2059,9 +2121,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 10,
-    "points": 12,
-    "band": "very-strong",
+    "score": 8,
+    "points": 8,
+    "band": "strong",
     "sources": [
       {
         "id": "models.dev",
@@ -2085,20 +2147,6 @@
         "self": false
       },
       {
-        "id": "llm-stats",
-        "url": "https://llm-stats.com/models/glm-5.3-flash",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
-        "id": "artificial-analysis",
-        "url": "https://artificialanalysis.ai/models/glm-5-3-flash",
-        "weight": 2,
-        "kind": "evaluation",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
         "weight": 0,
@@ -2106,7 +2154,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-02"
   },
   "builds": [
     {
@@ -2136,15 +2184,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-02"
     }
   ],
-  "verified_at": "2026-11-26",
-  "updated_at": "2026-11-26",
+  "verified_at": "2026-12-02",
+  "updated_at": "2026-12-02",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 78.5,
+      "score": 75,
       "coverage": 3,
       "weights": {
         "syndication": 15,
@@ -2156,11 +2204,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 100,
+          "score": 80,
           "weight": 15,
           "included": true,
           "effective_weight": 17.6,
-          "contribution": 17.6
+          "contribution": 14.1
         },
         {
           "key": "performance",
@@ -2253,12 +2301,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 10,
+      "score": 8,
       "max": 10,
-      "band": "very-strong",
+      "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-02",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

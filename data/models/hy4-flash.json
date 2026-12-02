@@ -85,7 +85,10 @@
       "opencode",
       "opencode-go",
       "openrouter",
+      "orcarouter",
+      "requesty",
       "tencent-token-plan",
+      "tencent-token-plan-intl",
       "tencent-tokenhub",
       "vercel",
       "vivgrid"
@@ -130,8 +133,8 @@
           "id": "tencent/Hy4-flash",
           "name": "Hy4 flash",
           "cost": {
-            "input": 0.07,
-            "output": 0.281
+            "input": 0.05,
+            "output": 0.2
           }
         }
       ],
@@ -144,14 +147,6 @@
             "output": 0.28571429,
             "cache_read": 0.00428571
           }
-        },
-        {
-          "id": "hy4-flash:free",
-          "name": "Hy4 flash (Free)",
-          "cost": {
-            "input": 0,
-            "output": 0
-          }
         }
       ],
       "kilo": [
@@ -159,8 +154,8 @@
           "id": "tencent/hy4-flash",
           "name": "Tencent: Hy4 flash",
           "cost": {
-            "input": 0.07,
-            "output": 0.281,
+            "input": 0.05,
+            "output": 0.2,
             "cache_read": 0.003
           }
         }
@@ -187,6 +182,15 @@
           }
         },
         {
+          "id": "fireworks/hy4-flash",
+          "name": "Hy4 Flash (Fireworks AI)",
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          }
+        },
+        {
           "id": "tencent/hy4-flash",
           "name": "Hy4 Flash (Tencent Cloud)",
           "cost": {
@@ -201,9 +205,9 @@
           "id": "tencent/hy4-flash",
           "name": "Tencent Hy4 Flash",
           "cost": {
-            "input": 0.035,
-            "output": 0.1405,
-            "cache_read": 0.0015
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
           }
         }
       ],
@@ -212,9 +216,9 @@
           "id": "tencent/hy4-flash",
           "name": "Hy4 flash",
           "cost": {
-            "input": 0.035,
-            "output": 0.1405,
-            "cache_read": 0.0015
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
           }
         }
       ],
@@ -231,12 +235,12 @@
       ],
       "opencode-go": [
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
           "cost": {
-            "input": 0,
-            "output": 0,
-            "cache_read": 0
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
           }
         }
       ],
@@ -245,9 +249,32 @@
           "id": "tencent/hy4-flash",
           "name": "Hy4 flash",
           "cost": {
-            "input": 0.035,
-            "output": 0.1405,
-            "cache_read": 0.0015
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "orcarouter": [
+        {
+          "id": "tencent/hy4-flash",
+          "name": "Hy4 flash",
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "requesty": [
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "cost": {
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003,
+            "cache_write": 0.07
           }
         }
       ],
@@ -260,6 +287,13 @@
             "output": 0.299433,
             "cache_read": 0.002994
           }
+        }
+      ],
+      "tencent-token-plan-intl": [
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "cost": null
         }
       ],
       "tencent-tokenhub": [
@@ -278,9 +312,9 @@
           "id": "tencent/hy4-flash",
           "name": "Tencent Hy4 Flash",
           "cost": {
-            "input": 0.035,
-            "output": 0.1405,
-            "cache_read": 0.0015
+            "input": 0.07,
+            "output": 0.281,
+            "cache_read": 0.003
           }
         }
       ],
@@ -299,9 +333,9 @@
     "gated": false
   },
   "syndication": {
-    "score": 10,
-    "points": 10,
-    "band": "very-strong",
+    "score": 8,
+    "points": 8,
+    "band": "strong",
     "sources": [
       {
         "id": "models.dev",
@@ -325,13 +359,6 @@
         "self": false
       },
       {
-        "id": "llm-stats",
-        "url": "https://llm-stats.com/models/hy4-flash",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/tencent/Hy4-flash",
         "weight": 0,
@@ -339,7 +366,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-02"
   },
   "builds": [
     {
@@ -413,15 +440,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/tencent/Hy4-flash",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-02"
     }
   ],
-  "verified_at": "2026-11-26",
-  "updated_at": "2026-11-26",
+  "verified_at": "2026-12-02",
+  "updated_at": "2026-12-02",
   "notes": "6 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 70,
+      "score": 63.3,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -433,11 +460,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 100,
+          "score": 80,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 33.3
+          "contribution": 26.7
         },
         {
           "key": "performance",
@@ -522,12 +549,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 10,
+      "score": 8,
       "max": 10,
-      "band": "very-strong",
+      "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-02",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

@@ -4,7 +4,7 @@
   "kind": "model",
   "name": "husky-flash",
   "aliases": [
-    "ConwayResearch/husky-flash"
+    "LoyalAI/husky-flash"
   ],
   "releases": [],
   "organization": "underdog-ai",
@@ -13,6 +13,7 @@
   "tags": [
     "task:text-generation",
     "domain:language",
+    "modality:text",
     "licensing:non-commercial",
     "license:cc-by-nc-4.0"
   ],
@@ -21,7 +22,9 @@
       "text-generation"
     ],
     "languages": [],
-    "modality": [],
+    "modality": [
+      "text"
+    ],
     "runtimes": [],
     "tool_calling": null,
     "reasoning": null,
@@ -36,7 +39,7 @@
   "license": {
     "id": "cc-by-nc-4.0",
     "class": "non-commercial",
-    "url": "https://huggingface.co/ConwayResearch/husky-flash"
+    "url": "https://huggingface.co/LoyalAI/husky-flash"
   },
   "openness": {
     "weights": "open-weight",
@@ -45,7 +48,7 @@
     "tier": "shared",
     "tier_method": "reciprocity-v1",
     "evidence": [
-      "https://huggingface.co/ConwayResearch/husky-flash"
+      "https://huggingface.co/LoyalAI/husky-flash"
     ]
   },
   "lineage": [
@@ -56,7 +59,7 @@
     }
   ],
   "access": {
-    "hugging_face": "ConwayResearch/husky-flash",
+    "hugging_face": "LoyalAI/husky-flash",
     "models_dev": null,
     "agent_detect": null,
     "providers": [],
@@ -70,24 +73,24 @@
     "sources": [
       {
         "id": "hugging-face",
-        "url": "https://huggingface.co/ConwayResearch/husky-flash",
+        "url": "https://huggingface.co/LoyalAI/husky-flash",
         "weight": 0,
         "kind": "host",
         "self": true
       }
     ],
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-02"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
-      "url": "https://huggingface.co/ConwayResearch/husky-flash",
-      "retrieved_at": "2026-11-26"
+      "url": "https://huggingface.co/LoyalAI/husky-flash",
+      "retrieved_at": "2026-12-02"
     }
   ],
-  "verified_at": "2026-11-26",
-  "updated_at": "2026-11-26",
+  "verified_at": "2026-12-02",
+  "updated_at": "2026-12-02",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -197,7 +200,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-02",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

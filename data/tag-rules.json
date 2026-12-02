@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "notes": "Rules for the first tagging pass. High precision first: a rule publishes a tag only when the source field or the text is specific. Everything else goes to needs_review. A human accepts the vocabulary before any tag is written to a model record.",
   "pipelines": {
     "text-generation": [
@@ -116,6 +116,18 @@
     "translation": [
       "domain:language",
       "task:translation"
+    ],
+    "image-to-3d": [
+      "task:3d-generation",
+      "domain:vision",
+      "modality:image"
+    ],
+    "video-text-to-text": [
+      "task:video-understanding",
+      "domain:multimodal",
+      "domain:vision",
+      "modality:video",
+      "modality:text"
     ]
   },
   "libraries": {
@@ -958,6 +970,264 @@
     ],
     "mistralai/Shieldstral-1.0-3B": [
       "status:out-of-window"
+    ],
+    "Amazon-FMR/Ergo": [
+      "task:text-generation",
+      "task:code",
+      "task:tool-calling",
+      "task:reasoning",
+      "domain:language",
+      "domain:code",
+      "modality:text",
+      "access:python",
+      "access:vllm"
+    ],
+    "Cactus-Compute/mirage": [
+      "task:image-understanding",
+      "task:ocr",
+      "task:structured-extraction",
+      "task:image-classification",
+      "task:image-segmentation",
+      "domain:vision",
+      "domain:multimodal",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "context:on-device"
+    ],
+    "speridlabs/idol": [
+      "task:3d-generation",
+      "domain:vision",
+      "modality:image",
+      "access:python"
+    ],
+    "xiaomi-research/xiaomi-lens-0": [
+      "task:image-understanding",
+      "task:image-segmentation",
+      "task:structured-extraction",
+      "domain:vision",
+      "domain:multimodal",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "family:qwen",
+      "context:edge"
+    ],
+    "YatharthS/VelvetVoice": [
+      "task:speech-synthesis",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "context:on-device",
+      "language:multilingual"
+    ],
+    "sahilmahendrakar/Earlybird-29M": [
+      "task:transcription",
+      "task:real-time-interaction",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "context:on-device",
+      "language:en"
+    ],
+    "sahilmahendrakar/Paradee-8M-v1.3": [
+      "task:speech-synthesis",
+      "domain:speech",
+      "modality:audio",
+      "access:onnx",
+      "context:on-device",
+      "language:en",
+      "language:hi",
+      "language:fr",
+      "language:es"
+    ],
+    "tencent/Hy-MT3-30B-A3B": [
+      "task:translation",
+      "domain:language",
+      "modality:text",
+      "access:python",
+      "language:multilingual"
+    ],
+    "tencent/OmniEVIE-4B": [
+      "task:embedding",
+      "task:retrieval",
+      "domain:embeddings",
+      "domain:multimodal",
+      "modality:text",
+      "modality:image",
+      "modality:video",
+      "access:python",
+      "language:multilingual"
+    ],
+    "tencent/WeMM-Video-35BA3B": [
+      "task:video-understanding",
+      "task:audio-language",
+      "task:image-understanding",
+      "domain:multimodal",
+      "domain:vision",
+      "domain:speech",
+      "modality:video",
+      "modality:audio",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "language:en",
+      "language:zh"
+    ],
+    "tencent/WePocketModel1.0-4B": [
+      "task:image-understanding",
+      "task:embedding",
+      "task:structured-extraction",
+      "domain:multimodal",
+      "domain:embeddings",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "access:llama.cpp",
+      "context:on-device",
+      "context:edge"
+    ],
+    "allenai/DR-Tulu2-4B": [
+      "task:text-generation",
+      "task:reasoning",
+      "task:tool-calling",
+      "task:retrieval",
+      "domain:language",
+      "modality:text",
+      "access:python",
+      "context:agents"
+    ],
+    "inclusionAI/SingVL_S1_27B": [
+      "task:image-understanding",
+      "task:structured-extraction",
+      "task:reasoning",
+      "domain:multimodal",
+      "domain:vision",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "family:qwen"
+    ],
+    "inclusionAI/Skill-Venus-Embedding-0.6B": [
+      "task:embedding",
+      "task:retrieval",
+      "domain:embeddings",
+      "modality:text",
+      "access:python",
+      "family:qwen"
+    ],
+    "inclusionAI/ZwZ2-27B-Qwen3.8": [
+      "task:image-understanding",
+      "task:reasoning",
+      "domain:multimodal",
+      "domain:vision",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "family:qwen"
+    ],
+    "inclusionAI/Ming-Image-0.2-Design": [
+      "task:image-generation",
+      "domain:vision",
+      "modality:image",
+      "access:python",
+      "licensing:commercial-safe"
+    ],
+    "inclusionAI/Ming-Image-0.2-Design-Layer": [
+      "task:image-generation",
+      "domain:vision",
+      "modality:image",
+      "access:python",
+      "licensing:commercial-safe"
+    ],
+    "baidu/Unlimited-SVG": [
+      "task:image-generation",
+      "task:image-understanding",
+      "domain:vision",
+      "domain:multimodal",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "licensing:commercial-safe"
+    ],
+    "FunAudioLLM/Qwen-Audio-3.1-Jev": [
+      "task:audio-language",
+      "task:structured-extraction",
+      "domain:speech",
+      "domain:multimodal",
+      "modality:audio",
+      "access:python",
+      "licensing:non-commercial"
+    ],
+    "davanstrien/ocr-decision-0.8b": [
+      "task:ocr",
+      "task:image-understanding",
+      "task:structured-extraction",
+      "domain:vision",
+      "domain:multimodal",
+      "modality:image",
+      "modality:text",
+      "access:python",
+      "context:agents"
+    ],
+    "inclusionAI/ARGenSeg-8B": [
+      "status:out-of-window"
+    ],
+    "ornith-ai/Ornith-1.5-397B": [
+      "status:out-of-window"
+    ],
+    "Trelis/tara": [
+      "status:out-of-window"
+    ],
+    "Trelis/Qwen3.5-2B-conversational": [
+      "status:build",
+      "relation:finetune"
+    ],
+    "Trelis/gemma-4-E4B-it-conversational": [
+      "status:build",
+      "relation:finetune"
+    ],
+    "Trelis/gemma-4-31B-it-conversational": [
+      "status:build",
+      "relation:finetune"
+    ],
+    "inclusionAI/Qwen3.8-27B-UBTree": [
+      "status:build",
+      "relation:conversion"
+    ],
+    "reflection/Iris-Content-Guard": [
+      "task:content-moderation",
+      "task:structured-extraction",
+      "domain:language",
+      "modality:text",
+      "access:python"
+    ],
+    "reflection/Iris-Cyber-Probe": [
+      "task:content-moderation",
+      "task:text-classification",
+      "domain:language",
+      "modality:text",
+      "access:sglang"
+    ],
+    "mistralai/Mistral-Multimodal-Embed-1B": [
+      "task:embedding",
+      "task:retrieval",
+      "domain:embeddings",
+      "domain:multimodal",
+      "modality:text",
+      "modality:image",
+      "modality:video",
+      "access:python",
+      "language:multilingual"
+    ],
+    "LoyalAI/husky-flash": [
+      "task:text-generation",
+      "domain:language",
+      "modality:text",
+      "licensing:non-commercial"
+    ],
+    "LoyalAI/dsv4-flash-0731-vision": [
+      "status:out-of-window"
     ]
   },
   "packager_orgs": [
@@ -965,5 +1235,10 @@
     "mlx-community",
     "bartowski",
     "thebloke"
-  ]
+  ],
+  "model_pipeline_exclusions": {
+    "FunAudioLLM/Qwen-Audio-3.1-Jev": [
+      "feature-extraction"
+    ]
+  }
 }

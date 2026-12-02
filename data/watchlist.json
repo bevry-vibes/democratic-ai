@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-26",
+  "updated_at": "2026-12-03",
   "x_list": {
     "id": "2084302656580034676",
     "name": "Democratic AI",
@@ -10,7 +10,7 @@
     "member_count": 56,
     "private": false,
     "created_at": "2026-08-03T15:37:32.000Z",
-    "fetched_at": "2026-11-26"
+    "fetched_at": "2026-12-03"
   },
   "members": [
     {
@@ -26,7 +26,7 @@
       ],
       "x_url": "https://x.com/UnderdogAI",
       "website": "https://underdog.ai/",
-      "hugging_face": "ConwayResearch",
+      "hugging_face": "LoyalAI",
       "github": null,
       "domains": [
         "language"
@@ -36,8 +36,8 @@
       ],
       "x_bio": "Your Private Personal AI. 100% on device\nAsk your friend for an invite to Underdog 🦴\nthe Dog host of the Dogpark Podcast",
       "x_followers": 10126,
-      "notes": "Consumer on-device models; the Saluki 27B build is a 2-bit Qwen3.8 derivative. Renamed on X to Loyal AI; @UnderdogAI is the old handle.",
-      "verified_at": "2026-11-26",
+      "notes": "Consumer on-device models; the Saluki 27B build is a 2-bit Qwen3.8 derivative. Renamed on X to Loyal AI; the Hugging Face org moved from ConwayResearch to LoyalAI in late November 2026.",
+      "verified_at": "2026-12-03",
       "hf_followed": false
     },
     {
@@ -1423,6 +1423,34 @@
       "x_followers": 547,
       "notes": "On-device speech stack: Edgent dictation and meeting app, and the ASRKit SDK. Its HF org carries Elastic inference builds rather than root weights, so it is followed on X only.",
       "verified_at": "2026-11-26",
+      "hf_followed": false
+    },
+    {
+      "id": "ahmed-nassar",
+      "name": "Ahmed Nassar",
+      "kind": "person",
+      "roles": [
+        "researcher"
+      ],
+      "x": [
+        "AsNassar"
+      ],
+      "x_url": "https://x.com/AsNassar",
+      "website": "https://docling.ai/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling",
+        "vision"
+      ],
+      "contexts": [
+        "privacy",
+        "sovereign"
+      ],
+      "x_bio": "AI Lead Researcher @ Docling.ai in Zurich. Vocalist, and Guitarist.",
+      "x_followers": 634,
+      "notes": "AI lead researcher at Docling, the open-source document-conversion toolkit; added from the X list on 3 December 2026.",
+      "verified_at": "2026-12-03",
       "hf_followed": false
     }
   ],

@@ -97,7 +97,6 @@
       "mixlayer",
       "nano-gpt",
       "novita-ai",
-      "ofox",
       "openrouter",
       "orcarouter",
       "requesty",
@@ -173,9 +172,20 @@
           "id": "qwen3.5-35b-a3b",
           "name": "Qwen3.5 35B-A3B",
           "cost": {
-            "input": 0.25,
-            "output": 2,
-            "cache_read": 0.05
+            "input": 0.14,
+            "output": 1,
+            "cache_read": 0.05,
+            "tiers": [
+              {
+                "input": 0.229,
+                "output": 1.835,
+                "cache_read": 0.05,
+                "tier": {
+                  "type": "context",
+                  "size": 128000
+                }
+              }
+            ]
           }
         }
       ],
@@ -326,26 +336,6 @@
           }
         }
       ],
-      "ofox": [
-        {
-          "id": "bailian/qwen3.5-35b-a3b",
-          "name": "Qwen3.5 35B-A3B",
-          "cost": {
-            "input": 0.29,
-            "output": 1.83,
-            "cache_read": 0.29
-          }
-        },
-        {
-          "id": "qwen/qwen3.5-35b-a3b",
-          "name": "Qwen3.5 35B-A3B",
-          "cost": {
-            "input": 0.29,
-            "output": 1.83,
-            "cache_read": 0.29
-          }
-        }
-      ],
       "openrouter": [
         {
           "id": "qwen/qwen3.5-35b-a3b",
@@ -455,9 +445,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 9,
-    "points": 9,
-    "band": "very-strong",
+    "score": 5,
+    "points": 5,
+    "band": "moderate",
     "sources": [
       {
         "id": "models.dev",
@@ -474,20 +464,6 @@
         "self": false
       },
       {
-        "id": "llm-stats",
-        "url": "https://llm-stats.com/models/qwen3.5-35b-a3b",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
-        "id": "artificial-analysis",
-        "url": "https://artificialanalysis.ai/models/qwen3-5-35b-a3b",
-        "weight": 2,
-        "kind": "evaluation",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
         "weight": 0,
@@ -495,22 +471,22 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-02"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-02"
     }
   ],
-  "verified_at": "2026-11-26",
-  "updated_at": "2026-11-26",
+  "verified_at": "2026-12-02",
+  "updated_at": "2026-12-02",
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 70,
+      "score": 56.7,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -522,11 +498,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 90,
+          "score": 50,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 30
+          "contribution": 16.7
         },
         {
           "key": "performance",
@@ -611,12 +587,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 9,
+      "score": 5,
       "max": 10,
-      "band": "very-strong",
+      "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-02",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

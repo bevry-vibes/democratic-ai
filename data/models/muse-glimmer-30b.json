@@ -19,7 +19,6 @@
     "modality:image",
     "modality:pdf",
     "modality:text",
-    "modality:video",
     "access:openrouter",
     "access:python",
     "licensing:commercial-safe",
@@ -35,8 +34,7 @@
     "modality": [
       "image",
       "pdf",
-      "text",
-      "video"
+      "text"
     ],
     "runtimes": [
       "openrouter",
@@ -84,13 +82,11 @@
       "llmgateway",
       "llmgateway-providers",
       "llmtr",
+      "modular",
       "nano-gpt",
-      "nvidia",
       "openrouter",
-      "requesty",
       "togetherai",
-      "vercel",
-      "vultr"
+      "vercel"
     ],
     "provider_models": {
       "aimlapi": [
@@ -154,8 +150,8 @@
           "id": "meta-models/Muse-Glimmer-30B",
           "name": "Muse Glimmer 30B",
           "cost": {
-            "input": 0.3,
-            "output": 1.2
+            "input": 0.25,
+            "output": 1.1
           }
         }
       ],
@@ -164,9 +160,9 @@
           "id": "meta/muse-glimmer-30b",
           "name": "Muse Glimmer 30B",
           "cost": {
-            "input": 0.3,
-            "output": 1.2,
-            "cache_read": 0.04
+            "input": 0.25,
+            "output": 1.1,
+            "cache_read": 0.03
           }
         }
       ],
@@ -212,6 +208,17 @@
           }
         }
       ],
+      "modular": [
+        {
+          "id": "meta-models/Muse-Glimmer-30B",
+          "name": "Muse Glimmer 30B",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.04
+          }
+        }
+      ],
       "nano-gpt": [
         {
           "id": "meta/muse-glimmer-30b",
@@ -223,34 +230,14 @@
           }
         }
       ],
-      "nvidia": [
-        {
-          "id": "meta/muse-glimmer-30b",
-          "name": "Muse Glimmer 30B",
-          "cost": {
-            "input": 0,
-            "output": 0
-          }
-        }
-      ],
       "openrouter": [
         {
           "id": "meta/muse-glimmer-30b",
           "name": "Muse Glimmer 30B",
           "cost": {
-            "input": 0.35,
-            "output": 1.5,
-            "cache_read": 0.04
-          }
-        }
-      ],
-      "requesty": [
-        {
-          "id": "muse-glimmer-30b",
-          "name": "Muse Glimmer 30B",
-          "cost": {
-            "input": 0,
-            "output": 0
+            "input": 0.25,
+            "output": 1.1,
+            "cache_read": 0.03
           }
         }
       ],
@@ -275,24 +262,14 @@
             "cache_read": 0.04
           }
         }
-      ],
-      "vultr": [
-        {
-          "id": "muse-glimmer-30b",
-          "name": "Muse Glimmer 30B",
-          "cost": {
-            "input": 0.25,
-            "output": 1
-          }
-        }
       ]
     },
     "gated": null
   },
   "syndication": {
-    "score": 7,
-    "points": 7,
-    "band": "strong",
+    "score": 5,
+    "points": 5,
+    "band": "moderate",
     "sources": [
       {
         "id": "models.dev",
@@ -309,13 +286,6 @@
         "self": false
       },
       {
-        "id": "llm-stats",
-        "url": "https://llm-stats.com/models/muse-glimmer-30b",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
         "weight": 0,
@@ -323,7 +293,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-11-26"
+    "checked_at": "2026-12-02"
   },
   "builds": [
     {
@@ -342,15 +312,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-      "retrieved_at": "2026-11-26"
+      "retrieved_at": "2026-12-02"
     }
   ],
-  "verified_at": "2026-11-26",
-  "updated_at": "2026-11-26",
+  "verified_at": "2026-12-02",
+  "updated_at": "2026-12-02",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 63.3,
+      "score": 56.7,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -362,11 +332,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 70,
+          "score": 50,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 23.3
+          "contribution": 16.7
         },
         {
           "key": "performance",
@@ -451,12 +421,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 7,
+      "score": 5,
       "max": 10,
-      "band": "strong",
+      "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-11-26",
+    "as_of": "2026-12-02",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }
