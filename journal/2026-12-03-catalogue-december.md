@@ -48,6 +48,6 @@ Ergo is the first US open-weight release in some time to lead the open field on 
 - Ant Ling's **Qwen3.8-27B-UBTree** is a speculative-decoding draft model, not a standalone service. It attaches to [Qwen3.8-27B](/models/qwen3-8-27b/) as a build.
 - **Ming-Image 0.1 Design** and **0.1 Design-Layer** fold into the 0.2 records with redirects.
 - The Underdog records return under the **LoyalAI** Hugging Face org after the lab moved from **ConwayResearch**. The stable model ids and X handles are unchanged.
-- Six records leave the 90-day window: **GLM-5.2**, **Qwen-Drive 1.0 4B**, **UI-Venus 2.9B**, **DSV4 Flash Vision**, and the two Ming-Image 0.1 pages that folded into 0.2. Three metadata-touched older repositories — **ARGenSeg-8B**, **Ornith-1.5-397B**, and **Trelis/tara** — carry `status:out-of-window` and did not become pages.
+- Six records leave the catalogue: **GLM-5.2**, **Qwen-Drive 1.0 4B**, **UI-Venus 2.9B**, and **DSV4 Flash Vision** leave the 90-day window, while the two **Ming-Image 0.1** pages fold into 0.2. Three metadata-touched older repositories — **ARGenSeg-8B**, **Ornith-1.5-397B**, and **Trelis/tara** — carry `status:out-of-window` and did not become pages.
 
 The review-model credential still returns HTTP 401, so the new records were tagged through `model_overrides` from their cards and licences. The X API was used only for the list snapshot and the cached timeline; the bookmark review used OpenCode Browse, and the 200 most recent bookmarks are cached outside the repository.
