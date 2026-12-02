@@ -1525,7 +1525,7 @@
       ],
       "x_url": "https://x.com/TencentHunyuan",
       "website": "https://hy.tencent.ai/",
-      "hugging_face": "tencent",
+      "hugging_face": null,
       "github": null,
       "domains": [
         "language",
@@ -1537,7 +1537,7 @@
       ],
       "x_bio": "Tencent's foundation model for text, image, video, and 3D generation.",
       "x_followers": 61398,
-      "notes": "Tencent's Hy foundation-model lab; open Hy4, Hy-MT3, WeMM, and WePocket releases. Owner-vetted for the X list on 3 December 2026.",
+      "notes": "Tencent's Hy foundation-model lab; open Hy4, Hy-MT3, WeMM, and WePocket releases. Followed on X; the tencent Hugging Face org carries many vertical fine-tunes and builds, so the catalogue follows named open roots through seeds.",
       "verified_at": "2026-12-03",
       "hf_followed": false
     }

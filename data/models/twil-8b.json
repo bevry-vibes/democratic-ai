@@ -67,10 +67,17 @@
     "gated": null
   },
   "syndication": {
-    "score": 0,
-    "points": 0,
-    "band": "self-only",
+    "score": 1,
+    "points": 1,
+    "band": "weak",
     "sources": [
+      {
+        "id": "research",
+        "url": "https://arxiv.org/abs/2607.02770",
+        "weight": 1,
+        "kind": "research",
+        "self": false
+      },
       {
         "id": "hugging-face",
         "url": "https://huggingface.co/webAI-Official/TwIL-8B",
@@ -108,7 +115,7 @@
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 36.7,
+      "score": 40,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -120,11 +127,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 0,
+          "score": 10,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 0
+          "contribution": 3.3
         },
         {
           "key": "performance",
@@ -209,9 +216,9 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 0,
+      "score": 1,
       "max": 10,
-      "band": "self-only",
+      "band": "weak",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
     "as_of": "2026-12-02",

@@ -63,8 +63,8 @@
     "gated": null
   },
   "syndication": {
-    "score": 3,
-    "points": 3,
+    "score": 4,
+    "points": 4,
     "band": "emerging",
     "sources": [
       {
@@ -72,6 +72,13 @@
         "url": "https://agent-detect.bevry.me/model/ling261t",
         "weight": 3,
         "kind": "registry",
+        "self": false
+      },
+      {
+        "id": "research",
+        "url": "https://arxiv.org/abs/2606.15079",
+        "weight": 1,
+        "kind": "research",
         "self": false
       },
       {
@@ -97,7 +104,7 @@
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 50,
+      "score": 53.3,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -109,11 +116,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 30,
+          "score": 40,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 10
+          "contribution": 13.3
         },
         {
           "key": "performance",
@@ -198,7 +205,7 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 3,
+      "score": 4,
       "max": 10,
       "band": "emerging",
       "note": "Independent listings, not quality. The model's own host has weight 0."

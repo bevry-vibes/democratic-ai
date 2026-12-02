@@ -51,6 +51,8 @@
     "davanstrien/ocr-decision-0.8b": "A 0.8B Apache-2.0 decision model for pre-OCR page triage, PDF text-layer auditing, and post-OCR verification in one forward pass.",
     "reflection/Iris-Content-Guard": "Reflection's open-weight safety classifier for user-assistant conversations, scoring content against a policy with earlier messages as context in one forward pass.",
     "reflection/Iris-Cyber-Probe": "Reflection's open-weight safety probe for Beam 1.0 that reads internal activations and emits a cyber-offence logit per scored token.",
-    "mistralai/Mistral-Multimodal-Embed-1B": "Mistral's 1.24B open-weight dual encoder mapping multilingual text, images, and video into one embedding space for retrieval and zero-shot classification."
+    "mistralai/Mistral-Multimodal-Embed-1B": "Mistral's 1.24B open-weight dual encoder mapping multilingual text, images, and video into one embedding space for retrieval and zero-shot classification.",
+    "fishaudio/drama-3": "Fish Audio's 35B-parameter (3B active) multilingual text-to-speech model for multi-speaker scenes and long-form content, released under the Fish Audio Research License for non-commercial use.",
+    "tencent/Hy4": "Tencent's 770B-parameter (49B active) native-multimodal Hy4 model with a 1M-token context, released under the Tencent Hy License."
   }
 }

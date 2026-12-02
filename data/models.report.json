@@ -1,10 +1,10 @@
 {
-  "aliases_folded": 7,
-  "pull_id": "20261202T182808Z",
-  "generated_at": "2026-12-02T18:32:10.313Z",
-  "roots": 296,
-  "builds_attached": 213,
-  "builds_unmatched": 204,
+  "aliases_folded": 8,
+  "pull_id": "20261202T195619Z",
+  "generated_at": "2026-12-02T19:59:13.296Z",
+  "roots": 298,
+  "builds_attached": 218,
+  "builds_unmatched": 202,
   "builds_unmatched_samples": [
     "LoyalAI/woof-textfiller-4B-4bit-v2.1",
     "LoyalAI/woof-textfiller-0.8B-4bit-v2.1",
@@ -38,7 +38,7 @@
     "FluidInference/d3-coreml"
   ],
   "skipped": {
-    "builds": 417,
+    "builds": 420,
     "probes": 31,
     "documentation": 1,
     "out_of_window": 25

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:30:24.036Z",
-  "pull_id": "20261202T182808Z",
+  "updated_at": "2026-12-02T19:58:07.857Z",
+  "pull_id": "20261202T195619Z",
   "method": {
     "note": "A count of independent listings and evidence. It is not a quality score, a reciprocity tier, or a measure of weights openness.",
     "weights": {
@@ -32,22 +32,22 @@
     }
   ],
   "counts": {
-    "models": 327,
-    "builds_and_probes_skipped": 449,
-    "average_score": 1.16,
+    "models": 331,
+    "builds_and_probes_skipped": 451,
+    "average_score": 1.32,
     "bands": {
-      "self-only": 255,
+      "self-only": 207,
+      "weak": 55,
       "moderate": 19,
       "emerging": 25,
-      "strong": 24,
-      "weak": 4
+      "strong": 25
     },
     "sources": {
-      "hugging-face": 327,
-      "models.dev": 62,
-      "agent-detect": 38,
-      "openrouter": 36,
-      "research": 6
+      "hugging-face": 331,
+      "research": 58,
+      "models.dev": 63,
+      "agent-detect": 39,
+      "openrouter": 37
     }
   },
   "models": {
@@ -692,6 +692,42 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/stepfun-ai/Step-5-Preview",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "tencent/Hy4": {
+      "score": 8,
+      "points": 8,
+      "band": "strong",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/tencent/hy4",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/hy4",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/tencent/hy4",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/Hy4",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -1466,6 +1502,35 @@
       ],
       "checked_at": "2026-12-02"
     },
+    "inclusionAI/Ling-2.6-1T": {
+      "score": 4,
+      "points": 4,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/ling261t",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2606.15079",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-2.6-1T",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
     "mistralai/Ministral-3-14B-Instruct-2512": {
       "score": 4,
       "points": 4,
@@ -1568,28 +1633,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/Amazon-FMR/Ergo",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Ling-2.6-1T": {
-      "score": 3,
-      "points": 3,
-      "band": "emerging",
-      "sources": [
-        {
-          "id": "agent-detect",
-          "url": "https://agent-detect.bevry.me/model/ling261t",
-          "weight": 3,
-          "kind": "registry",
-          "self": false
-        },
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-2.6-1T",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -2059,6 +2102,204 @@
       ],
       "checked_at": "2026-12-02"
     },
+    "baidu/ERNIE-5.5-Flash-Base": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2610.17959",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "baidu/Unlimited-OCR": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2606.23050",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/baidu/Unlimited-OCR",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "baidu/Unlimited-OCR-2": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2610.39308",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/baidu/Unlimited-OCR-2",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "bosonai/higgs-audio-v2-tokenizer": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2406.02430",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/bosonai/higgs-audio-v2-tokenizer",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Edge0/Audio8-TTS-Realistic-Air": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2610.14776",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Edge0/Edge0-35B-A3B-preview": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2609.18063",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Edge0/Edge0-35B-A3B-preview",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Edge0/Edge0-8B-A1B-preview": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2609.18063",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Edge0/Edge0-8B-A1B-preview",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "facebook/seamless-m4t-v2-large": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2312.05187",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/facebook/seamless-m4t-v2-large",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "higurashi-ai/FastDialogueSidon": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2604.09344",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/higurashi-ai/FastDialogueSidon",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
     "inclusionAI/ARGenSeg-8B": {
       "score": 1,
       "points": 1,
@@ -2074,6 +2315,644 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/ARGenSeg-8B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Duo-1.0-causal-base": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2611.15131",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.0-causal-base",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Duo-1.0-distill": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2611.15131",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.0-distill",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Duo-1.2-causal-base": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2611.15131",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/invoker-render-1.0": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2611.22925",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/invoker-render-1.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-1T": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2507.17702",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-1T",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-2.6-flash": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2606.15079",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-2.6-flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-3.0-flash-UBTree": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2609.39972",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-UBTree",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-3.0-tiny-UBTree": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2609.39972",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.0-tiny-UBTree",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ling-mini-2.0": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2507.17702",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ling-mini-2.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/LLaDA-Image": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2609.03796",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/LLaDA-Image",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/LLaDA-Image-Turbo": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2609.03796",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/LLaDA-Image-Turbo",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/LLaDA-UI": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2609.13287",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/LLaDA-UI",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ming-flash-omni-2.0": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2506.09344",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ming-flash-omni-Preview": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2510.24821",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-Preview",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ming-UniVision-16B-A3B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2510.06590",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ming-UniVision-16B-A3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Realtime-Venus": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2609.13814",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Realtime-Venus",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ring-2.6-1T": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2606.15079",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/Ring-flash-2.0": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2510.18855},",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/Ring-flash-2.0",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/ZoomGain-4B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/html/2611.14076v1",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/ZoomGain-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/ZoomGain-9B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/html/2611.14076v1",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/ZoomGain-9B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/ZwZ-2B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2602.11858",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/ZwZ-2B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/ZwZ2-27B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2610.37037",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/ZwZ2-27B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/ZwZ2-4B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2610.37037",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/ZwZ2-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "inclusionAI/ZwZ2-9B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2610.37037",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/inclusionAI/ZwZ2-9B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2.5-VL-3B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/pdf/2305.03393",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LiquidAI/LFM2.5-VL-3B-DSpark": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2603.14989",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B-DSpark",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "LoyalAI/Underdog-Bark-3.0-Clean": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2406.08820",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/LoyalAI/Underdog-Bark-3.0-Clean",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "meituan-longcat/LongCat-Next": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2603.27538",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/meituan-longcat/LongCat-Next",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "meta-models/Muse-Glimmer-30B-assistant": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2504.13181",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B-assistant",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -2125,6 +3004,292 @@
       ],
       "checked_at": "2026-12-02"
     },
+    "webAI-Official/TwIL-8B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2607.02770",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/webAI-Official/TwIL-8B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-7B-Base": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2505.07608",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-Base",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-7B-MTPs": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2505.07608",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-MTPs",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-7B-RL": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2505.07608",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-7B-RL-0530": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2505.07608",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL-0530",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-7B-RL-Zero": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2505.07608",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL-Zero",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-7B-SFT": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2505.07608",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-SFT",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-VL-7B-RL": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2506.03569},",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-VL-7B-RL-2508": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2506.03569},",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL-2508",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-VL-7B-SFT": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2506.03569},",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-SFT",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "XiaomiMiMo/MiMo-VL-7B-SFT-2508": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2506.03569},",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-SFT-2508",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "zai-org/GLM-OCR": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2603.10910",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/zai-org/GLM-OCR",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "Zyphra/fusealign": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2609.33650",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Zyphra/fusealign",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
     "allenai/DR-Tulu2-4B": {
       "score": 0,
       "points": 0,
@@ -2155,51 +3320,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "baidu/ERNIE-5.5-Flash-Base": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Base",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "baidu/Unlimited-OCR": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/baidu/Unlimited-OCR",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "baidu/Unlimited-OCR-2": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/baidu/Unlimited-OCR-2",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "baidu/Unlimited-SVG": {
       "score": 0,
       "points": 0,
@@ -2208,21 +3328,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/baidu/Unlimited-SVG",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "bosonai/higgs-audio-v2-tokenizer": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/bosonai/higgs-audio-v2-tokenizer",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -2590,51 +3695,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "Edge0/Audio8-TTS-Realistic-Air": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Edge0/Audio8-TTS-Realistic-Air",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "Edge0/Edge0-35B-A3B-preview": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Edge0/Edge0-35B-A3B-preview",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "Edge0/Edge0-8B-A1B-preview": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Edge0/Edge0-8B-A1B-preview",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "facebook/nllb-200-3.3B": {
       "score": 0,
       "points": 0,
@@ -2680,14 +3740,29 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "facebook/seamless-m4t-v2-large": {
+    "fishaudio/drama-3": {
       "score": 0,
       "points": 0,
       "band": "self-only",
       "sources": [
         {
           "id": "hugging-face",
-          "url": "https://huggingface.co/facebook/seamless-m4t-v2-large",
+          "url": "https://huggingface.co/fishaudio/drama-3",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
+    "fishaudio/s2-pro": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/fishaudio/s2-pro",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -2845,21 +3920,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "higurashi-ai/FastDialogueSidon": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/higurashi-ai/FastDialogueSidon",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "higurashi-ai/Haru-4B": {
       "score": 0,
       "points": 0,
@@ -2868,66 +3928,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Duo-1.0-causal-base": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Duo-1.0-causal-base",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Duo-1.0-distill": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Duo-1.0-distill",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Duo-1.2-causal-base": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Duo-1.2-causal-base",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/invoker-render-1.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/invoker-render-1.0",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -2965,21 +3965,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "inclusionAI/Ling-1T": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-1T",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "inclusionAI/Ling-2.5-1T": {
       "score": 0,
       "points": 0,
@@ -2995,21 +3980,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "inclusionAI/Ling-2.6-flash": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-2.6-flash",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "inclusionAI/Ling-3.0-flash-dspark": {
       "score": 0,
       "points": 0,
@@ -3018,36 +3988,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-dspark",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Ling-3.0-flash-UBTree": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-UBTree",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Ling-3.0-tiny-UBTree": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-3.0-tiny-UBTree",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -3078,66 +4018,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/Ling-flash-2.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Ling-mini-2.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ling-mini-2.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/LLaDA-Image": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/LLaDA-Image",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/LLaDA-Image-Turbo": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/LLaDA-Image-Turbo",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/LLaDA-UI": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/LLaDA-UI",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -3250,36 +4130,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "inclusionAI/Ming-flash-omni-2.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-2.0",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Ming-flash-omni-Preview": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ming-flash-omni-Preview",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "inclusionAI/Ming-Image-0.1-Design": {
       "score": 0,
       "points": 0,
@@ -3370,36 +4220,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "inclusionAI/Ming-UniVision-16B-A3B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ming-UniVision-16B-A3B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Realtime-Venus": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Realtime-Venus",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "inclusionAI/Ring-1T": {
       "score": 0,
       "points": 0,
@@ -3423,36 +4243,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/Ring-2.5-1T",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Ring-2.6-1T": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/Ring-flash-2.0": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/Ring-flash-2.0",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -3520,66 +4310,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "inclusionAI/ZoomGain-4B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/ZoomGain-4B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/ZoomGain-9B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/ZoomGain-9B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/ZwZ-2B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/ZwZ-2B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/ZwZ2-27B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/ZwZ2-27B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "inclusionAI/ZwZ2-27B-Qwen3.8": {
       "score": 0,
       "points": 0,
@@ -3588,36 +4318,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/ZwZ2-4B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/ZwZ2-4B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "inclusionAI/ZwZ2-9B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/ZwZ2-9B",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -3955,36 +4655,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "LiquidAI/LFM2.5-VL-3B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "LiquidAI/LFM2.5-VL-3B-DSpark": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LiquidAI/LFM2.5-VL-3B-DSpark",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "LiquidAI/LFM3-1.7B-Base": {
       "score": 0,
       "points": 0,
@@ -4150,21 +4820,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "LoyalAI/Underdog-Bark-3.0-Clean": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/LoyalAI/Underdog-Bark-3.0-Clean",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "LoyalAI/Underdog-Bark-3.0-Plus": {
       "score": 0,
       "points": 0,
@@ -4315,21 +4970,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "meituan-longcat/LongCat-Next": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/meituan-longcat/LongCat-Next",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "meituan-longcat/LongCat-Video-Avatar-1.6": {
       "score": 0,
       "points": 0,
@@ -4338,21 +4978,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "meta-models/Muse-Glimmer-30B-assistant": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B-assistant",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -5215,6 +5840,21 @@
       ],
       "checked_at": "2026-12-02"
     },
+    "tencent/Hy4-base": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/Hy4-base",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-02"
+    },
     "tencent/Hy4-flash-base": {
       "score": 0,
       "points": 0,
@@ -5425,21 +6065,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "webAI-Official/TwIL-8B": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/webAI-Official/TwIL-8B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "webAI-Official/TwIL-LM2": {
       "score": 0,
       "points": 0,
@@ -5590,96 +6215,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "XiaomiMiMo/MiMo-7B-Base": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-Base",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-7B-MTPs": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-MTPs",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-7B-RL": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-7B-RL-0530": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL-0530",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-7B-RL-Zero": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL-Zero",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-7B-SFT": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-SFT",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "XiaomiMiMo/MiMo-Audio-7B-Base": {
       "score": 0,
       "points": 0,
@@ -5815,66 +6350,6 @@
       ],
       "checked_at": "2026-12-02"
     },
-    "XiaomiMiMo/MiMo-VL-7B-RL": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-VL-7B-RL-2508": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL-2508",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-VL-7B-SFT": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-SFT",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "XiaomiMiMo/MiMo-VL-7B-SFT-2508": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-SFT-2508",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
     "YatharthS/VelvetVoice": {
       "score": 0,
       "points": 0,
@@ -5883,36 +6358,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/YatharthS/VelvetVoice",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "zai-org/GLM-OCR": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/zai-org/GLM-OCR",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-02"
-    },
-    "Zyphra/fusealign": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/Zyphra/fusealign",
           "weight": 0,
           "kind": "host",
           "self": true

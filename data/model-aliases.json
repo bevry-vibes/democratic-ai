@@ -58,6 +58,14 @@
       "canonical_hugging_face": "inclusionAI/Ming-Image-0.2-Design-Layer",
       "relation": "previous release",
       "note": "Ming-Image 0.2 Design-Layer supersedes the 0.1 layer model with finer character and object decomposition."
+    },
+    {
+      "id": "s2-pro",
+      "canonical_id": "drama-3",
+      "hugging_face": "fishaudio/s2-pro",
+      "canonical_hugging_face": "fishaudio/drama-3",
+      "relation": "previous release",
+      "note": "Drama 3 is Fish Audio's next-generation TTS; S2 Pro remains available under the same research licence."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T18:30:23.935Z",
-  "pull_id": "20261202T182808Z",
+  "updated_at": "2026-12-02T19:58:07.713Z",
+  "pull_id": "20261202T195619Z",
   "sources": {
     "models_dev": {
       "url": "https://models.dev/api.json",
@@ -17,10 +17,10 @@
     }
   },
   "counts": {
-    "models": 219,
-    "with_models_dev": 203,
-    "with_agent_detect": 121,
-    "unmatched": 557
+    "models": 221,
+    "with_models_dev": 205,
+    "with_agent_detect": 123,
+    "unmatched": 561
   },
   "models": {
     "Amazon-FMR/Ergo": {
@@ -47742,6 +47742,305 @@
         ]
       }
     },
+    "tencent/Hy4": {
+      "models_dev": "https://models.dev/models/tencent/hy4",
+      "agent_detect": "https://agent-detect.bevry.me/model/hy4",
+      "providers": [
+        "concentrate",
+        "crossmodel",
+        "deepinfra",
+        "edenai",
+        "huggingface",
+        "kenari",
+        "kilo",
+        "llmgateway",
+        "llmgateway-providers",
+        "nan",
+        "nano-gpt",
+        "novita-ai",
+        "ollama-cloud",
+        "opencode-go",
+        "openrouter",
+        "orcarouter",
+        "requesty",
+        "tencent-token-plan",
+        "tencent-token-plan-intl",
+        "tencent-tokenhub",
+        "togetherai",
+        "venice",
+        "vercel"
+      ],
+      "provider_models": {
+        "concentrate": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "crossmodel": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.96,
+              "output": 2.88,
+              "cache_read": 0.048,
+              "cache_write": 0.96
+            }
+          }
+        ],
+        "deepinfra": [
+          {
+            "id": "tencent/Hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "edenai": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "huggingface": [
+          {
+            "id": "tencent/Hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501
+            }
+          }
+        ],
+        "kenari": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.3429,
+              "output": 1.2,
+              "cache_read": 0.0343
+            }
+          }
+        ],
+        "kilo": [
+          {
+            "id": "tencent/hy4",
+            "name": "Tencent: Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "llmgateway": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "llmgateway-providers": [
+          {
+            "id": "deepinfra/hy4",
+            "name": "Hy4 (DeepInfra)",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          },
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4 (Tencent Cloud)",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          },
+          {
+            "id": "together-ai/hy4",
+            "name": "Hy4 (Together AI)",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "nan": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 1.170936,
+              "output": 3.511404,
+              "cache_read": 0.058968
+            }
+          }
+        ],
+        "nano-gpt": [
+          {
+            "id": "tencent/hy4",
+            "name": "Tencent Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "novita-ai": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "ollama-cloud": [
+          {
+            "id": "hy4",
+            "name": "hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "opencode-go": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "openrouter": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "orcarouter": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "requesty": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042,
+              "cache_write": 0.834
+            }
+          }
+        ],
+        "tencent-token-plan": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.898298,
+              "output": 2.694894,
+              "cache_read": 0.044915
+            }
+          }
+        ],
+        "tencent-token-plan-intl": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": null
+          }
+        ],
+        "tencent-tokenhub": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "togetherai": [
+          {
+            "id": "tencent/Hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "venice": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 1.0425,
+              "output": 3.12625,
+              "cache_read": 0.0525
+            }
+          }
+        ],
+        "vercel": [
+          {
+            "id": "tencent/hy4",
+            "name": "Tencent Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ]
+      }
+    },
     "tencent/Hy4-flash": {
       "models_dev": "https://models.dev/models/tencent/hy4-flash",
       "agent_detect": "https://agent-detect.bevry.me/model/hy4flash",
@@ -48263,6 +48562,305 @@
               "input": 0.07,
               "output": 0.281,
               "cache_read": 0.01
+            }
+          }
+        ]
+      }
+    },
+    "tencent/Hy4-FP8": {
+      "models_dev": "https://models.dev/models/tencent/hy4",
+      "agent_detect": "https://agent-detect.bevry.me/model/hy4",
+      "providers": [
+        "concentrate",
+        "crossmodel",
+        "deepinfra",
+        "edenai",
+        "huggingface",
+        "kenari",
+        "kilo",
+        "llmgateway",
+        "llmgateway-providers",
+        "nan",
+        "nano-gpt",
+        "novita-ai",
+        "ollama-cloud",
+        "opencode-go",
+        "openrouter",
+        "orcarouter",
+        "requesty",
+        "tencent-token-plan",
+        "tencent-token-plan-intl",
+        "tencent-tokenhub",
+        "togetherai",
+        "venice",
+        "vercel"
+      ],
+      "provider_models": {
+        "concentrate": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "crossmodel": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.96,
+              "output": 2.88,
+              "cache_read": 0.048,
+              "cache_write": 0.96
+            }
+          }
+        ],
+        "deepinfra": [
+          {
+            "id": "tencent/Hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "edenai": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "huggingface": [
+          {
+            "id": "tencent/Hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501
+            }
+          }
+        ],
+        "kenari": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.3429,
+              "output": 1.2,
+              "cache_read": 0.0343
+            }
+          }
+        ],
+        "kilo": [
+          {
+            "id": "tencent/hy4",
+            "name": "Tencent: Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "llmgateway": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "llmgateway-providers": [
+          {
+            "id": "deepinfra/hy4",
+            "name": "Hy4 (DeepInfra)",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          },
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4 (Tencent Cloud)",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          },
+          {
+            "id": "together-ai/hy4",
+            "name": "Hy4 (Together AI)",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "nan": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 1.170936,
+              "output": 3.511404,
+              "cache_read": 0.058968
+            }
+          }
+        ],
+        "nano-gpt": [
+          {
+            "id": "tencent/hy4",
+            "name": "Tencent Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "novita-ai": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "ollama-cloud": [
+          {
+            "id": "hy4",
+            "name": "hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "opencode-go": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "openrouter": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
+            }
+          }
+        ],
+        "orcarouter": [
+          {
+            "id": "tencent/hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "requesty": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042,
+              "cache_write": 0.834
+            }
+          }
+        ],
+        "tencent-token-plan": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.898298,
+              "output": 2.694894,
+              "cache_read": 0.044915
+            }
+          }
+        ],
+        "tencent-token-plan-intl": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": null
+          }
+        ],
+        "tencent-tokenhub": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "togetherai": [
+          {
+            "id": "tencent/Hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
+            }
+          }
+        ],
+        "venice": [
+          {
+            "id": "hy4",
+            "name": "Hy4",
+            "cost": {
+              "input": 1.0425,
+              "output": 3.12625,
+              "cache_read": 0.0525
+            }
+          }
+        ],
+        "vercel": [
+          {
+            "id": "tencent/hy4",
+            "name": "Tencent Hy4",
+            "cost": {
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
             }
           }
         ]

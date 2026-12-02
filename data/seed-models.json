@@ -44,6 +44,12 @@
     "inclusionAI/Ming-Image-0.2-Design-Layer",
     "baidu/Unlimited-SVG",
     "FunAudioLLM/Qwen-Audio-3.1-Jev",
-    "davanstrien/ocr-decision-0.8b"
+    "davanstrien/ocr-decision-0.8b",
+    "fishaudio/drama-3",
+    "fishaudio/drama-3-int4",
+    "fishaudio/s2-pro",
+    "tencent/Hy4",
+    "tencent/Hy4-base",
+    "tencent/Hy4-FP8"
   ]
 }
