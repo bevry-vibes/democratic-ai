@@ -252,7 +252,23 @@ function licenseClass(id: string): string {
   return "unknown"
 }
 
-function tierFor(license: string): { tier: string; weights: string; data: string; code: string } {
+interface OpennessOverride {
+  weights: string
+  training_data: string
+  training_code: string
+  tier: string
+  evidence?: string[]
+}
+
+interface Tier {
+  tier: string
+  weights: string
+  data: string
+  code: string
+  evidence?: string[]
+}
+
+function tierFor(license: string): Tier {
   const cls = licenseClass(license)
   if (cls === "unknown") {
     // The weights are on Hugging Face. An unknown licence does not make the
@@ -381,6 +397,18 @@ async function main(): Promise<void> {
   let seedSummaries: Record<string, string> = {}
   try {
     seedSummaries = (JSON.parse(await Deno.readTextFile("data/seed-summaries.json")) as { summaries?: Record<string, string> }).summaries ?? {}
+  } catch {
+    // optional
+  }
+  let seedDates: Record<string, string> = {}
+  try {
+    seedDates = (JSON.parse(await Deno.readTextFile("data/seed-dates.json")) as { dates?: Record<string, string> }).dates ?? {}
+  } catch {
+    // optional
+  }
+  let opennessOverrides: Record<string, OpennessOverride> = {}
+  try {
+    opennessOverrides = (JSON.parse(await Deno.readTextFile("data/openness-overrides.json")) as { models?: Record<string, OpennessOverride> }).models ?? {}
   } catch {
     // optional
   }
@@ -543,7 +571,10 @@ async function main(): Promise<void> {
     const modelTags = tagList([...enriched])
     const licenseTag = tags.find((tag) => tag.startsWith("license:"))
     const licenseId = licenseTag ? licenseTag.slice("license:".length) : (await cardLicense(sourceId)) ?? "unknown"
-    const tier = tierFor(licenseId)
+    const override = opennessOverrides[sourceId]
+    const tier: Tier = override
+      ? { tier: override.tier, weights: override.weights, data: override.training_data, code: override.training_code, evidence: override.evidence }
+      : tierFor(licenseId)
     const tasks = modelTags.filter((tag) => tag.startsWith("task:")).map((tag) => tag.slice(5))
     const languages = modelTags.filter((tag) => tag.startsWith("language:")).map((tag) => tag.slice(9))
     const modalities = modelTags.filter((tag) => tag.startsWith("modality:")).map((tag) => tag.slice(9))
@@ -594,7 +625,7 @@ async function main(): Promise<void> {
         }
       }),
       organization: orgId,
-      released: root.item.published_at ? root.item.published_at.slice(0, 10) : null,
+      released: seedDates[sourceId] ?? (root.item.published_at ? root.item.published_at.slice(0, 10) : null),
       summary,
       tags: modelTags,
       capabilities: {
@@ -623,7 +654,7 @@ async function main(): Promise<void> {
         training_code: tier.code,
         tier: tier.tier,
         tier_method: "reciprocity-v1",
-        evidence: [`https://huggingface.co/${sourceId}`],
+        evidence: tier.evidence ?? [`https://huggingface.co/${sourceId}`],
       },
       lineage: lineageFrom(item.source_meta ?? {}),
       access: {
@@ -670,7 +701,7 @@ async function main(): Promise<void> {
       context_tokens: md?.limit?.context ?? null,
       params_b: paramsB,
       ...(weightsGb != null ? { weights_gb: weightsGb } : {}),
-      released: root.item.published_at ? root.item.published_at.slice(0, 10) : null,
+      released: seedDates[sourceId] ?? (root.item.published_at ? root.item.published_at.slice(0, 10) : null),
       aliases: [sourceId, ...folded.map((alias) => alias.hugging_face)],
       releases: folded.length,
       models_dev: link.models_dev ?? null,
