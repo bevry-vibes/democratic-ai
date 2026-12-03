@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "x_list": {
     "id": "2084302656580034676",
     "name": "Democratic AI",
@@ -1539,6 +1539,34 @@
       "x_followers": 61398,
       "notes": "Tencent's Hy foundation-model lab; open Hy4, Hy-MT3, WeMM, and WePocket releases. Followed on X; the tencent Hugging Face org carries many vertical fine-tunes and builds, so the catalogue follows named open roots through seeds.",
       "verified_at": "2026-12-03",
+      "hf_followed": false
+    },
+    {
+      "id": "openeurollm",
+      "name": "OpenEuroLLM",
+      "kind": "organization",
+      "roles": [
+        "model-lab",
+        "consortium"
+      ],
+      "x": [
+        "OpenEuroLLM"
+      ],
+      "x_url": "https://x.com/OpenEuroLLM",
+      "website": "https://openeurollm.eu/",
+      "hugging_face": null,
+      "github": "OpenEuroLLM",
+      "domains": [
+        "language"
+      ],
+      "contexts": [
+        "sovereign",
+        "reproducible"
+      ],
+      "x_bio": "Transparent AI for Europe",
+      "x_followers": 0,
+      "notes": "European consortium building fully open multilingual models; followed on X and GitHub. The Hugging Face org carries many intermediate checkpoints and ablations, so named roots are seeded instead of pulling the whole org.",
+      "verified_at": "2026-12-04",
       "hf_followed": false
     }
   ],

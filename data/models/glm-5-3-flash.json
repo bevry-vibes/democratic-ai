@@ -500,15 +500,6 @@
             "output": 0.5,
             "cache_read": 0.03
           }
-        },
-        {
-          "id": "z-ai/glm-5.3-flashx",
-          "name": "GLM-5.3-FlashX",
-          "cost": {
-            "input": 0.37,
-            "output": 1.25,
-            "cache_read": 0.075
-          }
         }
       ],
       "concentrate": [
@@ -561,9 +552,9 @@
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.09,
-            "output": 0.3,
-            "cache_read": 0.018
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
           }
         }
       ],
@@ -740,7 +731,8 @@
           "name": "GLM-5.3-Flash",
           "cost": {
             "input": 0.0356,
-            "output": 0.0815
+            "output": 0.0815,
+            "cache_read": 0.03
           }
         }
       ],
@@ -1307,15 +1299,6 @@
             "output": 0.5,
             "cache_read": 0.03
           }
-        },
-        {
-          "id": "zai-org/glm-5.3-flashX",
-          "name": "GLM 5.3 FlashX",
-          "cost": {
-            "input": 0.37,
-            "output": 1.25,
-            "cache_read": 0.075
-          }
         }
       ],
       "nvidia": [
@@ -1344,8 +1327,8 @@
           "id": "z-ai/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.0975,
-            "output": 0.26
+            "input": 0.0546,
+            "output": 0.2392
           }
         }
       ],
@@ -1353,15 +1336,6 @@
         {
           "id": "z-ai/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
-          "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cache_read": 0.03
-          }
-        },
-        {
-          "id": "z-ai/glm-5.3-flashx",
-          "name": "GLM-5.3-FlashX",
           "cost": {
             "input": 0.15,
             "output": 0.5,
@@ -1911,15 +1885,6 @@
             "output": 0.5,
             "cache_read": 0.03
           }
-        },
-        {
-          "id": "zai/glm-5.3-flashx",
-          "name": "GLM 5.3 FlashX",
-          "cost": {
-            "input": 0.37,
-            "output": 1.25,
-            "cache_read": 0.075
-          }
         }
       ],
       "vivgrid": [
@@ -2018,16 +1983,6 @@
             "cache_read": 0.03,
             "cache_write": 0
           }
-        },
-        {
-          "id": "glm-5.3-flashx",
-          "name": "GLM-5.3-FlashX",
-          "cost": {
-            "input": 0.37,
-            "output": 1.25,
-            "cache_read": 0.075,
-            "cache_write": 0
-          }
         }
       ],
       "zai-coding-plan": [
@@ -2051,15 +2006,6 @@
             "output": 0.25,
             "cache_read": 0.015
           }
-        },
-        {
-          "id": "z-ai/glm-5.3-flashx",
-          "name": "GLM 5.3 FlashX",
-          "cost": {
-            "input": 0.375,
-            "output": 1.25,
-            "cache_read": 0.075
-          }
         }
       ],
       "zerogpu": [
@@ -2080,16 +2026,6 @@
             "input": 0.11952,
             "output": 0.41831,
             "cache_read": 0.03436,
-            "cache_write": 0
-          }
-        },
-        {
-          "id": "glm-5.3-flashx",
-          "name": "GLM-5.3-FlashX",
-          "cost": {
-            "input": 0.29879,
-            "output": 1.04577,
-            "cache_read": 0.08516,
             "cache_write": 0
           }
         }
@@ -2154,7 +2090,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [
     {
@@ -2184,11 +2120,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
@@ -2306,7 +2242,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

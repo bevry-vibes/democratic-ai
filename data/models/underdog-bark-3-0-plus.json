@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "underdog-ai",
   "released": "2026-10-15",
-  "summary": "Underdog Bark 3.0 Plus Bark 3.0 Plus is state-of-the-art speech recognition under 1 GB: a 0.6B English model in a 180 MB download that averages 4.76 % word error across the Open ASR Leaderboard's seven English sets, more accurate than every other open model under 1 GB, and more accurate than NVIDIA's Parakeet TDT 0.6B v3 (4.94 %) and Qwen3-ASR-0.6B (5.16 %), which are 10 to 14 times its size.",
+  "summary": "",
   "tags": [
     "task:transcription",
     "domain:speech",
@@ -85,18 +85,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/LoyalAI/Underdog-Bark-3.0-Plus",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -206,7 +206,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

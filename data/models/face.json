@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "desert-ant-labs",
   "released": "2026-11-05",
-  "summary": "On-device face matching across a photo library or through a video.",
+  "summary": "",
   "tags": [
     "task:face-matching",
     "domain:vision",
@@ -69,32 +69,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [],
-  "usage": [
-    {
-      "language": "swift",
-      "code": "import Face\n\nlet face = Face()\nlet faces = try await face.faces(contentsOf: photoURL)   // or UIImage, NSImage, CGImage, Data\nfaces.first?.box          // in 0...1 of the image, origin top left\nfaces.first?.faceprint    // Codable, or .data (512 bytes) for your own database\n\nvar library = FaceLibrary()\nlibrary.add(faces, photo: asset.id, date: asset.creationDate)\nfor person in library.people(.prominent) {               // or .all\n    show(person.name, library.face(person.keyFace)?.box)\n}\n\nlibrary.name(person.id, \"Noor\")\nlibrary.confirm(faceID, is: person.id)         // \"This is Noor\"\nlibrary.reject(faceID, from: person.id)        // \"This is not Noor\"\nlibrary.merge(other.id, into: person.id)       // \"These are the same person\"\nlibrary.newPerson(from: faceID, named: \"Ana\")  // \"This is Ana\", someone new\nlibrary.suggestions(for: person.id)            // \"Is this also Noor?\"\nlibrary.remove(photo: deletedAsset.id)\nlibrary.person(for: newFace.faceprint)?.name   // \"Noor\", or nil for someone new"
-    },
-    {
-      "language": "swift",
-      "code": "let pixels = try ImagePixels(width: w, height: h, rgba: bytes)\nlet faces = try await face.faces(in: pixels)"
-    },
-    {
-      "language": "kotlin",
-      "code": "import ai.desertant.face.Face\n\nFace(context).use { face ->\n    val library = face.library()                       // or face.library(saved), face.library(rows, names)\n    library.add(face.faces(bitmap), photo = assetId, date = takenAt)\n    for (person in library.people(prominent = true)) show(person)\n    library.name(person.id, \"Noor\")\n    library.reject(faceId, person.id)                  // \"This is not Noor\"\n    library.newPerson(faceId, \"Ana\")                   // \"This is Ana\", someone new\n    library.person(newFace.faceprint)?.name            // \"Noor\"\n    val saved = library.save()                         // JSONObject\n}"
-    }
-  ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/desert-ant-labs/face",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -204,7 +190,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

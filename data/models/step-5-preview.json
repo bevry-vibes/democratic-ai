@@ -73,7 +73,6 @@
     "agent_detect": "https://agent-detect.bevry.me/model/step5preview",
     "providers": [
       "aihubmix",
-      "aimlapi",
       "commandcode",
       "edenai",
       "empiriolabs",
@@ -106,17 +105,6 @@
             "input": 1.08,
             "output": 3.0888,
             "cache_read": 0.054
-          }
-        }
-      ],
-      "aimlapi": [
-        {
-          "id": "stepfun/step-5-preview",
-          "name": "Step 5 Preview",
-          "cost": {
-            "input": 1.058,
-            "output": 2.8566,
-            "cache_read": 0.0529
           }
         }
       ],
@@ -182,6 +170,7 @@
           "cost": {
             "input": 1,
             "output": 2.7,
+            "reasoning": 0,
             "cache_read": 0.1
           }
         }
@@ -366,9 +355,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 6,
+    "points": 6,
+    "band": "moderate",
     "sources": [
       {
         "id": "models.dev",
@@ -385,13 +374,6 @@
         "self": false
       },
       {
-        "id": "openrouter",
-        "url": "https://openrouter.ai/stepfun/step-5-preview",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/stepfun-ai/Step-5-Preview",
         "weight": 0,
@@ -399,7 +381,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [
     {
@@ -425,15 +407,15 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/stepfun-ai/Step-5-Preview",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 50.4,
+      "score": 46.9,
       "coverage": 3,
       "weights": {
         "syndication": 15,
@@ -445,11 +427,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 60,
           "weight": 15,
           "included": true,
           "effective_weight": 17.6,
-          "contribution": 14.1
+          "contribution": 10.6
         },
         {
           "key": "performance",
@@ -549,12 +531,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 6,
       "max": 10,
-      "band": "strong",
+      "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

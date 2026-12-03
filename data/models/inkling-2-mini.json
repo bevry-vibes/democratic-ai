@@ -138,7 +138,8 @@
           "name": "Inkling 2 Mini",
           "cost": {
             "input": 0.06,
-            "output": 0.24
+            "output": 0.24,
+            "cache_read": 0.012
           }
         }
       ],
@@ -298,7 +299,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [
     {
@@ -361,11 +362,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "5 builds are attached.",
   "scorecard": {
     "overall": {
@@ -475,7 +476,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

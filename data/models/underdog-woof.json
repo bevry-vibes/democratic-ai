@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "underdog-ai",
   "released": "2026-11-05",
-  "summary": "Underdog Woof - 1,022x smaller than Fish Audio Drama 3 (41.5 GB), with 25% fewer word errors - 1.42% word error rate on Gradium TTS Hard Cases (English, Mira) - 13.8x faster than real time on one CPU thread (Juno), with no GPU, server or API key - 40.6 MB for the whole model, both voices included, and 402 MB of memory at peak while it runs (Juno) Underdog Woof is a small English text-to-speech mod",
+  "summary": "",
   "tags": [
     "task:speech-synthesis",
     "domain:speech",
@@ -72,28 +72,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [],
-  "usage": [
-    {
-      "language": "bash",
-      "code": "pip install numpy\nhf download ConwayResearch/Underdog-Woof --local-dir underdog-woof\ncd underdog-woof\npython -m underdog_woof \"Your order ships on March 3rd. Call 415-555-0199 with questions.\" -o hello.wav\npython -m underdog_woof \"Your order ships on March 3rd. Call 415-555-0199 with questions.\" --voice mira -o mira.wav"
-    },
-    {
-      "language": "python",
-      "code": "from underdog_woof import Woof\n\ntts = Woof(voice=\"mira\")   # \"juno\" (default) or \"mira\"\naudio = tts(\"Hey! Thanks for calling. How can I help you today?\", seed=0)   # float32 mono, 24 kHz\ntts.save(\"hello.wav\", audio)"
-    }
-  ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/LoyalAI/Underdog-Woof",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -203,7 +193,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "ant-ling",
   "released": "2026-11-12",
-  "summary": "Duo-1.0-causal-base A Reciprocal World Model for Full-Duplex Interaction Model Overview Duo is a full-duplex multimodal world model for real-time audio-visual interaction.",
+  "summary": "",
   "tags": [
     "task:real-time-interaction",
     "task:world-model",
@@ -64,17 +64,10 @@
     "gated": null
   },
   "syndication": {
-    "score": 1,
-    "points": 1,
-    "band": "weak",
+    "score": 0,
+    "points": 0,
+    "band": "self-only",
     "sources": [
-      {
-        "id": "research",
-        "url": "https://arxiv.org/abs/2611.15131",
-        "weight": 1,
-        "kind": "research",
-        "self": false
-      },
       {
         "id": "hugging-face",
         "url": "https://huggingface.co/inclusionAI/Duo-1.0-causal-base",
@@ -83,22 +76,22 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/inclusionAI/Duo-1.0-causal-base",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 40,
+      "score": 36.7,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -110,11 +103,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 10,
+          "score": 0,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 3.3
+          "contribution": 0
         },
         {
           "key": "performance",
@@ -199,12 +192,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 1,
+      "score": 0,
       "max": 10,
-      "band": "weak",
+      "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

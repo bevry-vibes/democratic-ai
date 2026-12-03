@@ -434,10 +434,9 @@
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
           "cost": {
-            "input": 2,
-            "output": 10,
-            "cache_read": 0.2,
-            "cache_write": 2
+            "input": 1.9,
+            "output": 9.5,
+            "cache_read": 0.19
           }
         }
       ],
@@ -506,8 +505,9 @@
           "id": "moonshotai/Kimi-K3.1-Pro",
           "name": "Kimi K3.1 Pro",
           "cost": {
-            "input": 1.24,
-            "output": 6.2
+            "input": 1.34,
+            "output": 6.7,
+            "cache_read": 0.134
           }
         }
       ],
@@ -1323,7 +1323,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [
     {
@@ -1342,11 +1342,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
@@ -1599,7 +1599,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

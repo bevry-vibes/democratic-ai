@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "note": "Curated one-line descriptions for seeded roots whose cards do not yield a clean opening sentence.",
   "summaries": {
     "google/madlad400-3b-mt": "MADLAD-400-3B-MT is a multilingual machine translation model based on T5, trained on 1 trillion tokens across more than 450 languages.",
@@ -53,6 +53,7 @@
     "reflection/Iris-Cyber-Probe": "Reflection's open-weight safety probe for Beam 1.0 that reads internal activations and emits a cyber-offence logit per scored token.",
     "mistralai/Mistral-Multimodal-Embed-1B": "Mistral's 1.24B open-weight dual encoder mapping multilingual text, images, and video into one embedding space for retrieval and zero-shot classification.",
     "fishaudio/drama-3": "Fish Audio's 35B-parameter (3B active) multilingual text-to-speech model for multi-speaker scenes and long-form content, released under the Fish Audio Research License for non-commercial use.",
-    "tencent/Hy4": "Tencent's 770B-parameter (49B active) native-multimodal Hy4 model with a 1M-token context, released under the Tencent Hy License."
+    "tencent/Hy4": "Tencent's 770B-parameter (49B active) native-multimodal Hy4 model with a 1M-token context, released under the Tencent Hy License.",
+    "openeurollm/prelude-base": "Prelude 9B is the OpenEuroLLM consortium's first model: a 9B dense, text-only base model trained on Leonardo for about 10T tokens across 35 languages, released with its training data, code, logs, and checkpoints under Apache-2.0."
   }
 }

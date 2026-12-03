@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "notes": "Rules for the first tagging pass. High precision first: a rule publishes a tag only when the source field or the text is specific. Everything else goes to needs_review. A human accepts the vocabulary before any tag is written to a model record.",
   "pipelines": {
     "text-generation": [
@@ -1245,6 +1245,36 @@
     "tencent/Hy4-base": [
       "status:build",
       "relation:conversion"
+    ],
+    "openeurollm/prelude-base": [
+      "task:text-generation",
+      "domain:language",
+      "modality:text",
+      "access:python",
+      "access:vllm",
+      "access:sglang",
+      "language:multilingual",
+      "context:sovereign",
+      "context:reproducible",
+      "licensing:commercial-safe"
+    ],
+    "Trelis/Duplex-text-1": [
+      "task:text-generation",
+      "task:tool-calling",
+      "task:real-time-interaction",
+      "domain:language",
+      "modality:text",
+      "access:python",
+      "family:qwen"
+    ],
+    "inclusionAI/LemonDecider-4B-preview": [
+      "task:structured-extraction",
+      "task:reasoning",
+      "domain:language",
+      "modality:text",
+      "access:python",
+      "family:qwen",
+      "licensing:commercial-safe"
     ]
   },
   "packager_orgs": [

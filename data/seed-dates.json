@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "notes": "Release dates for seeded roots whose Hugging Face repository predates the public announcement. The date is the announcement date, not the repository creation date.",
+  "dates": {
+    "openeurollm/prelude-base": "2026-12-03"
+  }
+}

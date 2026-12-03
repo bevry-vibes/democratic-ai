@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "tencent",
   "released": "2026-11-17",
-  "summary": "Tencent's 30B-parameter (3B active) multilingual translation MoE covering more than 90 languages, with Apache-2.0 weights.",
+  "summary": "Tencent Hy third-generation 30B-total, 3B-active mixture-of-experts translation model covering 102 languages",
   "tags": [
     "task:translation",
     "domain:language",
@@ -32,10 +32,10 @@
     "runtimes": [
       "python"
     ],
-    "tool_calling": null,
-    "reasoning": null,
+    "tool_calling": false,
+    "reasoning": false,
     "structured_output": null,
-    "context_tokens": null
+    "context_tokens": 8192
   },
   "footprint": {
     "params_b": 30,
@@ -61,17 +61,44 @@
   "lineage": [],
   "access": {
     "hugging_face": "tencent/Hy-MT3-30B-A3B",
-    "models_dev": null,
-    "agent_detect": null,
-    "providers": [],
-    "provider_models": {},
+    "models_dev": "https://models.dev/models/tencent/hy-mt3-30b-a3b",
+    "agent_detect": "https://agent-detect.bevry.me/model/hymt3",
+    "providers": [
+      "tencent-tokenhub"
+    ],
+    "provider_models": {
+      "tencent-tokenhub": [
+        {
+          "id": "hy-mt3-pro",
+          "name": "Hy-MT3 Pro",
+          "cost": {
+            "input": 0.074,
+            "output": 0.295
+          }
+        }
+      ]
+    },
     "gated": false
   },
   "syndication": {
-    "score": 0,
-    "points": 0,
-    "band": "self-only",
+    "score": 6,
+    "points": 6,
+    "band": "moderate",
     "sources": [
+      {
+        "id": "models.dev",
+        "url": "https://models.dev/models/tencent/hy-mt3-30b-a3b",
+        "weight": 3,
+        "kind": "registry",
+        "self": false
+      },
+      {
+        "id": "agent-detect",
+        "url": "https://agent-detect.bevry.me/model/hymt3",
+        "weight": 3,
+        "kind": "registry",
+        "self": false
+      },
       {
         "id": "hugging-face",
         "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B",
@@ -80,22 +107,22 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B",
-      "retrieved_at": "2026-12-02"
+      "retrieved_at": "2026-12-03"
     }
   ],
-  "verified_at": "2026-12-02",
-  "updated_at": "2026-12-02",
+  "verified_at": "2026-12-03",
+  "updated_at": "2026-12-03",
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 40,
+      "score": 60,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -107,11 +134,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 0,
+          "score": 60,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 0
+          "contribution": 20
         },
         {
           "key": "performance",
@@ -196,12 +223,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 0,
+      "score": 6,
       "max": 10,
-      "band": "self-only",
+      "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

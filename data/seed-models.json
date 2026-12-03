@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "note": "Curated roots for coverage gaps that the watchlist does not reach. They enter the normal pull, tagging, indexing, and scorecard pipeline.",
   "models": [
     "facebook/nllb-200-distilled-600M",
@@ -50,6 +50,7 @@
     "fishaudio/s2-pro",
     "tencent/Hy4",
     "tencent/Hy4-base",
-    "tencent/Hy4-FP8"
+    "tencent/Hy4-FP8",
+    "openeurollm/prelude-base"
   ]
 }

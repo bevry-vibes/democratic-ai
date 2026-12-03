@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "notes": "Evidence-backed openness overrides for releases whose training data and code are open but not inferable from Hugging Face metadata. The override is manual; the evidence links are the sources.",
+  "models": {
+    "openeurollm/prelude-base": {
+      "weights": "open-weight",
+      "training_data": "open",
+      "training_code": "open",
+      "tier": "commons",
+      "evidence": [
+        "https://huggingface.co/openeurollm/prelude-base",
+        "https://openeurollm.eu/blog/prelude-announcement",
+        "https://github.com/OpenEuroLLM/oellm-autoexp",
+        "https://github.com/OpenEuroLLM/training-data-collection",
+        "https://github.com/OpenEuroLLM/training-data-packer"
+      ]
+    }
+  }
+}
