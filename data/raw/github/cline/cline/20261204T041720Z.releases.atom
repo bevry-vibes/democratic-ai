@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/cline/cline/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/cline/cline/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/cline/cline/releases.atom"/>
+  <title>Release notes from cline</title>
+  <updated>2026-11-26T09:35:48Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/v4.1.28</id>
+    <updated>2026-11-26T09:57:51Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/v4.1.28"/>
+    <title>v4.1.28</title>
+    <content type="html">&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including &lt;code&gt;gpt-4o&lt;/code&gt;, &lt;code&gt;gpt-4.1&lt;/code&gt;, &lt;code&gt;gpt-5&lt;/code&gt;, &lt;code&gt;gpt-5-mini&lt;/code&gt;, &lt;code&gt;gpt-5.1&lt;/code&gt;, &lt;code&gt;gpt-5.3-codex&lt;/code&gt;, &lt;code&gt;o3&lt;/code&gt; and &lt;code&gt;o3-pro&lt;/code&gt;. &lt;code&gt;gpt-5.3-codex-spark&lt;/code&gt; is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers.&lt;/li&gt;
+&lt;li&gt;The third-party license notices in the extension package now cover software that was missing from the list.&lt;/li&gt;
+&lt;li&gt;Internal telemetry cleanup.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/v4.1.27...v4.1.28&quot;&gt;&lt;tt&gt;v4.1.27...v4.1.28&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/ui/v0.2.2</id>
+    <updated>2026-11-26T08:39:58Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fui%2Fv0.2.2"/>
+    <title>sdk/ui/v0.2.2</title>
+    <content type="html">&lt;p&gt;@cline/ui@0.2.2&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/shared/v0.2.2</id>
+    <updated>2026-11-26T08:39:46Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fshared%2Fv0.2.2"/>
+    <title>sdk/shared/v0.2.2</title>
+    <content type="html">&lt;p&gt;@cline/shared@0.2.2&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/sdk/v0.2.2</id>
+    <updated>2026-11-26T08:40:10Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.2"/>
+    <title>SDK v0.2.2</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Internal telemetry cleanup. Some telemetry helper exports were removed from &lt;code&gt;@cline/llms&lt;/code&gt;, &lt;code&gt;@cline/shared&lt;/code&gt; and &lt;code&gt;@cline/core&lt;/code&gt;, and &lt;code&gt;@cline/llms&lt;/code&gt; has fewer dependencies&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;writeGlobalSettings&lt;/code&gt;, &lt;code&gt;setTelemetryOptOutGlobally&lt;/code&gt; and &lt;code&gt;setAutoUpdateEnabledGlobally&lt;/code&gt; no longer take an options argument&lt;/li&gt;
+&lt;li&gt;Refreshed the bundled model catalog. It adds the &lt;code&gt;concentrate&lt;/code&gt; and &lt;code&gt;primalabs&lt;/code&gt; providers and changes the default model for 28 providers. OpenAI ids the upstream catalog now marks deprecated are no longer listed: &lt;code&gt;gpt-4o&lt;/code&gt;, &lt;code&gt;gpt-4o-mini&lt;/code&gt;, &lt;code&gt;gpt-4.1&lt;/code&gt;, &lt;code&gt;gpt-4.1-mini&lt;/code&gt;, &lt;code&gt;gpt-5&lt;/code&gt;, &lt;code&gt;gpt-5-mini&lt;/code&gt;, &lt;code&gt;gpt-5-nano&lt;/code&gt;, &lt;code&gt;gpt-5-pro&lt;/code&gt;, &lt;code&gt;gpt-5.1&lt;/code&gt;, &lt;code&gt;gpt-5.3-codex&lt;/code&gt;, &lt;code&gt;gpt-5.3-codex-spark&lt;/code&gt;, &lt;code&gt;gpt-5.4-nano&lt;/code&gt;, &lt;code&gt;gpt-image-2&lt;/code&gt;, &lt;code&gt;o3&lt;/code&gt; and &lt;code&gt;o3-pro&lt;/code&gt;. &lt;code&gt;MiniMax-M3&lt;/code&gt; is no longer listed on the MiniMax coding plans&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/sdk/sdk/v0.2.1...sdk/sdk/v0.2.2&quot;&gt;&lt;tt&gt;sdk/sdk/v0.2.1...sdk/sdk/v0.2.2&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/llms/v0.2.2</id>
+    <updated>2026-11-26T08:39:48Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fllms%2Fv0.2.2"/>
+    <title>sdk/llms/v0.2.2</title>
+    <content type="html">&lt;p&gt;@cline/llms@0.2.2&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/core/v0.2.2</id>
+    <updated>2026-11-26T08:39:53Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fcore%2Fv0.2.2"/>
+    <title>sdk/core/v0.2.2</title>
+    <content type="html">&lt;p&gt;@cline/core@0.2.2&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/agents/v0.2.2</id>
+    <updated>2026-11-26T08:39:50Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fagents%2Fv0.2.2"/>
+    <title>sdk/agents/v0.2.2</title>
+    <content type="html">&lt;p&gt;@cline/agents@0.2.2&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/desktop-v0.0.51</id>
+    <updated>2026-11-26T09:54:23Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/desktop-v0.0.51"/>
+    <title>Desktop v0.0.51</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including &lt;code&gt;gpt-4o&lt;/code&gt;, &lt;code&gt;gpt-4.1&lt;/code&gt;, &lt;code&gt;gpt-5&lt;/code&gt;, &lt;code&gt;gpt-5-mini&lt;/code&gt;, &lt;code&gt;gpt-5.1&lt;/code&gt;, &lt;code&gt;gpt-5.3-codex&lt;/code&gt;, &lt;code&gt;o3&lt;/code&gt; and &lt;code&gt;o3-pro&lt;/code&gt;. &lt;code&gt;gpt-5.3-codex-spark&lt;/code&gt; is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers&lt;/li&gt;
+&lt;li&gt;The third-party notices in Settings → About now cover software that was missing from the list&lt;/li&gt;
+&lt;li&gt;Internal telemetry cleanup&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/desktop-v0.0.50...desktop-v0.0.51&quot;&gt;&lt;tt&gt;desktop-v0.0.50...desktop-v0.0.51&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/cli-v3.0.76</id>
+    <updated>2026-11-26T08:56:12Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/cli-v3.0.76"/>
+    <title>CLI v3.0.76</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;The npm package now ships one &lt;code&gt;THIRD_PARTY_NOTICES.txt&lt;/code&gt; at its root that covers every platform binary&lt;/li&gt;
+&lt;li&gt;Refreshed the bundled model catalog. The OpenAI picker no longer lists ids the upstream catalog marks deprecated, including &lt;code&gt;gpt-4o&lt;/code&gt;, &lt;code&gt;gpt-4.1&lt;/code&gt;, &lt;code&gt;gpt-5&lt;/code&gt;, &lt;code&gt;gpt-5-mini&lt;/code&gt;, &lt;code&gt;gpt-5.1&lt;/code&gt;, &lt;code&gt;gpt-5.3-codex&lt;/code&gt;, &lt;code&gt;o3&lt;/code&gt; and &lt;code&gt;o3-pro&lt;/code&gt;. &lt;code&gt;gpt-5.3-codex-spark&lt;/code&gt; is no longer listed for ChatGPT subscriptions&lt;/li&gt;
+&lt;li&gt;Internal telemetry cleanup&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/cli-v3.0.75...cli-v3.0.76&quot;&gt;&lt;tt&gt;cli-v3.0.75...cli-v3.0.76&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/v4.1.27</id>
+    <updated>2026-11-21T06:05:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/v4.1.27"/>
+    <title>v4.1.27</title>
+    <content type="html">&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;LM Studio settings have an API key field, for servers with &quot;Require Authentication&quot; turned on.&lt;/li&gt;
+&lt;li&gt;The MCP tab shows a &quot;read-only&quot; badge on tools whose server declares them read-only.&lt;/li&gt;
+&lt;li&gt;The Account view has a Privacy settings link to the Cline web app&#39;s data-use preferences.&lt;/li&gt;
+&lt;li&gt;The extension package now includes its third-party license notices.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;With no saved model, the Cline provider now starts on the first free model instead of Claude Sonnet 5.5. Saved selections are untouched.&lt;/li&gt;
+&lt;li&gt;The reasoning effort dropdown shows the effort a new task will actually use, and has a Default entry that clears the saved setting.&lt;/li&gt;
+&lt;li&gt;A provider&#39;s model list refreshes after you save its API key or base URL, and a failed refresh (such as a rejected key) shows as an error in the model picker.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;read_files&lt;/code&gt; results are no longer cut to 8k characters on the way to the model. A read now arrives in full, up to the tool&#39;s own limit of 2000 lines or about 48k characters.&lt;/li&gt;
+&lt;li&gt;Refreshed the model catalog. Adds 94 providers from models.dev and drops Lilac and Tempr. The Cline recommended list adds Muse Ember. The Cline free list drops Reflection Beam, Laguna S 2.1 and Solar Mini 4. ClinePass drops DeepSeek V4.1 Flash, Mimo V2.6 Flash, Mimo V2.6 Pro, MiniMax M3, Qwen3.7 Plus and Qwen3.7 Max. Default models change for 67 other providers, mostly to Kimi K3.1 Pro, Gemini 4 Neon (including the &lt;code&gt;gemini&lt;/code&gt; and &lt;code&gt;vertex&lt;/code&gt; providers) or DeepSeek V4.1 Flash 1017.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Picking &quot;None&quot; for reasoning effort is now saved and sent. Before, GPT-6 on Azure kept its default effort and rejected tool calls.&lt;/li&gt;
+&lt;li&gt;Turning reasoning off now reaches custom models that have saved Model Configuration overrides. Before, gpt-5.6 and gpt-6 chat-completions endpoints rejected every tool call.&lt;/li&gt;
+&lt;li&gt;On the native OpenAI provider, the reasoning level is fitted to what each model supports, so &lt;code&gt;max&lt;/code&gt; and Extra High are no longer rejected by GPT-5.x and o-series models.&lt;/li&gt;
+&lt;li&gt;Reflection Beam no longer fails every turn with &lt;code&gt;400 Missing required parameter: &#39;messages[n].reasoning_content&#39;&lt;/code&gt; after a compaction or a model switch.&lt;/li&gt;
+&lt;li&gt;Compaction no longer falls back to the basic summary on models the catalog doesn&#39;t describe.&lt;/li&gt;
+&lt;li&gt;LiteLLM: the legacy &lt;code&gt;max_tokens&lt;/code&gt; field is no longer used as the input budget when the model reports &lt;code&gt;max_output_tokens&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Reasoning text from a turn that was cancelled or failed no longer shows up at the start of the next turn&#39;s reasoning.&lt;/li&gt;
+&lt;li&gt;Commit search passes your query to git as arguments instead of shell text, so a quoted search matches the exact phrase.&lt;/li&gt;
+&lt;li&gt;Security: undici raised to 7.30.1, which fixes two process-crash issues.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/v4.1.26...v4.1.27&quot;&gt;&lt;tt&gt;v4.1.26...v4.1.27&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+</feed>

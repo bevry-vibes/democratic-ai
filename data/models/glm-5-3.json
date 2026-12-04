@@ -1203,6 +1203,15 @@
           }
         },
         {
+          "id": "morph/glm-5.3",
+          "name": "GLM-5.3 (morph)",
+          "cost": {
+            "input": 1.68,
+            "output": 5.28,
+            "cache_read": 0.312
+          }
+        },
+        {
           "id": "novita/glm-5.3",
           "name": "GLM-5.3 (NovitaAI)",
           "cost": {
@@ -1491,9 +1500,9 @@
           "id": "z-ai/glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.2327,
-            "output": 1.82,
-            "cache_read": 0.2314
+            "input": 0.702,
+            "output": 1.287,
+            "cache_read": 0.234
           }
         }
       ],
@@ -2267,7 +2276,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-04"
   },
   "builds": [
     {
@@ -2286,11 +2295,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3",
-      "retrieved_at": "2026-12-03"
+      "retrieved_at": "2026-12-04"
     }
   ],
-  "verified_at": "2026-12-03",
-  "updated_at": "2026-12-03",
+  "verified_at": "2026-12-04",
+  "updated_at": "2026-12-04",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
@@ -2408,7 +2417,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

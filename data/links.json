@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T21:42:36.357Z",
-  "pull_id": "20261203T214036Z",
+  "updated_at": "2026-12-04T04:19:19.313Z",
+  "pull_id": "20261204T041720Z",
   "sources": {
     "models_dev": {
       "url": "https://models.dev/api.json",
-      "fetched_at": "2026-12-03",
-      "models": 2947,
+      "fetched_at": "2026-12-04",
+      "models": 2940,
       "note": "Only entries with a canonical_model_id are linked."
     },
     "agent_detect": {
       "url": "https://agent-detect.bevry.me/data/index.json",
-      "fetched_at": "2026-12-03",
-      "models": 511,
+      "fetched_at": "2026-12-04",
+      "models": 513,
       "note": "Links use the agent-detect model id."
     }
   },
@@ -20,7 +20,7 @@
     "models": 244,
     "with_models_dev": 207,
     "with_agent_detect": 146,
-    "unmatched": 539
+    "unmatched": 548
   },
   "models": {
     "allenai/DR-Tulu2-4B": {
@@ -140,9 +140,9 @@
             "id": "ergo-1.0",
             "name": "Ergo 1.0",
             "cost": {
-              "input": 1,
-              "output": 3,
-              "cache_read": 0.03,
+              "input": 0.9,
+              "output": 2.7,
+              "cache_read": 0.027,
               "cache_write": 1.25
             }
           }
@@ -156,6 +156,33 @@
               "output": 3,
               "cache_read": 0.03,
               "cache_write": 1.25
+            }
+          },
+          {
+            "id": "inference.net/ergo-1.0",
+            "name": "Ergo 1.0 (Inference.net)",
+            "cost": {
+              "input": 0.9,
+              "output": 2.7,
+              "cache_read": 0.027
+            }
+          },
+          {
+            "id": "morph/ergo-1.0",
+            "name": "Ergo 1.0 (morph)",
+            "cost": {
+              "input": 1,
+              "output": 3,
+              "cache_read": 0.03
+            }
+          },
+          {
+            "id": "reka-ai/ergo-1.0",
+            "name": "Ergo 1.0 (reka-ai)",
+            "cost": {
+              "input": 1,
+              "output": 3,
+              "cache_read": 0.1
             }
           }
         ],
@@ -247,164 +274,211 @@
       "agent_detect": "https://agent-detect.bevry.me/model/ocrdecision"
     },
     "deepseek-ai/DeepSeek-V4.1-Flash": {
-      "models_dev": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1017",
+      "models_dev": "https://models.dev/models/deepseek/deepseek-v4.1-flash",
       "agent_detect": "https://agent-detect.bevry.me/model/deepseekv41flash",
       "providers": [
+        "302ai",
         "abliteratedllm",
-        "aiand",
+        "above",
+        "adzuki",
+        "aihubmix",
+        "aimlapi",
         "aki-io",
+        "alibaba-cn",
         "alibaba-token-plan",
         "alibaba-token-plan-cn",
-        "ambient",
-        "amd",
-        "amd-tokenlab",
         "arcee",
+        "azure",
+        "azure-cognitive-services",
         "baseten",
+        "boundless",
         "byteplus",
-        "cheapest-token",
-        "cheapllm",
-        "chutes",
+        "cheapaimodel",
+        "claudinio",
         "cline-pass",
-        "cloudflare-ai-gateway",
-        "cloudflare-workers-ai",
+        "cloudcode",
+        "commandcode",
         "concentrate",
+        "coralbricks",
         "cortecs",
-        "crusoe",
-        "databricks",
+        "crossmodel",
         "deepinfra",
-        "deepseek",
         "digitalocean",
-        "dothoosh",
         "doubleword",
         "edenai",
-        "empiriolabs",
         "engy",
-        "entrim",
-        "fiftyx",
+        "ezkielyna",
         "fireworks-ai",
-        "frogbot",
         "google-vertex",
-        "graphn",
         "greenpt",
-        "hopper",
+        "hostinger-router",
         "huawei-maas",
         "huggingface",
-        "hyper",
-        "inceptron",
-        "infersia",
-        "isoquant",
+        "inco",
+        "inference-coop",
+        "inferenceapis",
         "iteracompute",
-        "jzstoken",
         "keln",
+        "kenari",
         "kilo",
         "kimchi",
-        "kitani",
         "klavo",
+        "korouter",
         "liquid",
-        "lithosai",
         "llmgateway",
         "llmgateway-providers",
-        "lyceum",
+        "logits",
         "melious",
         "merge-gateway",
-        "mistral",
-        "modular",
+        "modal",
         "morph",
-        "munito",
-        "nan",
         "nano-gpt",
-        "nearai",
-        "nebius",
-        "neuralwatt",
-        "nodecode",
+        "neon",
         "novita-ai",
-        "oathbreaker",
         "ofox",
         "ollama-cloud",
-        "opencode",
-        "opencode-go",
         "openrouter",
         "orcarouter",
-        "ovhcloud",
-        "phala",
-        "primalabs",
-        "prime",
-        "proxystacks",
-        "refuseless",
+        "pareto",
+        "powerspring",
         "requesty",
-        "ruapi",
         "runcrate",
-        "sarvam",
-        "scaleway",
+        "scnet-token-plan",
         "scx-ai",
-        "synthetic",
-        "teamorouter",
-        "tencent-token-plan",
-        "tencent-token-plan-intl",
+        "sensenova",
+        "siliconflow-cn",
+        "sparrowcodes",
+        "standardcompute",
+        "steadyrouter",
+        "subconscious",
+        "superbot-gg",
+        "synthorai",
         "tencent-tokenhub",
+        "tensorx",
         "thinkingmachines",
+        "tinfoil",
         "togetherai",
         "tokenharbor",
-        "trustedtokens",
-        "umans-ai",
-        "umans-ai-coding-plan",
-        "uncensuredai",
+        "tokenify",
+        "vancine",
         "venice",
         "vercel",
-        "verda",
+        "vivgrid",
         "volcengine",
+        "volcengine-coding-plan",
+        "vultr",
         "wafer.ai",
         "wally",
         "wandb",
-        "watt"
+        "watt",
+        "zenmux",
+        "zerogpu",
+        "zro"
       ],
       "provider_models": {
+        "302ai": [
+          {
+            "id": "deepseek-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
+            }
+          }
+        ],
         "abliteratedllm": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash-original",
+            "name": "DeepSeek V4.1 Flash (original)",
             "cost": {
               "input": 0.27,
               "output": 1.08,
               "cache_read": 0.0054
             }
+          }
+        ],
+        "above": [
+          {
+            "id": "deepseek-v4-flash",
+            "name": "DeepSeek V4 Flash",
+            "cost": {
+              "input": 0.165,
+              "output": 0.66,
+              "reasoning": 0.66,
+              "cache_read": 0.0033
+            }
           },
           {
-            "id": "deepseek-v4.1-flash-1017-ultrafast",
-            "name": "DeepSeek V4.1 Flash 1017 Ultrafast",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 1.08,
-              "output": 4.32,
-              "cache_read": 0.0216
+              "input": 0.165,
+              "output": 0.66,
+              "reasoning": 0.66,
+              "cache_read": 0.0033
             }
           }
         ],
-        "aiand": [
+        "adzuki": [
           {
-            "id": "deepseek-ai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.3,
-              "output": 0.6,
-              "cache_read": 0.02
+              "input": 0.5714,
+              "output": 2.2857,
+              "cache_read": 0.0114
+            }
+          }
+        ],
+        "aihubmix": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.155,
+              "output": 0.62,
+              "cache_read": 0.0031
+            }
+          }
+        ],
+        "aimlapi": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.0675,
+              "output": 0.27,
+              "cache_read": 0.00135
             }
           }
         ],
         "aki-io": [
           {
-            "id": "deepseek-v4.1-flash-1017-tl5",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash-552b",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.279125,
-              "output": 1.1165,
-              "cache_read": 0.11165
+              "input": 0.280375,
+              "output": 1.1215,
+              "cache_read": 0.11215
+            }
+          }
+        ],
+        "alibaba-cn": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.29754,
+              "output": 1.19015,
+              "cache_read": 0.01488
             }
           }
         ],
         "alibaba-token-plan": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0,
               "output": 0,
@@ -415,8 +489,8 @@
         ],
         "alibaba-token-plan-cn": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0,
               "output": 0,
@@ -425,55 +499,61 @@
             }
           }
         ],
-        "ambient": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.045,
-              "output": 0.25,
-              "cache_read": 0.0025,
-              "cache_write": 0
-            }
-          }
-        ],
-        "amd": [
-          {
-            "id": "DeepSeek-V4.1-Flash",
-            "name": "DeepSeek V4.1 Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0
-            }
-          }
-        ],
-        "amd-tokenlab": [
-          {
-            "id": "DeepSeek-V4.1-Flash",
-            "name": "DeepSeek V4.1 Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0
-            }
-          }
-        ],
         "arcee": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.22,
+              "output": 0.66,
+              "cache_read": 0.007
+            }
+          }
+        ],
+        "azure": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek-V4.1-Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.006
+            }
+          },
+          {
+            "id": "fw-deepseek-v4.1-flash",
+            "name": "FW-DeepSeek-V4.1-Flash",
+            "cost": {
+              "input": 0.375,
+              "output": 1.5,
+              "cache_read": 0.008
+            }
+          }
+        ],
+        "azure-cognitive-services": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek-V4.1-Flash",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
+          },
+          {
+            "id": "fw-deepseek-v4.1-flash",
+            "name": "FW-DeepSeek-V4.1-Flash",
+            "cost": {
+              "input": 0.375,
+              "output": 1.5,
+              "cache_read": 0.008
             }
           }
         ],
         "baseten": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -481,90 +561,64 @@
             }
           },
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast",
-            "name": "DeepSeek V4.1 Flash 1017 Fast",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-Fast",
+            "name": "DeepSeek V4.1 Flash Fast",
             "cost": {
               "input": 0.6,
               "output": 2.4,
               "cache_read": 0.014
+            }
+          }
+        ],
+        "boundless": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.2,
+              "output": 1,
+              "cache_read": 0.01
             }
           }
         ],
         "byteplus": [
           {
-            "id": "deepseek-v4-1-flash-261017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4-1-flash-260910",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.15,
               "output": 0.6,
               "cache_read": 0.003
             }
-          },
+          }
+        ],
+        "cheapaimodel": [
           {
-            "id": "deepseek-v4-1-flash-economy-261017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4-1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.12,
-              "output": 0.48,
-              "cache_read": 0.002
+              "input": 0.10500765,
+              "output": 0.4200306,
+              "cache_read": 0.002100153
             }
           }
         ],
-        "cheapest-token": [
+        "claudinio": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          }
-        ],
-        "cheapllm": [
-          {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0
-            }
-          }
-        ],
-        "chutes": [
-          {
-            "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
-            "name": "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
-            "cost": {
-              "input": 0.25,
-              "output": 1.07,
-              "cache_read": 0.025
-            }
-          },
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.03
-            }
-          },
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-            "name": "DeepSeek V4.1 Flash 1017 TEE",
-            "cost": {
-              "input": 0.25,
-              "output": 1.07,
-              "cache_read": 0.025
+              "input": 0.15,
+              "output": 0.6,
+              "reasoning": 0.6,
+              "cache_read": 0.003
             }
           }
         ],
         "cline-pass": [
           {
-            "id": "cline-pass/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "cline-pass/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -572,128 +626,107 @@
             }
           }
         ],
-        "cloudflare-ai-gateway": [
+        "cloudcode": [
           {
-            "id": "deepseek-ai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.007
+              "input": 0.27,
+              "output": 1.08,
+              "cache_read": 0.0054
             }
           }
         ],
-        "cloudflare-workers-ai": [
+        "commandcode": [
           {
-            "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-fast",
+            "name": "DeepSeek V4.1 Flash Fast",
+            "cost": {
+              "input": 0.16,
+              "output": 0.58,
+              "cache_read": 0.016
             }
           }
         ],
         "concentrate": [
           {
-            "id": "deepseek-v4-1-fast",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.6,
-              "output": 2.4,
-              "cache_read": 0.014
-            }
-          },
-          {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4-1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.375,
               "output": 1.5,
-              "cache_read": 0.01
+              "cache_read": 0.03
+            }
+          },
+          {
+            "id": "deepseek-v4-1-flash-fast",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.275,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
+          }
+        ],
+        "coralbricks": [
+          {
+            "id": "deepseek-v4.1-flash-fast",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.25,
+              "output": 1.2,
+              "cache_read": 0.005,
+              "cache_write": 0
             }
           }
         ],
         "cortecs": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.102,
-              "output": 0.613,
-              "cache_read": 0.006
-            }
-          }
-        ],
-        "crusoe": [
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.29,
-              "output": 1.2,
-              "cache_read": 0.007
-            }
-          }
-        ],
-        "databricks": [
-          {
-            "id": "databricks-deepseek-v4-1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
-              "cache_read": 0.007
+              "cache_read": 0.075
+            }
+          }
+        ],
+        "crossmodel": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006,
+              "cache_write": 0.3
             }
           }
         ],
         "deepinfra": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.098,
-              "output": 0.294,
-              "cache_read": 0.00294
-            }
-          }
-        ],
-        "deepseek": [
-          {
-            "id": "deepseek-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "reasoning": 0.6,
-              "cache_read": 0.003
-            }
-          },
-          {
-            "id": "deepseek-v4-flash",
-            "name": "DeepSeek V4 Flash",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "reasoning": 0.6,
-              "cache_read": 0.003
-            }
-          },
-          {
-            "id": "deepseek-v4-flash-vision-exp",
-            "name": "DeepSeek V4 Flash Vision Exp",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "reasoning": 0.6,
-              "cache_read": 0.003
+              "input": 0.14,
+              "output": 0.42,
+              "cache_read": 0.0042
             }
           }
         ],
         "digitalocean": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -701,21 +734,10 @@
             }
           }
         ],
-        "dothoosh": [
-          {
-            "id": "deepseek-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.385001,
-              "output": 1.54,
-              "cache_read": 0.007701
-            }
-          }
-        ],
         "doubleword": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -726,39 +748,19 @@
         ],
         "edenai": [
           {
-            "id": "~deepseek-flash-latest",
-            "name": "DeepSeek Flash Latest (DeepSeek V4.1 Flash 1017)",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.098,
-              "output": 0.294,
-              "cache_read": 0.00294
-            }
-          },
-          {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.098,
-              "output": 0.294,
-              "cache_read": 0.00294
-            }
-          }
-        ],
-        "empiriolabs": [
-          {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.2,
-              "output": 0.8,
-              "cache_read": 0.02
+              "input": 0.14,
+              "output": 0.42,
+              "cache_read": 0.0042
             }
           }
         ],
         "engy": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.06,
               "output": 0.24,
@@ -766,32 +768,21 @@
             }
           }
         ],
-        "entrim": [
+        "ezkielyna": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.2,
-              "output": 0.6,
-              "cache_read": 0.005
-            }
-          }
-        ],
-        "fiftyx": [
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.064,
-              "output": 0.24,
-              "cache_read": 0.0012
+              "input": 0.04,
+              "output": 0.16,
+              "cache_read": 0.0054
             }
           }
         ],
         "fireworks-ai": [
           {
-            "id": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "accounts/fireworks/models/deepseek-v4p1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -799,17 +790,8 @@
             }
           },
           {
-            "id": "accounts/fireworks/routers/deepseek-flash-latest",
-            "name": "DeepSeek Flash Latest",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          },
-          {
-            "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex",
-            "name": "DeepSeek V4.1 Flash 1017 Flex",
+            "id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
+            "name": "DeepSeek V4.1 Flash Spot",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -817,26 +799,8 @@
             }
           },
           {
-            "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
-            "name": "DeepSeek V4.1 Flash 1017 Spot",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.003
-            }
-          },
-          {
-            "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
-            "name": "DeepSeek V4.1 Flash 1017 Ultra-fast",
-            "cost": {
-              "input": 1.2,
-              "output": 4.8,
-              "cache_read": 0.024
-            }
-          },
-          {
-            "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us",
-            "name": "DeepSeek V4.1 Flash 1017 (US)",
+            "id": "accounts/fireworks/routers/deepseek-v4p1-flash-us",
+            "name": "DeepSeek V4.1 Flash (US)",
             "cost": {
               "input": 0.45,
               "output": 1.8,
@@ -844,31 +808,9 @@
             }
           }
         ],
-        "frogbot": [
-          {
-            "id": "deepseek-v4-1-flash",
-            "name": "DeepSeek V4.1 Flash",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          }
-        ],
         "google-vertex": [
           {
-            "id": "deepseek-ai/deepseek-v4.1-flash-1017-maas",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          }
-        ],
-        "graphn": [
-          {
-            "id": "deepseek-v4.1-flash",
+            "id": "deepseek-ai/deepseek-v4.1-flash-maas",
             "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
@@ -879,39 +821,30 @@
         ],
         "greenpt": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.402192,
-              "output": 1.61994,
-              "cache_read": 0.044688
+              "input": 0.255552,
+              "output": 1.27776,
+              "cache_read": 0.0127776
             }
           }
         ],
-        "hopper": [
+        "hostinger-router": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.09,
-              "output": 0.85,
+              "input": 0.36,
+              "output": 1.44,
               "cache_read": 0.007
-            }
-          },
-          {
-            "id": "deepseek-v4.1-flash-1017-abliterated",
-            "name": "DeepSeek V4.1 Flash 1017 Abliterated",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.03
             }
           }
         ],
         "huawei-maas": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.29985,
               "output": 1.1994,
@@ -921,64 +854,70 @@
         ],
         "huggingface": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.02,
-              "output": 0.2,
-              "cache_read": 0.001
+              "input": 0.05,
+              "output": 0.3,
+              "cache_read": 0.003
             }
           }
         ],
-        "hyper": [
+        "inco": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash:fast",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.33,
-              "output": 1.31,
-              "cache_read": 0.03
+              "input": 0.6,
+              "output": 2.4,
+              "cache_read": 0.012
             }
           }
         ],
-        "inceptron": [
+        "inference-coop": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "greenpt/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.17,
-              "output": 0.8,
-              "cache_read": 0.006,
-              "cache_write": 0
+              "input": 0.22,
+              "output": 1.1,
+              "cache_read": 0.011
+            }
+          },
+          {
+            "id": "tinfoil/deepseek-v4-1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.65,
+              "output": 1.45,
+              "cache_read": 0.13
             }
           }
         ],
-        "infersia": [
+        "inferenceapis": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.35,
-              "output": 1.25,
+              "input": 0.4,
+              "output": 1.6,
               "cache_read": 0.01
-            }
-          }
-        ],
-        "isoquant": [
-          {
-            "id": "deepseek-v4.1-flash-1017-fast",
-            "name": "DeepSeek V4.1 Flash 1017 Fast",
-            "cost": {
-              "input": 0.035,
-              "output": 0.37,
-              "cache_read": 0.005
             }
           }
         ],
         "iteracompute": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4-flash-0731",
+            "name": "DeepSeek V4 Flash 0731 (legacy alias)",
+            "cost": {
+              "input": 0.17,
+              "output": 0.7,
+              "cache_read": 0.005
+            }
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.14,
               "output": 0.55,
@@ -986,42 +925,41 @@
             }
           }
         ],
-        "jzstoken": [
-          {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.0683,
-              "output": 0.273,
-              "cache_read": 0.0014,
-              "cache_write": 0.0683
-            }
-          }
-        ],
         "keln": [
           {
-            "id": "deepseek-ai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
-              "cache_read": 0.01
+              "cache_read": 0.03
+            }
+          }
+        ],
+        "kenari": [
+          {
+            "id": "deepseek-v4-1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.1857,
+              "output": 0.3429,
+              "cache_read": 0.0054
             }
           }
         ],
         "kilo": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.007
+              "input": 0.0505,
+              "output": 0.48,
+              "cache_read": 0.018
             }
           },
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017-fast",
-            "name": "DeepSeek: DeepSeek V4.1 Flash 1017 Fast",
+            "id": "deepseek/deepseek-v4.1-flash-fast",
+            "name": "DeepSeek: DeepSeek V4.1 Flash Fast",
             "cost": {
               "input": 0.6,
               "output": 2.4,
@@ -1032,101 +970,63 @@
         ],
         "kimchi": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek-V4.1-Flash-1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek-V4.1-Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
-              "cache_read": 0.006
-            }
-          }
-        ],
-        "kitani": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.25,
-              "output": 1.1,
-              "cache_read": 0.006
-            }
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017-thinking",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.25,
-              "output": 1.1,
               "cache_read": 0.006
             }
           }
         ],
         "klavo": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.2907,
+              "input": 0.3029,
               "output": 1.2114,
-              "cache_read": 0.0182
+              "cache_read": 0.0606
+            }
+          }
+        ],
+        "korouter": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.066,
+              "output": 0.264,
+              "cache_read": 0.00132
             }
           }
         ],
         "liquid": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.059,
-              "output": 0.206,
-              "cache_read": 0.0026
-            }
-          }
-        ],
-        "lithosai": [
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.15,
-              "output": 1.2,
-              "cache_read": 0.003
-            }
-          },
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-fast",
-            "name": "DeepSeek V4.1 Flash 1017 Fast",
-            "cost": {
-              "input": 0.25,
-              "output": 2,
-              "cache_read": 0.005
-            }
-          },
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-ultra",
-            "name": "DeepSeek V4.1 Flash 1017 Ultra",
-            "cost": {
-              "input": 0.35,
-              "output": 2.8,
+              "input": 0.0868,
+              "output": 0.21,
               "cache_read": 0.007
             }
           }
         ],
         "llmgateway": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.0776,
-              "output": 0.58685,
-              "cache_read": 0.005335
+              "input": 0.135,
+              "output": 0.54,
+              "cache_read": 0.007
             }
           }
         ],
         "llmgateway-providers": [
           {
-            "id": "alibaba/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Alibaba Cloud)",
+            "id": "alibaba/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (Alibaba Cloud)",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1134,26 +1034,8 @@
             }
           },
           {
-            "id": "baidu/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Baidu)",
-            "cost": {
-              "input": 0.28,
-              "output": 1.13,
-              "cache_read": 0.006
-            }
-          },
-          {
-            "id": "canopywave/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (CanopyWave)",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.003
-            }
-          },
-          {
-            "id": "cloudflare/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Cloudflare)",
+            "id": "baidu/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (Baidu)",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1161,8 +1043,8 @@
             }
           },
           {
-            "id": "deepinfra/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (DeepInfra)",
+            "id": "deepinfra/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (DeepInfra)",
             "cost": {
               "input": 0.2,
               "output": 0.6,
@@ -1170,26 +1052,8 @@
             }
           },
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (DeepSeek)",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.003
-            }
-          },
-          {
-            "id": "entrim/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (entrim)",
-            "cost": {
-              "input": 0.138,
-              "output": 0.552,
-              "cache_read": 0.00345
-            }
-          },
-          {
-            "id": "fireworks/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Fireworks AI)",
+            "id": "fireworks/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (Fireworks AI)",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1197,17 +1061,8 @@
             }
           },
           {
-            "id": "flexai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (flexai)",
-            "cost": {
-              "input": 0.0776,
-              "output": 0.58685,
-              "cache_read": 0.005335
-            }
-          },
-          {
-            "id": "inference.net/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Inference.net)",
+            "id": "inference.net/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (Inference.net)",
             "cost": {
               "input": 0.3,
               "output": 1,
@@ -1215,17 +1070,26 @@
             }
           },
           {
-            "id": "mistral/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Mistral AI)",
+            "id": "luminal/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (luminal)",
             "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.007
+              "input": 0.135,
+              "output": 0.54,
+              "cache_read": 0.0027
             }
           },
           {
-            "id": "novita/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (NovitaAI)",
+            "id": "morph/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (morph)",
+            "cost": {
+              "input": 0.12,
+              "output": 0.8,
+              "cache_read": 0.008
+            }
+          },
+          {
+            "id": "novita/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (NovitaAI)",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1233,17 +1097,17 @@
             }
           },
           {
-            "id": "reka-ai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (reka-ai)",
+            "id": "reka-ai/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (reka-ai)",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.003
+              "input": 0.135,
+              "output": 0.54,
+              "cache_read": 0.007
             }
           },
           {
-            "id": "runware/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (runware)",
+            "id": "runware/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (Runware)",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -1251,26 +1115,17 @@
             }
           },
           {
-            "id": "sciforium/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (sciforium)",
+            "id": "scx-ai-gp/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (SCX.ai)",
             "cost": {
-              "input": 0.2,
-              "output": 0.8,
-              "cache_read": 0.004
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.01
             }
           },
           {
-            "id": "scx-ai-gp/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (scx-ai-gp)",
-            "cost": {
-              "input": 0.135,
-              "output": 0.54,
-              "cache_read": 0.003
-            }
-          },
-          {
-            "id": "tencent/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Tencent Cloud)",
+            "id": "tencent/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (Tencent Cloud)",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -1278,17 +1133,8 @@
             }
           },
           {
-            "id": "together-ai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Together AI)",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          },
-          {
-            "id": "vertex-openai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (Vertex AI (OpenAI-compatible))",
+            "id": "together-ai/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash (Together AI)",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1296,32 +1142,32 @@
             }
           }
         ],
-        "lyceum": [
+        "logits": [
           {
             "id": "deepseek/deepseek-v4.1-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.33,
-              "output": 1.3,
-              "cache_read": 0.033
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
             }
           }
         ],
         "melious": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.3345,
-              "output": 1.338,
-              "cache_read": 0.03345
+              "input": 0.223,
+              "output": 1.115,
+              "cache_read": 0.01115
             }
           }
         ],
         "merge-gateway": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -1329,32 +1175,21 @@
             }
           }
         ],
-        "mistral": [
+        "modal": [
           {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
-              "cache_read": 0.007
-            }
-          }
-        ],
-        "modular": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.17,
-              "output": 1.2,
-              "cache_read": 0.02
+              "cache_read": 0.03
             }
           }
         ],
         "morph": [
           {
-            "id": "morph-dsv41flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "morph-dsv41flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.12,
               "output": 0.8,
@@ -1362,166 +1197,50 @@
             }
           }
         ],
-        "munito": [
-          {
-            "id": "deepseek-ai/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.27,
-              "output": 1,
-              "cache_read": 0.0054
-            }
-          }
-        ],
-        "nan": [
-          {
-            "id": "deepseek-v4-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.29484,
-              "output": 1.17936,
-              "cache_read": 0.0058968
-            }
-          }
-        ],
         "nano-gpt": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.1,
-              "output": 0.6,
-              "cache_read": 0.0042
-            }
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017:thinking",
-            "name": "DeepSeek V4.1 Flash 1017 Thinking",
-            "cost": {
-              "input": 0.1,
-              "output": 0.6,
-              "cache_read": 0.0042
-            }
-          }
-        ],
-        "nearai": [
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          },
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          }
-        ],
-        "nebius": [
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
-            }
-          },
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
-            "name": "DeepSeek V4.1 Flash 1017 (fast)",
-            "cost": {
-              "input": 0.6,
-              "output": 2.4,
-              "cache_read": 0.012
-            }
-          }
-        ],
-        "neuralwatt": [
-          {
-            "id": "deepseek-v4.1-flash",
+            "id": "deepseek/deepseek-v4.1-flash",
             "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
+              "input": 0.0387,
+              "output": 0.4,
+              "cache_read": 0.0089
             }
           },
           {
-            "id": "deepseek-v4.1-flash-flex",
-            "name": "DeepSeek V4.1 Flash Flex",
+            "id": "deepseek/deepseek-v4.1-flash:thinking",
+            "name": "DeepSeek V4.1 Flash Thinking",
             "cost": {
-              "input": 0.0975,
-              "output": 0.39,
-              "cache_read": 0.00975
+              "input": 0.0387,
+              "output": 0.4,
+              "cache_read": 0.0089
             }
           },
           {
-            "id": "deepseek-v4.1-flash-speed",
-            "name": "DeepSeek V4.1 Flash (Speed)",
+            "id": "TEE/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash TEE",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
-            }
-          },
-          {
-            "id": "nw-flash",
-            "name": "Neuralwatt Flash",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
-            }
-          },
-          {
-            "id": "nw-flash-flex",
-            "name": "Neuralwatt Flash (flex)",
-            "cost": {
-              "input": 0.0975,
-              "output": 0.39,
-              "cache_read": 0.00975
+              "input": 0.6,
+              "output": 1.45,
+              "cache_read": 0.01
             }
           }
         ],
-        "nodecode": [
+        "neon": [
           {
-            "id": "nodecode-cyber-v1",
-            "name": "Cyber v1",
+            "id": "deepseek-v4-1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.33,
-              "output": 1.32,
-              "cache_read": 0.009,
-              "tiers": [
-                {
-                  "input": 0.33,
-                  "output": 1.32,
-                  "cache_read": 0.036,
-                  "tier": {
-                    "type": "context",
-                    "size": 262144
-                  }
-                }
-              ],
-              "context_over_200k": {
-                "input": 0.33,
-                "output": 1.32,
-                "cache_read": 0.036
-              }
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.03
             }
           }
         ],
         "novita-ai": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1529,30 +1248,10 @@
             }
           }
         ],
-        "oathbreaker": [
-          {
-            "id": "oathbreaker-deepseek-v4.1-flash",
-            "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated",
-            "cost": {
-              "input": 0.4,
-              "output": 1.2,
-              "cache_read": 0.05
-            }
-          },
-          {
-            "id": "oathbreaker-deepseek-v4.1-flash-fast",
-            "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated Fast",
-            "cost": {
-              "input": 0.5,
-              "output": 1.5,
-              "cache_read": 0.05
-            }
-          }
-        ],
         "ofox": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1562,39 +1261,8 @@
         ],
         "ollama-cloud": [
           {
-            "id": "deepseek-v4.1-flash:1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.003
-            }
-          }
-        ],
-        "opencode": [
-          {
             "id": "deepseek-v4.1-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.12,
-              "output": 0.48,
-              "cache_read": 0.0024
-            }
-          },
-          {
-            "id": "deepseek-v4.1-flash-free",
-            "name": "DeepSeek V4.1 Flash Free",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0
-            }
-          }
-        ],
-        "opencode-go": [
-          {
-            "id": "deepseek-v4.1-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -1604,181 +1272,187 @@
         ],
         "openrouter": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.02,
-              "output": 0.2,
-              "cache_read": 0.001
+              "input": 0.051,
+              "output": 0.48,
+              "cache_read": 0.018
             }
           }
         ],
         "orcarouter": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.075,
-              "output": 0.3,
+              "input": 0.15,
+              "output": 0.6,
               "cache_read": 0.003
             }
           }
         ],
-        "ovhcloud": [
+        "pareto": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek-V4.1-Flash-1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.31,
-              "output": 1.25
+              "input": 0.105,
+              "output": 0.42,
+              "cache_read": 0.0021
             }
           }
         ],
-        "phala": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.75,
-              "output": 1.6,
-              "cache_read": 0.15
-            }
-          }
-        ],
-        "primalabs": [
-          {
-            "id": "primalabs-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.24,
-              "output": 0.96,
-              "cache_read": 0.0048
-            }
-          }
-        ],
-        "prime": [
-          {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.04368,
-              "output": 0.7,
-              "cache_read": 0.0024,
-              "cache_write": 0.04368
-            }
-          }
-        ],
-        "proxystacks": [
+        "powerspring": [
           {
             "id": "deepseek-v4.1-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.18,
-              "output": 0.74,
-              "reasoning": 0.74,
-              "cache_read": 0.0039
-            }
-          }
-        ],
-        "refuseless": [
-          {
-            "id": "deepseek-v4.1-flash-abliterated",
-            "name": "DeepSeek V4.1 Flash 1017 Abliterated",
-            "cost": {
-              "input": 0.12,
-              "output": 0.45,
-              "cache_read": 0.025
-            }
-          },
-          {
-            "id": "deepseek-v4.1-flash-fast",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.01,
-              "output": 0.08,
-              "cache_read": 0.002
+              "input": 0.21120372,
+              "output": 0.63477162,
+              "cache_read": 0.0058023
             }
           }
         ],
         "requesty": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.35,
-              "output": 1.32,
-              "cache_read": 0.03
+              "input": 0.5,
+              "output": 1.5,
+              "cache_read": 0.05
             }
           },
           {
-            "id": "deepseek-v4.1-flash-1017@eu",
-            "name": "DeepSeek V4.1 Flash 1017 (EU)",
+            "id": "deepseek-v4.1-flash@eu",
+            "name": "DeepSeek V4.1 Flash (EU)",
             "cost": {
-              "input": 0.35,
-              "output": 1.32,
-              "cache_read": 0.03
-            }
-          }
-        ],
-        "ruapi": [
-          {
-            "id": "deepseek-flash",
-            "name": "DeepSeek Flash",
-            "cost": {
-              "input": 0.168,
-              "output": 1.44,
-              "reasoning": 1.44,
-              "cache_read": 0.012
+              "input": 0.5,
+              "output": 1.5,
+              "cache_read": 0.05
             }
           }
         ],
         "runcrate": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.1029,
-              "output": 0.3087,
-              "cache_read": 0.003087
+              "input": 0.147,
+              "output": 0.441,
+              "cache_read": 0.00441
             }
           }
         ],
-        "sarvam": [
+        "scnet-token-plan": [
           {
-            "id": "deepseekv4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.14893617,
-              "output": 0.58510638,
-              "cache_read": 0.00265957
-            }
-          },
-          {
-            "id": "deepseekv4.1-flash-1017-interactive",
-            "name": "DeepSeek V4.1 Flash 1017 Interactive",
-            "cost": {
-              "input": 0.26595745,
-              "output": 1.11702128,
-              "cache_read": 0.00531915
-            }
-          }
-        ],
-        "scaleway": [
-          {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.672,
-              "output": 2.016,
-              "reasoning": 2.016,
-              "cache_read": 0.134
+              "input": 0,
+              "output": 0,
+              "cache_read": 0
             }
           }
         ],
         "scx-ai": [
           {
-            "id": "DeepSeek-V4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "DeepSeek-V4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.01
+            }
+          }
+        ],
+        "sensenova": [
+          {
+            "id": "deepseek-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cache_read": 0
+            }
+          }
+        ],
+        "siliconflow-cn": [
+          {
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": null
+          }
+        ],
+        "sparrowcodes": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.005
+            }
+          }
+        ],
+        "standardcompute": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.14,
+              "output": 0.42,
+              "cache_read": 0.0042
+            }
+          }
+        ],
+        "steadyrouter": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": null
+          }
+        ],
+        "subconscious": [
+          {
+            "id": "subconscious/deepseek-v4.1-flash-marathon",
+            "name": "DeepSeek V4.1 Flash Marathon",
+            "cost": {
+              "input": 0.14,
+              "output": 0.28,
+              "cache_read": 0.0028
+            }
+          }
+        ],
+        "superbot-gg": [
+          {
+            "id": "superbot",
+            "name": "superbot",
+            "cost": {
+              "input": 1,
+              "output": 5,
+              "reasoning": 5,
+              "cache_read": 0.05,
+              "cache_write": 1.25
+            }
+          },
+          {
+            "id": "superbot-fast",
+            "name": "superbot-fast",
+            "cost": {
+              "input": 1,
+              "output": 5,
+              "reasoning": 5,
+              "cache_read": 0.05,
+              "cache_write": 1.25
+            }
+          }
+        ],
+        "synthorai": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -1786,80 +1460,32 @@
             }
           }
         ],
-        "synthetic": [
-          {
-            "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.6,
-              "output": 1.2,
-              "cache_read": 0.03
-            }
-          }
-        ],
-        "teamorouter": [
-          {
-            "id": "deepseek-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "reasoning": 0.6,
-              "cache_read": 0.003
-            }
-          }
-        ],
-        "tencent-token-plan": [
-          {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.149716,
-              "output": 0.598865,
-              "cache_read": 0.002994
-            }
-          },
-          {
-            "id": "deepseek/deepseek-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.15013085,
-              "output": 0.60052342,
-              "cache_read": 0.00300262
-            }
-          }
-        ],
-        "tencent-token-plan-intl": [
-          {
-            "id": "deepseek/deepseek-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": null
-          }
-        ],
         "tencent-tokenhub": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.15,
               "output": 0.6,
               "cache_read": 0.003
             }
-          },
+          }
+        ],
+        "tensorx": [
           {
-            "id": "deepseek/deepseek-flash",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.003
+              "input": 0.5,
+              "output": 1.5,
+              "cache_read": 0.13
             }
           }
         ],
         "thinkingmachines": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash:peft:262144",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.6,
               "output": 3.6,
@@ -1867,158 +1493,76 @@
             }
           }
         ],
+        "tinfoil": [
+          {
+            "id": "deepseek-v4-1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.6,
+              "output": 1.45,
+              "cache_read": 0.01
+            }
+          }
+        ],
         "togetherai": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.006
             }
-          },
-          {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
-            "name": "DeepSeek V4.1 Flash 1017 Fast",
-            "cost": {
-              "input": 0.6,
-              "output": 2.4,
-              "cache_read": 0.012
-            }
           }
         ],
         "tokenharbor": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.003
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.0015
             }
           },
           {
-            "id": "deepseek-v4.1-flash-1017-fast",
-            "name": "DeepSeek V4.1 Flash 1017 Fast",
+            "id": "deepseek-v4.1-flash:free",
+            "name": "DeepSeek V4.1 Flash (Free)",
             "cost": {
-              "input": 0.6,
-              "output": 2.4,
-              "cache_read": 0.014
-            }
-          },
-          {
-            "id": "deepseek-v4.1-flash-1017-ultrafast",
-            "name": "DeepSeek V4.1 Flash 1017 Ultrafast",
-            "cost": {
-              "input": 1.2,
-              "output": 4.8,
-              "cache_read": 0.024
+              "input": 0,
+              "output": 0,
+              "cache_read": 0,
+              "cache_write": 0
             }
           }
         ],
-        "trustedtokens": [
+        "tokenify": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": null
-          }
-        ],
-        "umans-ai": [
-          {
-            "id": "umans-coder",
-            "name": "Umans Coder",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.028
-            }
-          },
-          {
-            "id": "umans-deepseek-v4.1-flash",
+            "id": "deepseek/deepseek-v4.1-flash",
             "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.15,
               "output": 0.6,
-              "cache_read": 0.028
-            }
-          },
-          {
-            "id": "umans-deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.028
-            }
-          },
-          {
-            "id": "umans-flash",
-            "name": "Umans Flash",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.028
+              "reasoning": 0.6,
+              "cache_read": 0.006
             }
           }
         ],
-        "umans-ai-coding-plan": [
+        "vancine": [
           {
-            "id": "umans-coder",
-            "name": "Umans Coder",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
-          },
-          {
-            "id": "umans-deepseek-v4.1-flash",
+            "id": "deepseek-v4.1-flash",
             "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
-          },
-          {
-            "id": "umans-deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
-          },
-          {
-            "id": "umans-flash",
-            "name": "Umans Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
-          }
-        ],
-        "uncensuredai": [
-          {
-            "id": "deepseek-v4.1-flash-abliterated",
-            "name": "DeepSeek V4.1 Flash Abliterated",
-            "cost": {
-              "input": 0.27,
-              "output": 0.95,
-              "cache_read": 0.06,
-              "cache_write": 0.27
+              "input": 0.24,
+              "output": 0.96,
+              "cache_read": 0.0048
             }
           }
         ],
         "venice": [
           {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek v4.1 Flash (1017)",
+            "id": "deepseek-v4-1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -2028,8 +1572,8 @@
         ],
         "vercel": [
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -2037,8 +1581,8 @@
             }
           },
           {
-            "id": "deepseek/deepseek-v4.1-flash-1017-fast",
-            "name": "DeepSeek V4.1 Flash 1017 Fast",
+            "id": "deepseek/deepseek-v4.1-flash-fast",
+            "name": "DeepSeek V4.1 Flash Fast",
             "cost": {
               "input": 0.6,
               "output": 2.4,
@@ -2046,77 +1590,140 @@
             }
           }
         ],
-        "verda": [
+        "vivgrid": [
           {
-            "id": "deepseek-4-1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.006
+              "input": 0.31,
+              "output": 1.23,
+              "cache_read": 0.01
             }
           }
         ],
         "volcengine": [
           {
-            "id": "deepseek-v4-1-flash-261017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4-1-flash-260910",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.14972,
               "output": 0.59886,
               "cache_read": 0.00299
             }
+          }
+        ],
+        "volcengine-coding-plan": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cache_read": 0
+            }
           },
           {
-            "id": "deepseek-v4-1-flash-economy-261017",
-            "name": "DeepSeek V4.1 Flash 1017 Economy",
+            "id": "deepseek-v4.1-flash-economy",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.11977,
-              "output": 0.47909,
-              "cache_read": 0.0024
+              "input": 0,
+              "output": 0,
+              "cache_read": 0
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6
             }
           }
         ],
         "wafer.ai": [
           {
-            "id": "DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.13,
-              "output": 0.5,
-              "cache_read": 0.008
+              "input": 0.19,
+              "output": 0.65,
+              "cache_read": 0.012
             }
           }
         ],
         "wally": [
           {
-            "id": "deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.195,
-              "output": 1,
+              "input": 0.275,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
+          },
+          {
+            "id": "deepseek-v4.1-flash-fast",
+            "name": "DeepSeek V4.1 Flash Fast",
+            "cost": {
+              "input": 0.275,
+              "output": 1.2,
               "cache_read": 0.006
             }
           }
         ],
         "wandb": [
           {
-            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.006
+              "input": 0.13,
+              "output": 0.59,
+              "cache_read": 0.002
             }
           }
         ],
         "watt": [
           {
-            "id": "DeepSeek-V4.1-Flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017",
+            "id": "DeepSeek-V4.1-Flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.29,
+              "output": 1.14
+            }
+          }
+        ],
+        "zenmux": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.075,
+              "output": 0.3,
+              "cache_read": 0.0015
+            }
+          }
+        ],
+        "zerogpu": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
             "cost": {
               "input": 0.3,
-              "output": 1.2
+              "output": 1.2,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "zro": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.3,
+              "output": 1.1,
+              "cache_read": 0.01
             }
           }
         ]
@@ -2904,6 +2511,15 @@
               "reasoning": 0,
               "cache_read": 0.014
             }
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+            "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
           }
         ],
         "kimchi": [
@@ -3097,6 +2713,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.007
+            }
+          },
+          {
+            "id": "morph/deepseek-v4.1-flash-1017",
+            "name": "DeepSeek V4.1 Flash 1017 (morph)",
+            "cost": {
+              "input": 0.12,
+              "output": 0.8,
+              "cache_read": 0.008
             }
           },
           {
@@ -4102,9 +3727,9 @@
             "id": "Qwen/Qwen3.5-9B",
             "name": "Qwen3.5 9B",
             "cost": {
-              "input": 0.085,
-              "output": 0.125,
-              "cache_read": 0.0765
+              "input": 0.083,
+              "output": 0.122,
+              "cache_read": 0.075
             }
           }
         ],
@@ -4772,6 +4397,15 @@
             }
           },
           {
+            "id": "morph/deepseek-v4-flash-0731",
+            "name": "DeepSeek V4 Flash 0731 (morph)",
+            "cost": {
+              "input": 0.141953,
+              "output": 0.399625,
+              "cache_read": 0.035938
+            }
+          },
+          {
             "id": "novita/deepseek-v4-flash-0731",
             "name": "DeepSeek V4 Flash 0731 (NovitaAI)",
             "cost": {
@@ -4880,18 +4514,18 @@
             "id": "deepseek/deepseek-v4-flash-0731",
             "name": "DeepSeek V4 Flash 0731",
             "cost": {
-              "input": 0.04488,
-              "output": 0.13464,
-              "cache_read": 0.001428
+              "input": 0.05,
+              "output": 0.16,
+              "cache_read": 0.013
             }
           },
           {
             "id": "deepseek/deepseek-v4-flash-0731:thinking",
             "name": "DeepSeek V4 Flash 0731 (Thinking)",
             "cost": {
-              "input": 0.04488,
-              "output": 0.13464,
-              "cache_read": 0.001428
+              "input": 0.05,
+              "output": 0.16,
+              "cache_read": 0.013
             }
           }
         ],
@@ -6048,6 +5682,15 @@
               "reasoning": 0,
               "cache_read": 0.014
             }
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+            "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
           }
         ],
         "kimchi": [
@@ -6241,6 +5884,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.007
+            }
+          },
+          {
+            "id": "morph/deepseek-v4.1-flash-1017",
+            "name": "DeepSeek V4.1 Flash 1017 (morph)",
+            "cost": {
+              "input": 0.12,
+              "output": 0.8,
+              "cache_read": 0.008
             }
           },
           {
@@ -8902,9 +8554,8 @@
             "id": "zai-org/GLM-5.2",
             "name": "GLM-5.2",
             "cost": {
-              "input": 0.5625,
-              "output": 1.8,
-              "cache_read": 0.105
+              "input": 0.0069,
+              "output": 2.61
             }
           }
         ],
@@ -9050,6 +8701,15 @@
             }
           },
           {
+            "id": "morph/glm-5.2",
+            "name": "GLM-5.2 (morph)",
+            "cost": {
+              "input": 1.68,
+              "output": 5.28,
+              "cache_read": 0.312
+            }
+          },
+          {
             "id": "novita/glm-5.2",
             "name": "GLM-5.2 (NovitaAI)",
             "cost": {
@@ -9107,7 +8767,7 @@
         "merge-gateway": [
           {
             "id": "zai/glm-5.2",
-            "name": "GLM-5.2",
+            "name": "GLM 5.2",
             "cost": {
               "input": 1.05,
               "output": 3.3,
@@ -10449,6 +10109,15 @@
               "output": 0.5,
               "cache_read": 0.03
             }
+          },
+          {
+            "id": "z-ai/glm-5.3-flash:tee",
+            "name": "Z.ai: GLM 5.3 Flash (TEE)",
+            "cost": {
+              "input": 0.08,
+              "output": 0.5,
+              "cache_read": 0.012
+            }
           }
         ],
         "kimchi": [
@@ -10606,6 +10275,15 @@
               "input": 0.15,
               "output": 0.5,
               "cache_read": 0.03
+            }
+          },
+          {
+            "id": "morph/glm-5.3-flash",
+            "name": "GLM-5.3 Flash (morph)",
+            "cost": {
+              "input": 0.18,
+              "output": 0.6,
+              "cache_read": 0.036
             }
           },
           {
@@ -12759,6 +12437,15 @@
             }
           },
           {
+            "id": "morph/glm-5.3",
+            "name": "GLM-5.3 (morph)",
+            "cost": {
+              "input": 1.68,
+              "output": 5.28,
+              "cache_read": 0.312
+            }
+          },
+          {
             "id": "novita/glm-5.3",
             "name": "GLM-5.3 (NovitaAI)",
             "cost": {
@@ -13047,9 +12734,9 @@
             "id": "z-ai/glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.2327,
-              "output": 1.82,
-              "cache_read": 0.2314
+              "input": 0.702,
+              "output": 1.287,
+              "cache_read": 0.234
             }
           }
         ],
@@ -17668,15 +17355,6 @@
             }
           },
           {
-            "id": "novita/minimax-m2.7",
-            "name": "MiniMax M2.7 (NovitaAI)",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.06
-            }
-          },
-          {
             "id": "scx-ai/minimax-m2.7",
             "name": "MiniMax M2.7 (SCX.ai (Turbo))",
             "cost": {
@@ -18110,14 +17788,6 @@
           {
             "id": "alibaba/qwen3.5-122b-a10b",
             "name": "Qwen3.5 122B A10B (Alibaba Cloud)",
-            "cost": {
-              "input": 0.4,
-              "output": 3.2
-            }
-          },
-          {
-            "id": "novita/qwen3.5-122b-a10b",
-            "name": "Qwen3.5 122B A10B (NovitaAI)",
             "cost": {
               "input": 0.4,
               "output": 3.2
@@ -19228,14 +18898,6 @@
               "input": 0.6,
               "output": 3.6
             }
-          },
-          {
-            "id": "novita/qwen35-397b-a17b",
-            "name": "Qwen3.5 397B A17B (NovitaAI)",
-            "cost": {
-              "input": 0.6,
-              "output": 3.6
-            }
           }
         ],
         "llmtr": [
@@ -19629,9 +19291,9 @@
             "id": "Qwen/Qwen3.5-9B",
             "name": "Qwen3.5 9B",
             "cost": {
-              "input": 0.085,
-              "output": 0.125,
-              "cache_read": 0.0765
+              "input": 0.083,
+              "output": 0.122,
+              "cache_read": 0.075
             }
           }
         ],
@@ -20316,9 +19978,9 @@
             "id": "Qwen/Qwen3.6-35B-A3B",
             "name": "Qwen3.6 35B-A3B",
             "cost": {
-              "input": 0.114,
-              "output": 0.856,
-              "cache_read": 0.103
+              "input": 0.116,
+              "output": 0.867,
+              "cache_read": 0.104
             }
           }
         ],
@@ -20379,14 +20041,6 @@
             "cost": {
               "input": 0.375,
               "output": 2.25
-            }
-          },
-          {
-            "id": "novita/qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B (NovitaAI)",
-            "cost": {
-              "input": 0.248,
-              "output": 1.485
             }
           }
         ],
@@ -21356,9 +21010,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -22691,9 +22345,9 @@
             "id": "meta-models/Muse-Glimmer-30B",
             "name": "Muse Glimmer 30B",
             "cost": {
-              "input": 0.25,
-              "output": 1.1,
-              "cache_read": 0.03
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
             }
           }
         ],
@@ -22702,9 +22356,9 @@
             "id": "meta/muse-glimmer-30b",
             "name": "Muse Glimmer 30B",
             "cost": {
-              "input": 0.25,
-              "output": 1.1,
-              "cache_read": 0.03
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
             }
           }
         ],
@@ -22888,9 +22542,9 @@
             "id": "meta-models/Muse-Glimmer-30B",
             "name": "Muse Glimmer 30B",
             "cost": {
-              "input": 0.25,
-              "output": 1.1,
-              "cache_read": 0.03
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
             }
           }
         ],
@@ -22899,9 +22553,9 @@
             "id": "meta/muse-glimmer-30b",
             "name": "Muse Glimmer 30B",
             "cost": {
-              "input": 0.25,
-              "output": 1.1,
-              "cache_read": 0.03
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
             }
           }
         ],
@@ -24233,15 +23887,6 @@
               "output": 1.2,
               "cache_read": 0.03
             }
-          },
-          {
-            "id": "novita/minimax-m2.5",
-            "name": "MiniMax M2.5 (NovitaAI)",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.03
-            }
           }
         ],
         "meganova": [
@@ -24647,15 +24292,6 @@
           {
             "id": "minimax/minimax-m2.7",
             "name": "MiniMax M2.7 (MiniMax)",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.06
-            }
-          },
-          {
-            "id": "novita/minimax-m2.7",
-            "name": "MiniMax M2.7 (NovitaAI)",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -25386,15 +25022,6 @@
               "input": 0.6,
               "output": 2.4,
               "cache_read": 0.12
-            }
-          },
-          {
-            "id": "novita/minimax-m3",
-            "name": "MiniMax M3 (NovitaAI)",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.06
             }
           },
           {
@@ -26380,15 +26007,6 @@
             }
           },
           {
-            "id": "novita/minimax-m3",
-            "name": "MiniMax M3 (NovitaAI)",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.06
-            }
-          },
-          {
             "id": "tencent/minimax-m3",
             "name": "MiniMax M3 (Tencent Cloud)",
             "cost": {
@@ -27090,9 +26708,9 @@
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax: MiniMax M3.1 Flash",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
+              "input": 0.135,
+              "output": 0.54,
+              "cache_read": 0.0135
             }
           }
         ],
@@ -27169,15 +26787,6 @@
           {
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax M3.1 Flash (MiniMax)",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
-            }
-          },
-          {
-            "id": "novita/minimax-m3.1-flash",
-            "name": "MiniMax M3.1 Flash (NovitaAI)",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -27321,9 +26930,9 @@
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax-M3.1-Flash",
             "cost": {
-              "input": 0.195,
-              "output": 0.78,
-              "cache_read": 0.0195
+              "input": 0.1755,
+              "output": 0.702,
+              "cache_read": 0.01755
             }
           }
         ],
@@ -30719,6 +30328,24 @@
             }
           },
           {
+            "id": "morph/kimi-k3",
+            "name": "Kimi K3 (morph)",
+            "cost": {
+              "input": 2.5,
+              "output": 14,
+              "cache_read": 0.29
+            }
+          },
+          {
+            "id": "morph/kimi-k3-fast",
+            "name": "Kimi K3 Fast (morph)",
+            "cost": {
+              "input": 6,
+              "output": 22.5,
+              "cache_read": 0.6
+            }
+          },
+          {
             "id": "novita/kimi-k3",
             "name": "Kimi K3 (NovitaAI)",
             "cost": {
@@ -32005,6 +31632,15 @@
               "output": 10,
               "cache_read": 0.2,
               "cache_write": 2
+            }
+          },
+          {
+            "id": "morph/kimi-k3.1-pro",
+            "name": "Kimi K3.1 Pro (morph)",
+            "cost": {
+              "input": 2.5,
+              "output": 14,
+              "cache_read": 0.29
             }
           },
           {
@@ -33830,9 +33466,9 @@
             "id": "Qwen/Qwen3.5-9B",
             "name": "Qwen3.5 9B",
             "cost": {
-              "input": 0.085,
-              "output": 0.125,
-              "cache_read": 0.0765
+              "input": 0.083,
+              "output": 0.122,
+              "cache_read": 0.075
             }
           }
         ],
@@ -34105,9 +33741,9 @@
             "id": "Qwen/Qwen3.5-9B",
             "name": "Qwen3.5 9B",
             "cost": {
-              "input": 0.085,
-              "output": 0.125,
-              "cache_read": 0.0765
+              "input": 0.083,
+              "output": 0.122,
+              "cache_read": 0.075
             }
           }
         ],
@@ -34380,9 +34016,9 @@
             "id": "Qwen/Qwen3.5-9B",
             "name": "Qwen3.5 9B",
             "cost": {
-              "input": 0.085,
-              "output": 0.125,
-              "cache_read": 0.0765
+              "input": 0.083,
+              "output": 0.122,
+              "cache_read": 0.075
             }
           }
         ],
@@ -34759,9 +34395,9 @@
             "id": "Qwen/Qwen3.6-35B-A3B",
             "name": "Qwen3.6 35B-A3B",
             "cost": {
-              "input": 0.114,
-              "output": 0.856,
-              "cache_read": 0.103
+              "input": 0.116,
+              "output": 0.867,
+              "cache_read": 0.104
             }
           }
         ],
@@ -34822,14 +34458,6 @@
             "cost": {
               "input": 0.375,
               "output": 2.25
-            }
-          },
-          {
-            "id": "novita/qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B (NovitaAI)",
-            "cost": {
-              "input": 0.248,
-              "output": 1.485
             }
           }
         ],
@@ -35356,9 +34984,9 @@
             "id": "Qwen/Qwen3.6-35B-A3B",
             "name": "Qwen3.6 35B-A3B",
             "cost": {
-              "input": 0.114,
-              "output": 0.856,
-              "cache_read": 0.103
+              "input": 0.116,
+              "output": 0.867,
+              "cache_read": 0.104
             }
           }
         ],
@@ -35419,14 +35047,6 @@
             "cost": {
               "input": 0.375,
               "output": 2.25
-            }
-          },
-          {
-            "id": "novita/qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B (NovitaAI)",
-            "cost": {
-              "input": 0.248,
-              "output": 1.485
             }
           }
         ],
@@ -36396,9 +36016,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -37381,9 +37001,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -38366,9 +37986,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -39351,9 +38971,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -40336,9 +39956,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -42656,9 +42276,9 @@
             "id": "Qwen/Qwen3.6-35B-A3B",
             "name": "Qwen3.6 35B-A3B",
             "cost": {
-              "input": 0.114,
-              "output": 0.856,
-              "cache_read": 0.103
+              "input": 0.116,
+              "output": 0.867,
+              "cache_read": 0.104
             }
           }
         ],
@@ -42719,14 +42339,6 @@
             "cost": {
               "input": 0.375,
               "output": 2.25
-            }
-          },
-          {
-            "id": "novita/qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B (NovitaAI)",
-            "cost": {
-              "input": 0.248,
-              "output": 1.485
             }
           }
         ],
@@ -43253,9 +42865,9 @@
             "id": "Qwen/Qwen3.6-35B-A3B",
             "name": "Qwen3.6 35B-A3B",
             "cost": {
-              "input": 0.114,
-              "output": 0.856,
-              "cache_read": 0.103
+              "input": 0.116,
+              "output": 0.867,
+              "cache_read": 0.104
             }
           }
         ],
@@ -43316,14 +42928,6 @@
             "cost": {
               "input": 0.375,
               "output": 2.25
-            }
-          },
-          {
-            "id": "novita/qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B (NovitaAI)",
-            "cost": {
-              "input": 0.248,
-              "output": 1.485
             }
           }
         ],
@@ -44965,9 +44569,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -45950,9 +45554,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -49573,15 +49177,6 @@
             }
           },
           {
-            "id": "novita/hy4-preview",
-            "name": "Hy4 Preview (NovitaAI)",
-            "cost": {
-              "input": 0.834,
-              "output": 2.501,
-              "cache_read": 0.042
-            }
-          },
-          {
             "id": "tencent/hy4-preview",
             "name": "Hy4 Preview (Tencent Cloud)",
             "cost": {
@@ -49596,9 +49191,9 @@
             "id": "tencent/hy4-preview",
             "name": "Tencent Hy4 Preview",
             "cost": {
-              "input": 0.7506,
-              "output": 2.2509,
-              "cache_read": 0.0378
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
             }
           }
         ],
@@ -49802,15 +49397,6 @@
             }
           },
           {
-            "id": "novita/hy4-preview",
-            "name": "Hy4 Preview (NovitaAI)",
-            "cost": {
-              "input": 0.834,
-              "output": 2.501,
-              "cache_read": 0.042
-            }
-          },
-          {
             "id": "tencent/hy4-preview",
             "name": "Hy4 Preview (Tencent Cloud)",
             "cost": {
@@ -49825,9 +49411,9 @@
             "id": "tencent/hy4-preview",
             "name": "Tencent Hy4 Preview",
             "cost": {
-              "input": 0.7506,
-              "output": 2.2509,
-              "cache_read": 0.0378
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
             }
           }
         ],
@@ -51840,6 +51426,15 @@
               "reasoning": 0,
               "cache_read": 0.014
             }
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+            "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
           }
         ],
         "kimchi": [
@@ -52033,6 +51628,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.007
+            }
+          },
+          {
+            "id": "morph/deepseek-v4.1-flash-1017",
+            "name": "DeepSeek V4.1 Flash 1017 (morph)",
+            "cost": {
+              "input": 0.12,
+              "output": 0.8,
+              "cache_read": 0.008
             }
           },
           {
@@ -53716,6 +53320,15 @@
               "reasoning": 0,
               "cache_read": 0.014
             }
+          },
+          {
+            "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+            "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
           }
         ],
         "kimchi": [
@@ -53909,6 +53522,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.007
+            }
+          },
+          {
+            "id": "morph/deepseek-v4.1-flash-1017",
+            "name": "DeepSeek V4.1 Flash 1017 (morph)",
+            "cost": {
+              "input": 0.12,
+              "output": 0.8,
+              "cache_read": 0.008
             }
           },
           {
@@ -55774,6 +55396,15 @@
               "output": 0.5,
               "cache_read": 0.03
             }
+          },
+          {
+            "id": "z-ai/glm-5.3-flash:tee",
+            "name": "Z.ai: GLM 5.3 Flash (TEE)",
+            "cost": {
+              "input": 0.08,
+              "output": 0.5,
+              "cache_read": 0.012
+            }
           }
         ],
         "kimchi": [
@@ -55931,6 +55562,15 @@
               "input": 0.15,
               "output": 0.5,
               "cache_read": 0.03
+            }
+          },
+          {
+            "id": "morph/glm-5.3-flash",
+            "name": "GLM-5.3 Flash (morph)",
+            "cost": {
+              "input": 0.18,
+              "output": 0.6,
+              "cache_read": 0.036
             }
           },
           {
@@ -61240,6 +60880,15 @@
             }
           },
           {
+            "id": "morph/kimi-k3.1-pro",
+            "name": "Kimi K3.1 Pro (morph)",
+            "cost": {
+              "input": 2.5,
+              "output": 14,
+              "cache_read": 0.29
+            }
+          },
+          {
             "id": "reka-ai/kimi-k3.1-pro",
             "name": "Kimi K3.1 Pro (reka-ai)",
             "cost": {
@@ -62502,15 +62151,6 @@
             }
           },
           {
-            "id": "novita/minimax-m3",
-            "name": "MiniMax M3 (NovitaAI)",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.06
-            }
-          },
-          {
             "id": "tencent/minimax-m3",
             "name": "MiniMax M3 (Tencent Cloud)",
             "cost": {
@@ -63212,9 +62852,9 @@
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax: MiniMax M3.1 Flash",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
+              "input": 0.135,
+              "output": 0.54,
+              "cache_read": 0.0135
             }
           }
         ],
@@ -63291,15 +62931,6 @@
           {
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax M3.1 Flash (MiniMax)",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
-            }
-          },
-          {
-            "id": "novita/minimax-m3.1-flash",
-            "name": "MiniMax M3.1 Flash (NovitaAI)",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -63443,9 +63074,9 @@
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax-M3.1-Flash",
             "cost": {
-              "input": 0.195,
-              "output": 0.78,
-              "cache_read": 0.0195
+              "input": 0.1755,
+              "output": 0.702,
+              "cache_read": 0.01755
             }
           }
         ],
@@ -63890,9 +63521,9 @@
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax: MiniMax M3.1 Flash",
             "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
+              "input": 0.135,
+              "output": 0.54,
+              "cache_read": 0.0135
             }
           }
         ],
@@ -63969,15 +63600,6 @@
           {
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax M3.1 Flash (MiniMax)",
-            "cost": {
-              "input": 0.15,
-              "output": 0.6,
-              "cache_read": 0.015
-            }
-          },
-          {
-            "id": "novita/minimax-m3.1-flash",
-            "name": "MiniMax M3.1 Flash (NovitaAI)",
             "cost": {
               "input": 0.15,
               "output": 0.6,
@@ -64121,9 +63743,9 @@
             "id": "minimax/minimax-m3.1-flash",
             "name": "MiniMax-M3.1-Flash",
             "cost": {
-              "input": 0.195,
-              "output": 0.78,
-              "cache_read": 0.0195
+              "input": 0.1755,
+              "output": 0.702,
+              "cache_read": 0.01755
             }
           }
         ],
@@ -67947,9 +67569,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -68932,9 +68554,9 @@
             "id": "qwen/qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.195,
-              "output": 0.91,
-              "cache_read": 0.052
+              "input": 0.1755,
+              "output": 0.819,
+              "cache_read": 0.0468
             }
           }
         ],
@@ -72065,6 +71687,15 @@
             }
           },
           {
+            "id": "morph/glm-5.3",
+            "name": "GLM-5.3 (morph)",
+            "cost": {
+              "input": 1.68,
+              "output": 5.28,
+              "cache_read": 0.312
+            }
+          },
+          {
             "id": "novita/glm-5.3",
             "name": "GLM-5.3 (NovitaAI)",
             "cost": {
@@ -72353,9 +71984,9 @@
             "id": "z-ai/glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.2327,
-              "output": 1.82,
-              "cache_read": 0.2314
+              "input": 0.702,
+              "output": 1.287,
+              "cache_read": 0.234
             }
           }
         ],
@@ -74225,6 +73856,15 @@
             }
           },
           {
+            "id": "morph/glm-5.3",
+            "name": "GLM-5.3 (morph)",
+            "cost": {
+              "input": 1.68,
+              "output": 5.28,
+              "cache_read": 0.312
+            }
+          },
+          {
             "id": "novita/glm-5.3",
             "name": "GLM-5.3 (NovitaAI)",
             "cost": {
@@ -74513,9 +74153,9 @@
             "id": "z-ai/glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.2327,
-              "output": 1.82,
-              "cache_read": 0.2314
+              "input": 0.702,
+              "output": 1.287,
+              "cache_read": 0.234
             }
           }
         ],
@@ -76057,6 +75697,15 @@
               "output": 0.5,
               "cache_read": 0.03
             }
+          },
+          {
+            "id": "z-ai/glm-5.3-flash:tee",
+            "name": "Z.ai: GLM 5.3 Flash (TEE)",
+            "cost": {
+              "input": 0.08,
+              "output": 0.5,
+              "cache_read": 0.012
+            }
           }
         ],
         "kimchi": [
@@ -76214,6 +75863,15 @@
               "input": 0.15,
               "output": 0.5,
               "cache_read": 0.03
+            }
+          },
+          {
+            "id": "morph/glm-5.3-flash",
+            "name": "GLM-5.3 Flash (morph)",
+            "cost": {
+              "input": 0.18,
+              "output": 0.6,
+              "cache_read": 0.036
             }
           },
           {
@@ -78039,6 +77697,15 @@
               "output": 0.5,
               "cache_read": 0.03
             }
+          },
+          {
+            "id": "z-ai/glm-5.3-flash:tee",
+            "name": "Z.ai: GLM 5.3 Flash (TEE)",
+            "cost": {
+              "input": 0.08,
+              "output": 0.5,
+              "cache_read": 0.012
+            }
           }
         ],
         "kimchi": [
@@ -78196,6 +77863,15 @@
               "input": 0.15,
               "output": 0.5,
               "cache_read": 0.03
+            }
+          },
+          {
+            "id": "morph/glm-5.3-flash",
+            "name": "GLM-5.3 Flash (morph)",
+            "cost": {
+              "input": 0.18,
+              "output": 0.6,
+              "cache_read": 0.036
             }
           },
           {

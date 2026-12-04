@@ -1275,6 +1275,38 @@
       "access:python",
       "family:qwen",
       "licensing:commercial-safe"
+    ],
+    "Qwen/Qwen4-35B-A3B": [
+      "task:text-generation",
+      "task:reasoning",
+      "task:tool-calling",
+      "task:code",
+      "task:image-understanding",
+      "domain:language",
+      "domain:multimodal",
+      "modality:text",
+      "modality:image",
+      "access:python",
+      "access:vllm",
+      "access:sglang",
+      "access:ollama",
+      "language:multilingual",
+      "family:qwen",
+      "licensing:commercial-safe"
+    ],
+    "huggingface/Qwen4-35B-A3B-processor": [
+      "status:build",
+      "relation:conversion"
+    ],
+    "higurashi-ai/Haru-122B-A10B-Preview": [
+      "task:real-time-interaction",
+      "task:speech-synthesis",
+      "task:transcription",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "family:qwen",
+      "licensing:commercial-safe"
     ]
   },
   "packager_orgs": [

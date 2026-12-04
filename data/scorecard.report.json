@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-03T21:46:47.154Z",
-  "generated_on": "2026-12-03",
+  "updated_at": "2026-12-04T04:20:52.816Z",
+  "generated_on": "2026-12-04",
   "title": "Democratic AI Scorecard",
   "as_of": "2026-11-14",
-  "models": 298,
-  "openness_scored": 298,
+  "models": 300,
+  "openness_scored": 300,
   "performance_scored": 36,
   "research_scored": 13,
   "average_overall": 43.5,
-  "overall_scored": 298,
+  "overall_scored": 300,
   "note": "Current values only. The scorecard computes openness from release terms and takes performance and research from current task benchmarks. Missing axes stay missing; they are not zero.",
   "applied": [
     {
@@ -866,6 +866,13 @@
       "overall": 40
     },
     {
+      "id": "haru-122b-a10b-preview",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "haru-4b",
       "openness": 60,
       "performance": null,
@@ -1042,10 +1049,10 @@
     },
     {
       "id": "lemondecider-4b-preview",
-      "openness": 60,
+      "openness": 50,
       "performance": null,
       "research": null,
-      "overall": 40
+      "overall": 33.3
     },
     {
       "id": "lfm2-1-2b-longevity",
@@ -1658,6 +1665,13 @@
     },
     {
       "id": "qwen3guard-stream-8b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "qwen4-35b-a3b",
       "openness": 60,
       "performance": null,
       "research": null,

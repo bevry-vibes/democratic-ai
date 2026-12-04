@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "minimax",
   "released": "2026-04-09",
-  "summary": "Open MiniMax flagship for coding agents, office automation, and complex environments",
+  "summary": "MiniMax model for chat, coding, office work, and agentic tasks",
   "tags": [
     "task:reasoning",
     "task:text-generation",
@@ -285,15 +285,6 @@
           }
         },
         {
-          "id": "novita/minimax-m2.7",
-          "name": "MiniMax M2.7 (NovitaAI)",
-          "cost": {
-            "input": 0.3,
-            "output": 1.2,
-            "cache_read": 0.06
-          }
-        },
-        {
           "id": "scx-ai/minimax-m2.7",
           "name": "MiniMax M2.7 (SCX.ai (Turbo))",
           "cost": {
@@ -536,18 +527,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-03"
+    "checked_at": "2026-12-04"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
-      "retrieved_at": "2026-12-03"
+      "retrieved_at": "2026-12-04"
     }
   ],
-  "verified_at": "2026-12-03",
-  "updated_at": "2026-12-03",
+  "verified_at": "2026-12-04",
+  "updated_at": "2026-12-04",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -672,7 +663,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

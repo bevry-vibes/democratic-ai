@@ -51,6 +51,7 @@
     "tencent/Hy4",
     "tencent/Hy4-base",
     "tencent/Hy4-FP8",
-    "openeurollm/prelude-base"
+    "openeurollm/prelude-base",
+    "Qwen/Qwen4-35B-A3B"
   ]
 }
