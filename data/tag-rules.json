@@ -1307,6 +1307,38 @@
       "access:python",
       "family:qwen",
       "licensing:commercial-safe"
+    ],
+    "openbmb/MiniCPM5-15B-A2.5B": [
+      "task:text-generation",
+      "task:tool-calling",
+      "task:reasoning",
+      "domain:language",
+      "modality:text",
+      "access:python",
+      "access:llama.cpp",
+      "context:on-device",
+      "context:edge",
+      "language:en",
+      "language:zh",
+      "licensing:commercial-safe"
+    ],
+    "google/medgemma-2-E4B-it": [
+      "task:image-understanding",
+      "task:text-generation",
+      "domain:multimodal",
+      "domain:vision",
+      "modality:image",
+      "modality:text",
+      "access:python"
+    ],
+    "google/medgemma-2-26B-A4B-it": [
+      "task:image-understanding",
+      "task:text-generation",
+      "domain:multimodal",
+      "domain:vision",
+      "modality:image",
+      "modality:text",
+      "access:python"
     ]
   },
   "packager_orgs": [

@@ -52,6 +52,9 @@
     "tencent/Hy4-base",
     "tencent/Hy4-FP8",
     "openeurollm/prelude-base",
-    "Qwen/Qwen4-35B-A3B"
+    "Qwen/Qwen4-35B-A3B",
+    "openbmb/MiniCPM5-15B-A2.5B",
+    "google/medgemma-2-E4B-it",
+    "google/medgemma-2-26B-A4B-it"
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T04:20:44.536Z",
-  "pull_id": "20261204T041720Z",
+  "generated_at": "2026-12-04T04:32:21.646Z",
+  "pull_id": "20261204T043025Z",
   "aliases": [
     {
       "id": "deepseek-v4-flash-vision-exp",
@@ -50256,6 +50256,324 @@
       }
     },
     {
+      "id": "medgemma-2-26b-a4b-it",
+      "name": "medgemma-2-26B-A4B-it",
+      "organization": "google",
+      "summary": "Google's MedGemma 2 26B-A4B medical multimodal MoE, gated under the Health AI Developer Foundations licence.",
+      "tasks": [
+        "image-understanding",
+        "text-generation"
+      ],
+      "domains": [
+        "multimodal",
+        "vision"
+      ],
+      "tags": [
+        "task:image-understanding",
+        "task:text-generation",
+        "domain:multimodal",
+        "domain:vision",
+        "modality:image",
+        "modality:text",
+        "access:python",
+        "license:other",
+        "status:gated"
+      ],
+      "license": "other",
+      "tier": "shared",
+      "weights": "open-weight",
+      "training_data": "unknown",
+      "training_code": "unknown",
+      "score": 0,
+      "band": "self-only",
+      "tool_calling": null,
+      "reasoning": null,
+      "structured_output": null,
+      "context_tokens": null,
+      "params_b": 26,
+      "released": "2026-12-01",
+      "aliases": [
+        "google/medgemma-2-26B-A4B-it"
+      ],
+      "releases": 0,
+      "models_dev": null,
+      "agent_detect": null,
+      "providers": [],
+      "provider_models": {},
+      "builds": 1,
+      "scorecard": {
+        "overall": {
+          "score": 36.7,
+          "coverage": 2,
+          "weights": {
+            "syndication": 15,
+            "performance": 40,
+            "openness": 30,
+            "research": 15
+          },
+          "components": [
+            {
+              "key": "syndication",
+              "label": "Syndication",
+              "score": 0,
+              "weight": 15,
+              "included": true,
+              "effective_weight": 33.3,
+              "contribution": 0
+            },
+            {
+              "key": "performance",
+              "label": "Performance/Intelligence",
+              "score": null,
+              "weight": 40,
+              "included": false,
+              "effective_weight": 0,
+              "contribution": null
+            },
+            {
+              "key": "openness",
+              "label": "Openness/Morality",
+              "score": 55,
+              "weight": 30,
+              "included": true,
+              "effective_weight": 66.7,
+              "contribution": 36.7
+            },
+            {
+              "key": "research",
+              "label": "Citation/Research",
+              "score": null,
+              "weight": 15,
+              "included": false,
+              "effective_weight": 0,
+              "contribution": null
+            }
+          ],
+          "note": "Weighted mean of the available scorecard axes. Missing axes are excluded, not treated as zero. Coverage is shown so a sparse score is not mistaken for a complete one."
+        },
+        "openness_morality": {
+          "score": 55,
+          "tier": "shared",
+          "note": "The score counts only what the record can currently evidence. Unchecked training data and code add nothing; they are not treated as closed.",
+          "components": [
+            {
+              "label": "Weights",
+              "value": "open-weight",
+              "points": 50,
+              "max": 50
+            },
+            {
+              "label": "Training data",
+              "value": "unknown",
+              "points": 0,
+              "max": 25
+            },
+            {
+              "label": "Training code",
+              "value": "unknown",
+              "points": 0,
+              "max": 15
+            },
+            {
+              "label": "Licence",
+              "value": "other",
+              "points": 5,
+              "max": 10
+            }
+          ]
+        },
+        "performance": {
+          "score": null,
+          "basis": null,
+          "match": null,
+          "inherited_from": null,
+          "benchmarks": [],
+          "own_benchmarks": [],
+          "metric": null,
+          "source": null,
+          "as_of": null,
+          "note": "Not measured. No current benchmark is recorded."
+        },
+        "research_citation": {
+          "score": null,
+          "basis": null,
+          "benchmarks": [],
+          "source": null,
+          "as_of": null,
+          "note": "Not measured. No current research benchmark is recorded.",
+          "citation": "not measured"
+        },
+        "syndication": {
+          "score": 0,
+          "max": 10,
+          "band": "self-only",
+          "note": "Independent listings, not quality. The model's own host has weight 0."
+        },
+        "as_of": "2026-12-04",
+        "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
+        "source": "internal://democratic-ai/scorecard-v2"
+      }
+    },
+    {
+      "id": "medgemma-2-e4b-it",
+      "name": "medgemma-2-E4B-it",
+      "organization": "google",
+      "summary": "Google's MedGemma 2 E4B medical multimodal model, gated under the Health AI Developer Foundations licence.",
+      "tasks": [
+        "image-understanding",
+        "text-generation"
+      ],
+      "domains": [
+        "multimodal",
+        "vision"
+      ],
+      "tags": [
+        "task:image-understanding",
+        "task:text-generation",
+        "domain:multimodal",
+        "domain:vision",
+        "modality:image",
+        "modality:text",
+        "access:python",
+        "license:other",
+        "status:gated"
+      ],
+      "license": "other",
+      "tier": "shared",
+      "weights": "open-weight",
+      "training_data": "unknown",
+      "training_code": "unknown",
+      "score": 0,
+      "band": "self-only",
+      "tool_calling": null,
+      "reasoning": null,
+      "structured_output": null,
+      "context_tokens": null,
+      "params_b": 4,
+      "released": "2026-12-01",
+      "aliases": [
+        "google/medgemma-2-E4B-it"
+      ],
+      "releases": 0,
+      "models_dev": null,
+      "agent_detect": null,
+      "providers": [],
+      "provider_models": {},
+      "builds": 1,
+      "scorecard": {
+        "overall": {
+          "score": 36.7,
+          "coverage": 2,
+          "weights": {
+            "syndication": 15,
+            "performance": 40,
+            "openness": 30,
+            "research": 15
+          },
+          "components": [
+            {
+              "key": "syndication",
+              "label": "Syndication",
+              "score": 0,
+              "weight": 15,
+              "included": true,
+              "effective_weight": 33.3,
+              "contribution": 0
+            },
+            {
+              "key": "performance",
+              "label": "Performance/Intelligence",
+              "score": null,
+              "weight": 40,
+              "included": false,
+              "effective_weight": 0,
+              "contribution": null
+            },
+            {
+              "key": "openness",
+              "label": "Openness/Morality",
+              "score": 55,
+              "weight": 30,
+              "included": true,
+              "effective_weight": 66.7,
+              "contribution": 36.7
+            },
+            {
+              "key": "research",
+              "label": "Citation/Research",
+              "score": null,
+              "weight": 15,
+              "included": false,
+              "effective_weight": 0,
+              "contribution": null
+            }
+          ],
+          "note": "Weighted mean of the available scorecard axes. Missing axes are excluded, not treated as zero. Coverage is shown so a sparse score is not mistaken for a complete one."
+        },
+        "openness_morality": {
+          "score": 55,
+          "tier": "shared",
+          "note": "The score counts only what the record can currently evidence. Unchecked training data and code add nothing; they are not treated as closed.",
+          "components": [
+            {
+              "label": "Weights",
+              "value": "open-weight",
+              "points": 50,
+              "max": 50
+            },
+            {
+              "label": "Training data",
+              "value": "unknown",
+              "points": 0,
+              "max": 25
+            },
+            {
+              "label": "Training code",
+              "value": "unknown",
+              "points": 0,
+              "max": 15
+            },
+            {
+              "label": "Licence",
+              "value": "other",
+              "points": 5,
+              "max": 10
+            }
+          ]
+        },
+        "performance": {
+          "score": null,
+          "basis": null,
+          "match": null,
+          "inherited_from": null,
+          "benchmarks": [],
+          "own_benchmarks": [],
+          "metric": null,
+          "source": null,
+          "as_of": null,
+          "note": "Not measured. No current benchmark is recorded."
+        },
+        "research_citation": {
+          "score": null,
+          "basis": null,
+          "benchmarks": [],
+          "source": null,
+          "as_of": null,
+          "note": "Not measured. No current research benchmark is recorded.",
+          "citation": "not measured"
+        },
+        "syndication": {
+          "score": 0,
+          "max": 10,
+          "band": "self-only",
+          "note": "Independent listings, not quality. The model's own host has weight 0."
+        },
+        "as_of": "2026-12-04",
+        "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
+        "source": "internal://democratic-ai/scorecard-v2"
+      }
+    },
+    {
       "id": "mimo-7b-base",
       "name": "MiMo-7B-Base",
       "organization": "xiaomi-mimo",
@@ -54778,6 +55096,169 @@
       }
     },
     {
+      "id": "minicpm5-15b-a2-5b",
+      "name": "MiniCPM5-15B-A2.5B",
+      "organization": "openbmb",
+      "summary": "OpenBMB's 15B-parameter (2.5B active) MiniCPM5 MoE for on-device agents, with long context, tool calling, and Apache-2.0 weights.",
+      "tasks": [
+        "reasoning",
+        "text-generation",
+        "tool-calling"
+      ],
+      "domains": [
+        "language"
+      ],
+      "tags": [
+        "task:reasoning",
+        "task:text-generation",
+        "task:tool-calling",
+        "domain:language",
+        "modality:text",
+        "access:llama.cpp",
+        "access:python",
+        "language:en",
+        "language:zh",
+        "context:edge",
+        "context:on-device",
+        "licensing:commercial-safe",
+        "license:apache-2.0"
+      ],
+      "license": "apache-2.0",
+      "tier": "shared",
+      "weights": "open-weight",
+      "training_data": "unknown",
+      "training_code": "unknown",
+      "score": 0,
+      "band": "self-only",
+      "tool_calling": null,
+      "reasoning": null,
+      "structured_output": null,
+      "context_tokens": null,
+      "params_b": 15,
+      "released": "2026-11-18",
+      "aliases": [
+        "openbmb/MiniCPM5-15B-A2.5B"
+      ],
+      "releases": 0,
+      "models_dev": null,
+      "agent_detect": null,
+      "providers": [],
+      "provider_models": {},
+      "builds": 0,
+      "scorecard": {
+        "overall": {
+          "score": 40,
+          "coverage": 2,
+          "weights": {
+            "syndication": 15,
+            "performance": 40,
+            "openness": 30,
+            "research": 15
+          },
+          "components": [
+            {
+              "key": "syndication",
+              "label": "Syndication",
+              "score": 0,
+              "weight": 15,
+              "included": true,
+              "effective_weight": 33.3,
+              "contribution": 0
+            },
+            {
+              "key": "performance",
+              "label": "Performance/Intelligence",
+              "score": null,
+              "weight": 40,
+              "included": false,
+              "effective_weight": 0,
+              "contribution": null
+            },
+            {
+              "key": "openness",
+              "label": "Openness/Morality",
+              "score": 60,
+              "weight": 30,
+              "included": true,
+              "effective_weight": 66.7,
+              "contribution": 40
+            },
+            {
+              "key": "research",
+              "label": "Citation/Research",
+              "score": null,
+              "weight": 15,
+              "included": false,
+              "effective_weight": 0,
+              "contribution": null
+            }
+          ],
+          "note": "Weighted mean of the available scorecard axes. Missing axes are excluded, not treated as zero. Coverage is shown so a sparse score is not mistaken for a complete one."
+        },
+        "openness_morality": {
+          "score": 60,
+          "tier": "shared",
+          "note": "The score counts only what the record can currently evidence. Unchecked training data and code add nothing; they are not treated as closed.",
+          "components": [
+            {
+              "label": "Weights",
+              "value": "open-weight",
+              "points": 50,
+              "max": 50
+            },
+            {
+              "label": "Training data",
+              "value": "unknown",
+              "points": 0,
+              "max": 25
+            },
+            {
+              "label": "Training code",
+              "value": "unknown",
+              "points": 0,
+              "max": 15
+            },
+            {
+              "label": "Licence",
+              "value": "apache-2.0",
+              "points": 10,
+              "max": 10
+            }
+          ]
+        },
+        "performance": {
+          "score": null,
+          "basis": null,
+          "match": null,
+          "inherited_from": null,
+          "benchmarks": [],
+          "own_benchmarks": [],
+          "metric": null,
+          "source": null,
+          "as_of": null,
+          "note": "Not measured. No current benchmark is recorded."
+        },
+        "research_citation": {
+          "score": null,
+          "basis": null,
+          "benchmarks": [],
+          "source": null,
+          "as_of": null,
+          "note": "Not measured. No current research benchmark is recorded.",
+          "citation": "not measured"
+        },
+        "syndication": {
+          "score": 0,
+          "max": 10,
+          "band": "self-only",
+          "note": "Independent listings, not quality. The model's own host has weight 0."
+        },
+        "as_of": "2026-12-04",
+        "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
+        "source": "internal://democratic-ai/scorecard-v2"
+      }
+    },
+    {
       "id": "minimax-h3-image",
       "name": "MiniMax-H3-Image",
       "organization": "minimax",
@@ -58082,7 +58563,7 @@
       "agent_detect": null,
       "providers": [],
       "provider_models": {},
-      "builds": 4,
+      "builds": 5,
       "scorecard": {
         "overall": {
           "score": 40,

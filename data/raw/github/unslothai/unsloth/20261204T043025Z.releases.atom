@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/unslothai/unsloth/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/unslothai/unsloth/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/unslothai/unsloth/releases.atom"/>
+  <title>Release notes from unsloth</title>
+  <updated>2026-12-04T01:58:54Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.927-beta</id>
+    <updated>2026-12-04T02:28:53Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta"/>
+    <title>Qwen4</title>
+    <content type="html">&lt;p&gt;Qwen4 35B-A3B is here!  &lt;a href=&quot;https://unsloth.ai/docs/models/qwen4&quot; rel=&quot;nofollow&quot;&gt;Qwen4 35B-A3B&lt;/a&gt; is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.&lt;/p&gt;
+&lt;p&gt;Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Run Qwen4-35B-A3B&lt;/strong&gt;: with vision + 1M context. Unsloth automatically setups engram for optimal performance. &lt;a href=&quot;https://unsloth.ai/docs/models/qwen4&quot; rel=&quot;nofollow&quot;&gt;Guide&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New engines&lt;/strong&gt;: ExLlamaV3 for EXL3 models and Strata for GGUFs&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Top Qwen4 GGUF performance&lt;/strong&gt;: &lt;code&gt;UD-Q4_K_XL&lt;/code&gt; scores 95.0% top-1% in our quant evaluation. MTP is enabled.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Train on GGUFs&lt;/strong&gt;: Train a LoRA on a downloaded GGUF, then chat with the adapter&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Qwen4-35B-A3B&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Run Qwen4-35B-A3B, a 35B MoE model with 3B active parameters, vision and 1M tokens of context, in Unsloth Desktop on Windows, macOS and Linux or with the latest llama.cpp. &lt;a href=&quot;https://unsloth.ai/docs/models/qwen4&quot; rel=&quot;nofollow&quot;&gt;Guide&lt;/a&gt; | &lt;a href=&quot;https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF&quot; rel=&quot;nofollow&quot;&gt;GGUF&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The smallest quant needs about 9.3 GB of RAM and VRAM, and 4-bit about 24.1 GB. Unsloth keeps the engram in RAM when there is room and moves it to SSD when memory is tight.&lt;/li&gt;
+&lt;li&gt;Quants range from &lt;code&gt;UD-IQ1_S&lt;/code&gt;, a 20.8 GB download, to &lt;code&gt;UD-Q8_K_XL&lt;/code&gt; at 60.6 GB. Our 4-bit GGUF scores 95.0% on our accuracy tests vs 95.3% for BF16.&lt;/li&gt;
+&lt;li&gt;The 4-bit &lt;code&gt;UD-Q4_K_XL&lt;/code&gt;, a 35.6 GB download, ran on one 32 GB RTX 5090 with vision and the MTP head, which works with any quant and enables speculative decoding.&lt;/li&gt;
+&lt;li&gt;Image input, tool calling and thinking on or off all worked in our llama.cpp tests. Set reasoning effort to xhigh, high (default), low or off. For image inputs, we recommend &lt;code&gt;UD-IQ4_XS&lt;/code&gt; or larger.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;GGUF training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Train a LoRA on a downloaded GGUF. Pick it from the On device list on the Train page.&lt;/li&gt;
+&lt;li&gt;When training finishes, Unsloth also saves the adapter as a llama.cpp LoRA GGUF.&lt;/li&gt;
+&lt;li&gt;Chat can load a LoRA adapter GGUF on top of its base GGUF.&lt;/li&gt;
+&lt;li&gt;In code, &lt;code&gt;gguf_packed = True&lt;/code&gt; now loads DeepSeek-V4.1, Gemma 3, Gemma 4, GLM-5.3-Flash, LFM2 MoE, gpt-oss and Qwen3.8-Flash-Next GGUFs.&lt;/li&gt;
+&lt;li&gt;In the app, GGUF training isn&#39;t available on Macs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The &lt;code&gt;optim = &quot;adamw_4bit_unsloth&quot;&lt;/code&gt; setting stores about 1.06 bytes of AdamW state per trained element, compared with 2 for 8-bit AdamW.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;optim = &quot;muon&quot;&lt;/code&gt; works in Unsloth trainers, the &lt;code&gt;--optim muon&lt;/code&gt; CLI flag and the app&#39;s optimizer list.&lt;/li&gt;
+&lt;li&gt;FP8 full fine-tuning with &lt;code&gt;float8_training = True&lt;/code&gt; now runs on L4 and RTX 40 GPUs.&lt;/li&gt;
+&lt;li&gt;On an L4, a Qwen3-1.7B FP8 step took 8.9% less time than bf16.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat + tools&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The ExLlamaV3 and Strata engines install from Settings. ExLlamaV3 also runs natively on Windows with NVIDIA GPUs.&lt;/li&gt;
+&lt;li&gt;Tool calls that an engine leaves as plain text are repaired on every self-hosted engine.&lt;/li&gt;
+&lt;li&gt;Knowledge bases and projects accept images and videos. EmbeddingGemma 2 makes them searchable with a text question.&lt;/li&gt;
+&lt;li&gt;The browser docks beside project chats, so you can read replies while browsing.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Images + video&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;LTX-2.5 VAE decoding at 1280x704 uses 39% to 42% less peak memory on an L4, with identical output.&lt;/li&gt;
+&lt;li&gt;The &lt;code&gt;generate_image&lt;/code&gt; chat tool can apply image LoRAs you&#39;ve installed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Installs + platforms&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Unsloth installs on Intel Macs without cmake again.&lt;/li&gt;
+&lt;li&gt;The backend installs on macOS 13 Apple Silicon, where GGUF chat works without MLX.&lt;/li&gt;
+&lt;li&gt;Docker images ship compiled bytecode, so containers stop recompiling Python on every start.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Contributors&lt;/h2&gt;
+&lt;p&gt;A huge thank you to our contributors:&lt;br&gt;
+&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/hsusul/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/hsusul&quot;&gt;@hsusul&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/NilayYadav/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/NilayYadav&quot;&gt;@NilayYadav&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lanqiao-Luca/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lanqiao-Luca&quot;&gt;@Lanqiao-Luca&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oobabooga/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oobabooga&quot;&gt;@oobabooga&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/debojyoti-dev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/debojyoti-dev&quot;&gt;@debojyoti-dev&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;organization&quot; data-hovercard-url=&quot;/orgs/dependabot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/dependabot&quot;&gt;@dependabot&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lyxot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lyxot&quot;&gt;@Lyxot&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/SubaashNair/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/SubaashNair&quot;&gt;@SubaashNair&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lonexreb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lonexreb&quot;&gt;@lonexreb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Grant-Wishes/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Grant-Wishes&quot;&gt;@Grant-Wishes&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LimbC-C/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LimbC-C&quot;&gt;@LimbC-C&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Imagineer99/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Imagineer99&quot;&gt;@Imagineer99&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/D1odeKing/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/D1odeKing&quot;&gt;@D1odeKing&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/joshbahk/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/joshbahk&quot;&gt;@joshbahk&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vineethsaivs/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vineethsaivs&quot;&gt;@vineethsaivs&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/zw-g/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/zw-g&quot;&gt;@zw-g&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/wasimysaid/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/wasimysaid&quot;&gt;@wasimysaid&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/yejonz/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/yejonz&quot;&gt;@yejonz&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/AxtonJi/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/AxtonJi&quot;&gt;@AxtonJi&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DimitriChrysafis/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DimitriChrysafis&quot;&gt;@DimitriChrysafis&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/arihanv/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/arihanv&quot;&gt;@arihanv&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Aafimalek/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Aafimalek&quot;&gt;@Aafimalek&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LeoBorcherding/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LeoBorcherding&quot;&gt;@LeoBorcherding&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/InfoSage05/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/InfoSage05&quot;&gt;@InfoSage05&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>shimmyshimmer</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/107991372?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.926-beta</id>
+    <updated>2026-12-01T02:25:04Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta"/>
+    <title>Memory + Personalization</title>
+    <content type="html">&lt;p&gt;Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;2x better MoE perf&lt;/strong&gt; - better LRU MoE offloading logic for Inkling-2 esp &amp;lt;16GB GPUs&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Memory controls:&lt;/strong&gt; Toggle Memory from the chat composer with personal vs project based.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster image + video:&lt;/strong&gt; Major FLUX.3, Qwen-Image, Wan and LTX optimizations.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Better conversations:&lt;/strong&gt; Improved chat compaction, attachment handling and context preservation.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New Command Palette:&lt;/strong&gt; Quick access to models, MCP, skills, permissions and scheduled tasks.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Remember preferences:&lt;/strong&gt; Global system prompt+ Preserve model settings and chat options in new conversations.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Performance&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;GRPO decoding up to 7x faster on A100 without vLLM.&lt;/li&gt;
+&lt;li&gt;Online DPO/GKD up to 7.7x faster on L4.&lt;/li&gt;
+&lt;li&gt;Qwen-Image-2.1 up to 19.8% faster.&lt;/li&gt;
+&lt;li&gt;FLUX.3 batching up to 2.69x faster for four images on A100.&lt;/li&gt;
+&lt;li&gt;Wan 2.2 video generation up to 1.78x faster.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat Improvements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Preserve the last tool-assisted answer during automatic compaction.&lt;/li&gt;
+&lt;li&gt;Recall summarized details in trimmed cloud conversations.&lt;/li&gt;
+&lt;li&gt;Keep attachments available after chat compaction.&lt;/li&gt;
+&lt;li&gt;Improve chat history restoration and settings consistency.&lt;/li&gt;
+&lt;li&gt;Read multiple web pages in a single request.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Bug Fixes + Compatibility&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Improved LoRA, GGUF and quantization support.&lt;/li&gt;
+&lt;li&gt;Better GPU memory management and multi-GPU training.&lt;/li&gt;
+&lt;li&gt;Improved Windows, Mac, Linux and AMD compatibility.&lt;/li&gt;
+&lt;li&gt;Additional fixes across chat, image generation, video and training.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Contributors&lt;/h2&gt;
+&lt;p&gt;A huge thank you to our contributors for this release:&lt;br&gt;
+&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DimitriChrysafis/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DimitriChrysafis&quot;&gt;@DimitriChrysafis&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/D1odeKing/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/D1odeKing&quot;&gt;@D1odeKing&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/debojyoti-dev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/debojyoti-dev&quot;&gt;@debojyoti-dev&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lonexreb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lonexreb&quot;&gt;@lonexreb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ErenAta16/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ErenAta16&quot;&gt;@ErenAta16&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Jyotir2004/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Jyotir2004&quot;&gt;@Jyotir2004&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/studer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/studer&quot;&gt;@studer&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/imShaikhAR/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/imShaikhAR&quot;&gt;@imShaikhAR&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/motherskitchenblr2/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/motherskitchenblr2&quot;&gt;@motherskitchenblr2&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/thealidev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/thealidev&quot;&gt;@thealidev&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/SunXT-0719/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/SunXT-0719&quot;&gt;@SunXT-0719&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/agocharbhatia/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/agocharbhatia&quot;&gt;@agocharbhatia&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Harshit-patil56/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Harshit-patil56&quot;&gt;@Harshit-patil56&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Jal-GG/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Jal-GG&quot;&gt;@Jal-GG&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/PoorReno/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/PoorReno&quot;&gt;@PoorReno&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/SashaMIT/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/SashaMIT&quot;&gt;@SashaMIT&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/cezartolvai/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/cezartolvai&quot;&gt;@cezartolvai&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/fredjt/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/fredjt&quot;&gt;@fredjt&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vineethsaivs/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vineethsaivs&quot;&gt;@vineethsaivs&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/gjija/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/gjija&quot;&gt;@gjija&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Elvis-Luo/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Elvis-Luo&quot;&gt;@Elvis-Luo&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/linjiaye929/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/linjiaye929&quot;&gt;@linjiaye929&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/emme1t/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/emme1t&quot;&gt;@emme1t&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/pseudo-usama/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/pseudo-usama&quot;&gt;@pseudo-usama&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DjMorgul/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DjMorgul&quot;&gt;@DjMorgul&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/tgsiegel/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/tgsiegel&quot;&gt;@tgsiegel&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/gf239/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/gf239&quot;&gt;@gf239&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lnyuyu/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lnyuyu&quot;&gt;@lnyuyu&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/gauravch-code/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/gauravch-code&quot;&gt;@gauravch-code&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/sahiljagtap08/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/sahiljagtap08&quot;&gt;@sahiljagtap08&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/namnguyen0503/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/namnguyen0503&quot;&gt;@namnguyen0503&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/thejesh23/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/thejesh23&quot;&gt;@thejesh23&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/indrajeetapache/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/indrajeetapache&quot;&gt;@indrajeetapache&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oceanio/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oceanio&quot;&gt;@oceanio&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/SpatariuRares/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/SpatariuRares&quot;&gt;@SpatariuRares&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/zw-g/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/zw-g&quot;&gt;@zw-g&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LimbC-C/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LimbC-C&quot;&gt;@LimbC-C&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Fahad090NP/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Fahad090NP&quot;&gt;@Fahad090NP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/unslothai/unsloth/compare/v0.1.925-beta...v0.1926-beta&quot;&gt;&lt;tt&gt;v0.1.925-beta...v0.1926-beta&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>shimmyshimmer</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/107991372?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.925-beta</id>
+    <updated>2026-11-25T14:40:42Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta"/>
+    <title>Inkling finetuning + perf fixes</title>
+    <content type="html">&lt;h1&gt;Inkling Fine-tuning&lt;/h1&gt;
+&lt;p&gt;You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle&#39;s free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster &lt;code&gt;adamw_8bit&lt;/code&gt; steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Bug fixes for finetuning Inkling 2 Mini&lt;/strong&gt; + other bugs, MXC sandbox upgraded&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fine-tune Inkling 2 Mini 3x faster + 50% less VRAM&lt;/strong&gt; in Unsloth Desktop. &lt;a href=&quot;https://unsloth.ai/docs/models/inkling-2-mini/finetuning-inkling-2-mini&quot; rel=&quot;nofollow&quot;&gt;Guide&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster Inkling 2 Mini inference&lt;/strong&gt; Fixed incorrect max context length (2-3x faster inference)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster &lt;code&gt;adamw_8bit&lt;/code&gt;&lt;/strong&gt; up to 12% less time per step on small batches&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Z-Image LoRA training on T4&lt;/strong&gt; 1.7x faster per step&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;unsloth eval&lt;/code&gt; on chat fine-tunes&lt;/strong&gt; now scores your own datasets in the model&#39;s chat format&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Inkling 2 training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Train Inkling 2 Mini with LoRA or QLoRA, including the vision layers. It fits on Kaggle&#39;s 2x T4 at about 26 s per step, but not on a single 15 GB T4.&lt;/li&gt;
+&lt;li&gt;Inkling 2 Small is supported too but needs about 290 GB of GPU memory in 4-bit.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;save_pretrained_merged&lt;/code&gt; with &lt;code&gt;merged_16bit&lt;/code&gt; and &lt;code&gt;save_pretrained_gguf&lt;/code&gt; now work for Inkling 2. &lt;code&gt;merged_4bit&lt;/code&gt; is still not supported.&lt;/li&gt;
+&lt;li&gt;A fine-tuned Inkling 2 Mini exports to a 17.5 GB &lt;code&gt;q4_k_m&lt;/code&gt; GGUF that runs in llama.cpp. The export needs about 150 GB of free disk, so use a Colab A100 instead of Kaggle.&lt;/li&gt;
+&lt;li&gt;On NVIDIA Ampere or newer GPUs, Inkling 2 training uses FlexAttention, about 15% faster per step on L4.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;optim = &quot;adamw_8bit&quot;&lt;/code&gt; now updates each parameter group in one step, up to 12% less time per step on L4 with small batches.&lt;/li&gt;
+&lt;li&gt;GRPO rollouts with a 16-bit LoRA decode about 20% faster per token on L4.&lt;/li&gt;
+&lt;li&gt;Native FSDP2 full fine-tuning takes 17 to 21% less time per step on 2x T4.&lt;/li&gt;
+&lt;li&gt;AsyncGRPO tree packing now also covers Mamba2 models such as Nemotron-H and Granite-4.0-H, and LFM2, with newer TRL.&lt;/li&gt;
+&lt;li&gt;Left-padded training batches no longer let pad positions see future tokens.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;unsloth eval&lt;/code&gt; on a chat fine-tune with your own .jsonl, .json or .csv dataset no longer scores near 0.&lt;/li&gt;
+&lt;li&gt;After &lt;code&gt;add_new_tokens&lt;/code&gt; on a tied-embedding model, merged and GGUF exports no longer drop the trained &lt;code&gt;lm_head&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Phi-3 and Phi-3.5 training text now ends with the EOS token again.&lt;/li&gt;
+&lt;li&gt;Chat datasets with custom keys such as &lt;code&gt;speaker&lt;/code&gt; and &lt;code&gt;text&lt;/code&gt; no longer get role and content swapped.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Images + video&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Z-Image LoRA training on T4 is 1.7x faster per step.&lt;/li&gt;
+&lt;li&gt;On 24 GB GPUs, MiniMax-H3-Image now denoises the images of a multi-image request together instead of one by one.&lt;/li&gt;
+&lt;li&gt;MiniMax-H3 video re-renders with the same reference clip or keyframe skip re-encoding it.&lt;/li&gt;
+&lt;li&gt;FLUX.3 Klein base has an opt-in Fast CFG switch, about 10% faster renders with a small image change.&lt;/li&gt;
+&lt;li&gt;On AMD Strix Halo, FLUX.2 klein 4B LoRA training takes about 11% less time per step.&lt;/li&gt;
+&lt;li&gt;Krea 2 no longer gets killed while loading on T4 machines with limited RAM.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat + Desktop&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;unsloth start --continue&lt;/code&gt; reopens your last agent session on the same model and settings.&lt;/li&gt;
+&lt;li&gt;Inkling 2 Mini no longer freezes laptops with 8 GB of VRAM and 16 GB of RAM after a few chats.&lt;/li&gt;
+&lt;li&gt;Thinking models no longer get their reasoning cut short a few turns into a chat.&lt;/li&gt;
+&lt;li&gt;A deleted chat turn no longer comes back when the same chat is open in another tab.&lt;/li&gt;
+&lt;li&gt;Applying a chat preset no longer clears your custom chat template.&lt;/li&gt;
+&lt;li&gt;On Linux with NVIDIA drivers 590 and newer on X11, chat scrolling in Unsloth Desktop is smooth again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings &amp;gt; System and Engine &amp;gt; Compute backend&lt;/strong&gt; now greys out a backend it cannot run and says why.&lt;/li&gt;
+&lt;li&gt;The Linux installer now gives the RX 9060 XT ROCm torch instead of CPU torch.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Bug Fixes and Hardening&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Many bugs are also fixed, and many updates are provided to harden unsloth and unsloth-zoo!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Thanks to all contributors:&lt;/h2&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/danielhanchen/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/danielhanchen&quot;&gt;@danielhanchen&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/shimmyshimmer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/shimmyshimmer&quot;&gt;@shimmyshimmer&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lyxot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lyxot&quot;&gt;@Lyxot&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/0xalkinun/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/0xalkinun&quot;&gt;@0xalkinun&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DimitriChrysafis/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DimitriChrysafis&quot;&gt;@DimitriChrysafis&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vineethsaivs/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vineethsaivs&quot;&gt;@vineethsaivs&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lonexreb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lonexreb&quot;&gt;@lonexreb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/hMelchisedek/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/hMelchisedek&quot;&gt;@hMelchisedek&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Imagineer99/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Imagineer99&quot;&gt;@Imagineer99&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LeoBorcherding/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LeoBorcherding&quot;&gt;@LeoBorcherding&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/NilayYadav/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/NilayYadav&quot;&gt;@NilayYadav&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oobabooga/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oobabooga&quot;&gt;@oobabooga&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;organization&quot; data-hovercard-url=&quot;/orgs/dependabot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/dependabot&quot;&gt;@dependabot&lt;/a&gt;[bot], &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/debojyoti-dev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/debojyoti-dev&quot;&gt;@debojyoti-dev&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/unslothai/unsloth/compare/v0.1.923-beta...v0.1.924-beta&quot;&gt;&lt;tt&gt;v0.1.923-beta...v0.1.924-beta&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.924-beta</id>
+    <updated>2026-11-24T15:14:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta"/>
+    <title>Inkling finetuning + perf fixes</title>
+    <content type="html">&lt;h1&gt;Inkling Fine-tuning&lt;/h1&gt;
+&lt;p&gt;You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle&#39;s free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster &lt;code&gt;adamw_8bit&lt;/code&gt; steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Fine-tune Inkling 2 Mini 3x faster + 50% less VRAM&lt;/strong&gt; in Unsloth Desktop. &lt;a href=&quot;https://unsloth.ai/docs/models/inkling-2-mini/finetuning-inkling-2-mini&quot; rel=&quot;nofollow&quot;&gt;Guide&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster Inkling 2 Mini inference&lt;/strong&gt; Fixed incorrect max context length (2-3x faster inference)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster &lt;code&gt;adamw_8bit&lt;/code&gt;&lt;/strong&gt; up to 12% less time per step on small batches&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Z-Image LoRA training on T4&lt;/strong&gt; 1.7x faster per step&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;code&gt;unsloth eval&lt;/code&gt; on chat fine-tunes&lt;/strong&gt; now scores your own datasets in the model&#39;s chat format&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Inkling 2 training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Train Inkling 2 Mini with LoRA or QLoRA, including the vision layers. It fits on Kaggle&#39;s 2x T4 at about 26 s per step, but not on a single 15 GB T4.&lt;/li&gt;
+&lt;li&gt;Inkling 2 Small is supported too but needs about 290 GB of GPU memory in 4-bit.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;save_pretrained_merged&lt;/code&gt; with &lt;code&gt;merged_16bit&lt;/code&gt; and &lt;code&gt;save_pretrained_gguf&lt;/code&gt; now work for Inkling 2. &lt;code&gt;merged_4bit&lt;/code&gt; is still not supported.&lt;/li&gt;
+&lt;li&gt;A fine-tuned Inkling 2 Mini exports to a 17.5 GB &lt;code&gt;q4_k_m&lt;/code&gt; GGUF that runs in llama.cpp. The export needs about 150 GB of free disk, so use a Colab A100 instead of Kaggle.&lt;/li&gt;
+&lt;li&gt;On NVIDIA Ampere or newer GPUs, Inkling 2 training uses FlexAttention, about 15% faster per step on L4.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;optim = &quot;adamw_8bit&quot;&lt;/code&gt; now updates each parameter group in one step, up to 12% less time per step on L4 with small batches.&lt;/li&gt;
+&lt;li&gt;GRPO rollouts with a 16-bit LoRA decode about 20% faster per token on L4.&lt;/li&gt;
+&lt;li&gt;Native FSDP2 full fine-tuning takes 17 to 21% less time per step on 2x T4.&lt;/li&gt;
+&lt;li&gt;AsyncGRPO tree packing now also covers Mamba2 models such as Nemotron-H and Granite-4.0-H, and LFM2, with newer TRL.&lt;/li&gt;
+&lt;li&gt;Left-padded training batches no longer let pad positions see future tokens.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;unsloth eval&lt;/code&gt; on a chat fine-tune with your own .jsonl, .json or .csv dataset no longer scores near 0.&lt;/li&gt;
+&lt;li&gt;After &lt;code&gt;add_new_tokens&lt;/code&gt; on a tied-embedding model, merged and GGUF exports no longer drop the trained &lt;code&gt;lm_head&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Phi-3 and Phi-3.5 training text now ends with the EOS token again.&lt;/li&gt;
+&lt;li&gt;Chat datasets with custom keys such as &lt;code&gt;speaker&lt;/code&gt; and &lt;code&gt;text&lt;/code&gt; no longer get role and content swapped.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Images + video&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Z-Image LoRA training on T4 is 1.7x faster per step.&lt;/li&gt;
+&lt;li&gt;On 24 GB GPUs, MiniMax-H3-Image now denoises the images of a multi-image request together instead of one by one.&lt;/li&gt;
+&lt;li&gt;MiniMax-H3 video re-renders with the same reference clip or keyframe skip re-encoding it.&lt;/li&gt;
+&lt;li&gt;FLUX.3 Klein base has an opt-in Fast CFG switch, about 10% faster renders with a small image change.&lt;/li&gt;
+&lt;li&gt;On AMD Strix Halo, FLUX.2 klein 4B LoRA training takes about 11% less time per step.&lt;/li&gt;
+&lt;li&gt;Krea 2 no longer gets killed while loading on T4 machines with limited RAM.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat + Desktop&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;unsloth start --continue&lt;/code&gt; reopens your last agent session on the same model and settings.&lt;/li&gt;
+&lt;li&gt;Inkling 2 Mini no longer freezes laptops with 8 GB of VRAM and 16 GB of RAM after a few chats.&lt;/li&gt;
+&lt;li&gt;Thinking models no longer get their reasoning cut short a few turns into a chat.&lt;/li&gt;
+&lt;li&gt;A deleted chat turn no longer comes back when the same chat is open in another tab.&lt;/li&gt;
+&lt;li&gt;Applying a chat preset no longer clears your custom chat template.&lt;/li&gt;
+&lt;li&gt;On Linux with NVIDIA drivers 590 and newer on X11, chat scrolling in Unsloth Desktop is smooth again.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Settings &amp;gt; System and Engine &amp;gt; Compute backend&lt;/strong&gt; now greys out a backend it cannot run and says why.&lt;/li&gt;
+&lt;li&gt;The Linux installer now gives the RX 9060 XT ROCm torch instead of CPU torch.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Bug Fixes and Hardening&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Many bugs are also fixed, and many updates are provided to harden unsloth and unsloth-zoo!&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Thanks to all contributors:&lt;/h2&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/danielhanchen/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/danielhanchen&quot;&gt;@danielhanchen&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/shimmyshimmer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/shimmyshimmer&quot;&gt;@shimmyshimmer&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lyxot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lyxot&quot;&gt;@Lyxot&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/0xalkinun/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/0xalkinun&quot;&gt;@0xalkinun&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DimitriChrysafis/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DimitriChrysafis&quot;&gt;@DimitriChrysafis&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vineethsaivs/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vineethsaivs&quot;&gt;@vineethsaivs&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lonexreb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lonexreb&quot;&gt;@lonexreb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/hMelchisedek/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/hMelchisedek&quot;&gt;@hMelchisedek&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Imagineer99/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Imagineer99&quot;&gt;@Imagineer99&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LeoBorcherding/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LeoBorcherding&quot;&gt;@LeoBorcherding&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/NilayYadav/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/NilayYadav&quot;&gt;@NilayYadav&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oobabooga/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oobabooga&quot;&gt;@oobabooga&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;organization&quot; data-hovercard-url=&quot;/orgs/dependabot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/dependabot&quot;&gt;@dependabot&lt;/a&gt;[bot], &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/debojyoti-dev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/debojyoti-dev&quot;&gt;@debojyoti-dev&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/unslothai/unsloth/compare/v0.1.923-beta...v0.1.924-beta&quot;&gt;&lt;tt&gt;v0.1.923-beta...v0.1.924-beta&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.923-beta</id>
+    <updated>2026-11-24T02:30:56Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.923-beta"/>
+    <title>Inkling 1.9x faster inference + Training</title>
+    <content type="html">&lt;p&gt;Inkling 2 Mini runs up to 1.9x faster on all GPUs for decoding + RTX Spark improvements. Also new: faster GRPO and AsyncGRPO training, Qwen-Image-Flash and FastWan, a Knowledge page in Settings and audio, subtitle and image translation.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Inkling 2 Mini on 8 to 12 GB GPUs&lt;/strong&gt; up to 1.9x faster decoding &lt;a href=&quot;https://unsloth.ai/docs/models/inkling-2-mini#id-23rd-november-update&quot; rel=&quot;nofollow&quot;&gt;guide&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fine-tuning for Inkling in Unsloth is now available&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Multi-GPU diffusion LoRA training&lt;/strong&gt; about 2x the samples per second on two GPUs&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qwen-Image-Flash + FastWan&lt;/strong&gt; 4-step images about 14x faster than Qwen-Image, 3-step video up to 3x faster&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GRPO improvements&lt;/strong&gt; AsyncGRPO 40% less time + 2x faster GRPO rollouts on Strix Halo**&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Better compaction&lt;/strong&gt; Gracefully closes thinking and continues in the next message&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;First-run welcome&lt;/strong&gt; to set your name, theme and wallpaper&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Translate audio, subtitles and images&lt;/strong&gt; with the translation drawn over the image&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Inkling 2 Mini&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;On 8 GB and 12 GB GPUs, Auto now puts more of Inkling 2 Mini on the GPU, for up to 1.19x faster replies.&lt;/li&gt;
+&lt;li&gt;When every expert fits on your GPUs, Inkling 2 processes prompts up to 1.9x faster.&lt;/li&gt;
+&lt;li&gt;Speculative decoding for Inkling 2 now drafts 2 tokens by default, 1.15x to 1.19x faster than no draft model.&lt;/li&gt;
+&lt;li&gt;Inkling 2 no longer runs out of memory mid-prompt on a load that started fine, and an out-of-memory reload now uses a smaller context.&lt;/li&gt;
+&lt;li&gt;On Windows PCs with an integrated NVIDIA GPU, Inkling 2 Mini no longer loads mostly on the CPU.&lt;/li&gt;
+&lt;li&gt;Better Inkling 2 support on RTX Spark N1X machines&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;AsyncGRPO with &lt;code&gt;fast_inference=True&lt;/code&gt; takes 29 to 40% less time per step, by passing the adapter to vLLM in memory instead of through files.&lt;/li&gt;
+&lt;li&gt;AsyncGRPO now trains LoRA on Qwen3.5, Qwen3.6 and Qwen3-Next with tree packing (TRL 1.17 or newer).&lt;/li&gt;
+&lt;li&gt;GRPO rollouts without vLLM take up to 40% less time per step with padded batches on L4.&lt;/li&gt;
+&lt;li&gt;On AMD Strix Halo, GRPO rollouts run 2x faster on Linux and Windows.&lt;/li&gt;
+&lt;li&gt;A LoRA adapter on &lt;code&gt;lm_head&lt;/code&gt; now trains in SFT and GRPO instead of getting no gradient.&lt;/li&gt;
+&lt;li&gt;With TRL 1.15 or newer, SFT &lt;code&gt;evaluate()&lt;/code&gt; with &lt;code&gt;compute_metrics&lt;/code&gt; and &lt;code&gt;trainer.predict()&lt;/code&gt; no longer crash.&lt;/li&gt;
+&lt;li&gt;MoE training with gradient checkpointing no longer leaks up to 14 GiB.&lt;/li&gt;
+&lt;li&gt;Gemma 4 tool-calling datasets with JSON-string arguments now train in Gemma 4&#39;s own call format.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Images + video&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Run nvidia/Qwen-Image-Flash, NVIDIA&#39;s 4-step Qwen-Image, about 14x faster per image than Qwen-Image at its defaults.&lt;/li&gt;
+&lt;li&gt;Run FastWan2.2-TI2V-5B-FullAttn and FastWan2.1-T2V-1.3B in 3 steps, 2.5x to 3x and 5.9x faster end to end than their base models.&lt;/li&gt;
+&lt;li&gt;Every Wan video model now shows live previews while it renders.&lt;/li&gt;
+&lt;li&gt;With two NVIDIA GPUs, guidance-free video renders split each step across both cards, 1.2x to 1.33x faster on 2x T4.&lt;/li&gt;
+&lt;li&gt;On Linux, diffusion LoRA training can use several identical NVIDIA GPUs with &lt;code&gt;num_gpus&lt;/code&gt;, about 2x the samples per second on two T4s.&lt;/li&gt;
+&lt;li&gt;On RTX 40-series, L4 and newer NVIDIA GPUs, Auto precision trains diffusion LoRAs on an fp8 base, 1.27x to 1.8x faster on Z-Image.&lt;/li&gt;
+&lt;li&gt;FLUX.2 klein 9B-KV edits run 1.47x to 2.23x faster on their own pipeline.&lt;/li&gt;
+&lt;li&gt;Z-Image base no longer renders black or as a cyan grid on Macs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Settings &amp;gt; Knowledge&lt;/strong&gt; lets you manage knowledge bases and see how much of each one is embedded.&lt;/li&gt;
+&lt;li&gt;Each project can now keep its own set of MCP servers.&lt;/li&gt;
+&lt;li&gt;Local thinking models no longer end a reply with only a thought and no answer when thinking fills the context.&lt;/li&gt;
+&lt;li&gt;Chats with connected models keep generating when your phone sleeps or the tab is in the background.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto-compact at&lt;/strong&gt; in &lt;strong&gt;Settings &amp;gt; Connections&lt;/strong&gt; is now a percent of each model&#39;s context window and can be set per model.&lt;/li&gt;
+&lt;li&gt;On Ollama and Custom connections, &lt;code&gt;/compact&lt;/code&gt; works again and Max Tokens can reach the model&#39;s context window.&lt;/li&gt;
+&lt;li&gt;Deep Research now reads the page linked in your question and cites it.&lt;/li&gt;
+&lt;li&gt;LFM2.5 tool calls now run instead of showing up as text.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Desktop + Translate&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;New accounts get a short welcome to set a name, avatar, theme and wallpaper.&lt;/li&gt;
+&lt;li&gt;Translate now takes audio, SRT and VTT subtitle and video files, and &lt;strong&gt;Show on image&lt;/strong&gt; draws the translation over a picture.&lt;/li&gt;
+&lt;li&gt;One Windows installer now picks x64 or ARM64 for you, and the single-architecture installers warn on the wrong processor.&lt;/li&gt;
+&lt;li&gt;Chat only installs on Macs now include MLX, so MLX models can chat.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Thanks to our contributors:&lt;br&gt;
+&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/danielhanchen/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/danielhanchen&quot;&gt;@danielhanchen&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/shimmyshimmer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/shimmyshimmer&quot;&gt;@shimmyshimmer&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oobabooga/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oobabooga&quot;&gt;@oobabooga&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/NilayYadav/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/NilayYadav&quot;&gt;@NilayYadav&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Imagineer99/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Imagineer99&quot;&gt;@Imagineer99&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/debojyoti-dev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/debojyoti-dev&quot;&gt;@debojyoti-dev&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/SajjadPSavoji/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/SajjadPSavoji&quot;&gt;@SajjadPSavoji&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vineethsaivs/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vineethsaivs&quot;&gt;@vineethsaivs&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Etherll/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Etherll&quot;&gt;@Etherll&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/taking-lying-flat/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/taking-lying-flat&quot;&gt;@taking-lying-flat&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Fahad090NP/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Fahad090NP&quot;&gt;@Fahad090NP&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Aafimalek/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Aafimalek&quot;&gt;@Aafimalek&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/0z5a/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/0z5a&quot;&gt;@0z5a&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/nigelhutch/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/nigelhutch&quot;&gt;@nigelhutch&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LeoBorcherding/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LeoBorcherding&quot;&gt;@LeoBorcherding&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lonexreb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lonexreb&quot;&gt;@lonexreb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/hsusul/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/hsusul&quot;&gt;@hsusul&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DimitriChrysafis/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DimitriChrysafis&quot;&gt;@DimitriChrysafis&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lyxot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lyxot&quot;&gt;@Lyxot&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/wasimysaid/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/wasimysaid&quot;&gt;@wasimysaid&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/JoshuaL3000/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/JoshuaL3000&quot;&gt;@JoshuaL3000&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.922-beta</id>
+    <updated>2026-11-21T00:28:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.922-beta"/>
+    <title>Inkling Mini + Bug fixes</title>
+    <content type="html">&lt;p&gt;Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM.&lt;br&gt;
+This release makes image generation faster and lighter on small GPUs. Macs with Apple Silicon can now restyle videos, and chats that use MCP tools no longer reprocess the whole conversation on every message.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Inkling 2 Mini&lt;/strong&gt; - less memory usage and faster. New 26B (5.4 active) 1M context - &lt;a href=&quot;https://unsloth.ai/docs/models/inkling-2-mini&quot; rel=&quot;nofollow&quot;&gt;Guide&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MiniMax-H3-Image on 8GB GPUs&lt;/strong&gt; renders a new prompt in 36.7 s (prev 82.7 s)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GGUF image models load with 52-66% less RAM&lt;/strong&gt; on Linux and macOS&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Video Restyle on Mac&lt;/strong&gt; re-renders a whole clip in a new style on Apple&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MCP chats process 83 to 87% fewer prompt tokens&lt;/strong&gt; in our tool tests&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scanned PDFs in chat&lt;/strong&gt; are now read with OCR&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Theme files&lt;/strong&gt; let you share your Appearance settings&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Images&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;FLUX.1 takes 16 to 28% less time per step when its weights stream from system RAM.&lt;/li&gt;
+&lt;li&gt;FLUX.3 klein INT8 takes 13% less time per step on T4 GPUs.&lt;/li&gt;
+&lt;li&gt;GTX 16xx cards no longer fail image renders with a NaN error.&lt;/li&gt;
+&lt;li&gt;Picking a new LoRA on an INT8 or FP8 model offers &lt;strong&gt;Reload and generate&lt;/strong&gt; instead of an error.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Video&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Cosmos3-Edge-FP8 runs about 1.45x faster on L4 GPUs.&lt;/li&gt;
+&lt;li&gt;Restyle on Mac needs about 42 GiB of GPU memory for bf16, or 31 GiB for q8_0.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Diffusion LoRA training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;SDXL LoRA training takes 28 to 31% less time per step on T4 and L4.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto&lt;/strong&gt; precision trains FLUX.2-klein 9B in about 30% less time per step on L4.&lt;/li&gt;
+&lt;li&gt;MiniMax-H3 re-runs reuse your encoded dataset.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat + MCP&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;A chat keeps its MCP tool list fixed, so each message only processes what is new.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tool output length&lt;/strong&gt; in &lt;strong&gt;Settings &amp;gt; Chat&lt;/strong&gt; now applies to MCP results on llama.cpp, vLLM, Ollama and Custom connections.&lt;/li&gt;
+&lt;li&gt;Attached Word files no longer lose moved paragraphs, date fields or furigana text.&lt;/li&gt;
+&lt;li&gt;Imported Claude Code and Codex chats keep their images.&lt;/li&gt;
+&lt;li&gt;A reasoning model that runs out of tokens while thinking now shows advice and &lt;strong&gt;Retry&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Desktop + Mac&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Export or import themes in &lt;strong&gt;Settings &amp;gt; Appearance &amp;gt; Theme file&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Unsloth Desktop no longer gets stuck on an incomplete install on some Windows AMD PCs.&lt;/li&gt;
+&lt;li&gt;Macs with a chat-only GGUF install no longer show small models as &quot;Does not fit&quot;.&lt;/li&gt;
+&lt;li&gt;A lost reply during a session refresh no longer signs you out of every tab.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;AsyncGRPO steps are 1.46x to 2.47x faster on A100 with TRL 1.17 or newer.&lt;/li&gt;
+&lt;li&gt;On AMD ROCm, Qwen3.5 training packs sequences by default, about 1.4x the tokens per second on Strix Halo.&lt;/li&gt;
+&lt;li&gt;DoRA training is about 3 to 5% faster per step.&lt;/li&gt;
+&lt;li&gt;Gemma-4 LoRA training no longer fails on mixed-length batches with PyTorch older than 2.14.&lt;/li&gt;
+&lt;li&gt;Dates in JSON and JSONL datasets no longer gain a 00:00:00 time.&lt;/li&gt;
+&lt;li&gt;PEFT 0.22 works, and DPO with a PEFT model no longer crashes.&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.921-beta</id>
+    <updated>2026-11-20T22:09:40Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.921-beta"/>
+    <title>Bug Fixes + Faster images +Inkling Mini + faster MCP chats</title>
+    <content type="html">&lt;p&gt;There will be another release today in a few hours!&lt;br&gt;
+Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM.&lt;br&gt;
+This release makes image generation faster and lighter on small GPUs. Macs with Apple Silicon can now restyle videos, and chats that use MCP tools no longer reprocess the whole conversation on every message.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Inkling 2 Mini&lt;/strong&gt; - new 26B (5.4 active) 1M context - strongest for size. &lt;a href=&quot;https://unsloth.ai/docs/models/inkling-2-mini&quot; rel=&quot;nofollow&quot;&gt;Guide&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MiniMax-H3-Image on 8GB GPUs&lt;/strong&gt; renders a new prompt in 36.7 s (prev 82.7 s)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GGUF image models load with 52-66% less RAM&lt;/strong&gt; on Linux and macOS&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Video Restyle on Mac&lt;/strong&gt; re-renders a whole clip in a new style on Apple&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MCP chats process 83 to 87% fewer prompt tokens&lt;/strong&gt; in our tool tests&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scanned PDFs in chat&lt;/strong&gt; are now read with OCR&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Theme files&lt;/strong&gt; let you share your Appearance settings&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Images&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;FLUX.1 takes 16 to 28% less time per step when its weights stream from system RAM.&lt;/li&gt;
+&lt;li&gt;FLUX.3 klein INT8 takes 13% less time per step on T4 GPUs.&lt;/li&gt;
+&lt;li&gt;GTX 16xx cards no longer fail image renders with a NaN error.&lt;/li&gt;
+&lt;li&gt;Picking a new LoRA on an INT8 or FP8 model offers &lt;strong&gt;Reload and generate&lt;/strong&gt; instead of an error.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Video&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Cosmos3-Edge-FP8 runs about 1.45x faster on L4 GPUs.&lt;/li&gt;
+&lt;li&gt;Restyle on Mac needs about 42 GiB of GPU memory for bf16, or 31 GiB for q8_0.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Diffusion LoRA training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;SDXL LoRA training takes 28 to 31% less time per step on T4 and L4.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto&lt;/strong&gt; precision trains FLUX.2-klein 9B in about 30% less time per step on L4.&lt;/li&gt;
+&lt;li&gt;MiniMax-H3 re-runs reuse your encoded dataset.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat + MCP&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;A chat keeps its MCP tool list fixed, so each message only processes what is new.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tool output length&lt;/strong&gt; in &lt;strong&gt;Settings &amp;gt; Chat&lt;/strong&gt; now applies to MCP results on llama.cpp, vLLM, Ollama and Custom connections.&lt;/li&gt;
+&lt;li&gt;Attached Word files no longer lose moved paragraphs, date fields or furigana text.&lt;/li&gt;
+&lt;li&gt;Imported Claude Code and Codex chats keep their images.&lt;/li&gt;
+&lt;li&gt;A reasoning model that runs out of tokens while thinking now shows advice and &lt;strong&gt;Retry&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Desktop + Mac&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Export or import themes in &lt;strong&gt;Settings &amp;gt; Appearance &amp;gt; Theme file&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Unsloth Desktop no longer gets stuck on an incomplete install on some Windows AMD PCs.&lt;/li&gt;
+&lt;li&gt;Macs with a chat-only GGUF install no longer show small models as &quot;Does not fit&quot;.&lt;/li&gt;
+&lt;li&gt;A lost reply during a session refresh no longer signs you out of every tab.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;AsyncGRPO steps are 1.46x to 2.47x faster on A100 with TRL 1.17 or newer.&lt;/li&gt;
+&lt;li&gt;On AMD ROCm, Qwen3.5 training packs sequences by default, about 1.4x the tokens per second on Strix Halo.&lt;/li&gt;
+&lt;li&gt;DoRA training is about 3 to 5% faster per step.&lt;/li&gt;
+&lt;li&gt;Gemma-4 LoRA training no longer fails on mixed-length batches with PyTorch older than 2.14.&lt;/li&gt;
+&lt;li&gt;Dates in JSON and JSONL datasets no longer gain a 00:00:00 time.&lt;/li&gt;
+&lt;li&gt;PEFT 0.22 works, and DPO with a PEFT model no longer crashes.&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.920-beta</id>
+    <updated>2026-11-19T15:00:48Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.920-beta"/>
+    <title>AMD NPU + video diffusion LoRA</title>
+    <content type="html">&lt;p&gt;AMD NPU support gets a big update in Unsloth: Q4NX models you convert now load on the NPU, and every NPU model shows whether it runs. Also new: LTX-2.5 and MOSS-Image LoRA training, NVIDIA Cosmos3 FP8 video and scheduled tasks that reply in a chat.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AMD NPU support&lt;/strong&gt; - See &lt;a href=&quot;https://unsloth.ai/docs/get-started/install/amd/npu&quot; rel=&quot;nofollow&quot;&gt;guide&lt;/a&gt; and official &lt;a href=&quot;https://www.amd.com/en/blogs/2026/unlocking-the-amd-ryzen-ai-npu-for-unsloth-desktop.html&quot; rel=&quot;nofollow&quot;&gt;AMD blog&lt;/a&gt; - NPUs are 2-4x more efficient per joule per token vs GPUs&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Faster images on Strix Halo&lt;/strong&gt; - FLUX.3 Klein up to 28% faster per step on Windows&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LTX-2.5 and MOSS-Image LoRA training&lt;/strong&gt; in Unsloth&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Diffusion LoRA training up to 42% faster&lt;/strong&gt; per step, and now on T4 GPUs too&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;NVIDIA Cosmos3 Nano-FP8 and Edge-FP8&lt;/strong&gt; video models now load&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Scheduled tasks in a chat&lt;/strong&gt; that reply right in that chat&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;AMD NPU&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Q4NX models you convert on the Export page now show as &lt;strong&gt;Converted&lt;/strong&gt; in the NPU model list and load on the NPU, text only.&lt;/li&gt;
+&lt;li&gt;Q4NX conversion moves to its own &lt;strong&gt;Convert to Q4NX&lt;/strong&gt; tab on the Export page, next to &lt;strong&gt;LLM&lt;/strong&gt; and &lt;strong&gt;Diffusion LoRA&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Each NPU model is tagged &lt;strong&gt;Runs on NPU&lt;/strong&gt;, &lt;strong&gt;Convert, then runs&lt;/strong&gt;, &lt;strong&gt;Converts, won&#39;t run&lt;/strong&gt; or &lt;strong&gt;Not supported&lt;/strong&gt;, read from your installed FastFlowLM, so new models such as LFM3 are no longer hidden.&lt;/li&gt;
+&lt;li&gt;Q4NX conversion now refuses GGUF quants that would load as garbage, such as Qwen3.5 from a Q4_0 GGUF answering only with slashes, and moves on to the next quant.&lt;/li&gt;
+&lt;li&gt;The composer model picker now uses the Model hub&#39;s NPU names and order, such as &lt;code&gt;Qwen3.6-35B-A3B-NPU2&lt;/code&gt;, with the FastFlowLM logo.&lt;/li&gt;
+&lt;li&gt;The OpenAI-compatible API, &lt;code&gt;unsloth run&lt;/code&gt; and &lt;code&gt;unsloth chat&lt;/code&gt; accept the NPU model name the app shows, or its &lt;code&gt;FastFlowLM/&lt;/code&gt; repo, instead of only the &lt;code&gt;lemonade:&lt;/code&gt; id.&lt;/li&gt;
+&lt;li&gt;The new &lt;code&gt;unsloth list-npu-models&lt;/code&gt; lists NPU models with their size, download state and whether they fit your NPU&#39;s memory.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;unsloth chat&lt;/code&gt; no longer reloads an NPU model that &lt;code&gt;unsloth run&lt;/code&gt; already loaded with a set &lt;code&gt;--context-length&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Deep research works on NPU models instead of failing with HTTP 400 or &quot;Local model never started producing output&quot;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;AMD GPUs&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;On Windows with Strix Halo, FLUX.3 Klein INT8 runs up to 28% faster per step and Qwen-Image-2.1 up to 23% faster.&lt;/li&gt;
+&lt;li&gt;On Strix Halo, Qwen-Image-2.1 and Wan now try INT8 attention automatically, and on Linux FLUX.3 Klein INT8 is now as fast as bf16.&lt;/li&gt;
+&lt;li&gt;On Strix Halo with Vulkan, Z-Image images finish about 21% faster with much lower peak memory.&lt;/li&gt;
+&lt;li&gt;On a 16 GB Vulkan card with a CPU PyTorch, MiniMax-H3-Image no longer runs out of system memory on the first image.&lt;/li&gt;
+&lt;li&gt;Packed training on ROCm now uses flash varlen attention, so packing is faster than padding.&lt;/li&gt;
+&lt;li&gt;On Windows, the GPU monitor now shows utilization and temperature for AMD GPUs, and Smart App Control no longer shows a blocked &lt;code&gt;hipInfo.exe&lt;/code&gt; popup.&lt;/li&gt;
+&lt;li&gt;On Windows, setup now stops with an error when ROCm PyTorch fails to install on a supported AMD GPU, instead of quietly falling back to CPU.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Images + video&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Load NVIDIA&#39;s Cosmos3-Nano-FP8 and Cosmos3-Edge-FP8 on the Video page, with no extra NVIDIA package.&lt;/li&gt;
+&lt;li&gt;Train LoRAs for LTX-2.5 and MOSS-Image, and load them back on the Video and Images pages.&lt;/li&gt;
+&lt;li&gt;Diffusion LoRA training runs 20 to 42% faster per step when the GPU has room to keep activations.&lt;/li&gt;
+&lt;li&gt;FLUX.2-klein, Z-Image and Wan 2.2 5B LoRAs now train on T4 and other GPUs without bf16.&lt;/li&gt;
+&lt;li&gt;MiniMax-H3-Image now renders on 8 GB GPUs, and the LTX-2 video decoder runs about 1.7 to 1.8x faster.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Chat + Desktop&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Add a scheduled task from a chat&#39;s title menu, and every run replies in that chat.&lt;/li&gt;
+&lt;li&gt;The Translate page has a new layout with language tabs, side-by-side panes and document or image uploads.&lt;/li&gt;
+&lt;li&gt;On Linux, computer use now works in Wayland sessions through the desktop portal, not just X11.&lt;/li&gt;
+&lt;li&gt;Owners can set trusted folders in &lt;strong&gt;Settings &amp;gt; Security&lt;/strong&gt; that Python and Terminal tools can read and run from without asking.&lt;/li&gt;
+&lt;li&gt;Videos a model writes in the sandbox now play inline in chat.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Coding agents + API&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Each model alias in &lt;strong&gt;Settings &amp;gt; API&lt;/strong&gt; can have its own context length, KV cache type and speculative decoding.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;/v1/chat/completions&lt;/code&gt; now applies a &lt;code&gt;grammar&lt;/code&gt; or &lt;code&gt;json_schema&lt;/code&gt; instead of silently ignoring it.&lt;/li&gt;
+&lt;li&gt;Chats allow 50 tool calls per message by default, with no cap while MCP is on.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;QLoRA training is up to 25% faster by keeping dequantized base weights in spare VRAM, as on Llama-3.1-8B on L4.&lt;/li&gt;
+&lt;li&gt;bf16 full fine-tuning now uses stochastic rounding by default, so small updates are no longer lost.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Mac&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;MLX models get the same Run settings as GGUF where MLX supports them.&lt;/li&gt;
+&lt;li&gt;Ollama MLX-format tags such as &lt;code&gt;gemma4:*-mlx&lt;/code&gt; and &lt;code&gt;qwen3.6:*-mlx&lt;/code&gt; now show in the model picker and load, with their bundled drafters.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Thanks to our contributors for this release:&lt;/h2&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/danielhanchen/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/danielhanchen&quot;&gt;@danielhanchen&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LeoBorcherding/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LeoBorcherding&quot;&gt;@LeoBorcherding&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lyxot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lyxot&quot;&gt;@Lyxot&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Imagineer99/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Imagineer99&quot;&gt;@Imagineer99&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Etherll/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Etherll&quot;&gt;@Etherll&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DimitriChrysafis/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DimitriChrysafis&quot;&gt;@DimitriChrysafis&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/shimmyshimmer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/shimmyshimmer&quot;&gt;@shimmyshimmer&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/NilayYadav/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/NilayYadav&quot;&gt;@NilayYadav&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oobabooga/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oobabooga&quot;&gt;@oobabooga&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Max-Reisinger/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Max-Reisinger&quot;&gt;@Max-Reisinger&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vineethsaivs/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vineethsaivs&quot;&gt;@vineethsaivs&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lonexreb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lonexreb&quot;&gt;@lonexreb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/debojyoti-dev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/debojyoti-dev&quot;&gt;@debojyoti-dev&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/bezabyte/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/bezabyte&quot;&gt;@bezabyte&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/wasimysaid/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/wasimysaid&quot;&gt;@wasimysaid&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lluczel/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lluczel&quot;&gt;@Lluczel&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/BlagonravovSL/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/BlagonravovSL&quot;&gt;@BlagonravovSL&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/0xalkinun/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/0xalkinun&quot;&gt;@0xalkinun&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/MohammadHijjawi97/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/MohammadHijjawi97&quot;&gt;@MohammadHijjawi97&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.919-beta</id>
+    <updated>2026-11-18T10:41:07Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.919-beta"/>
+    <title>Computer Use + Translate + MiniMax-H3-Image + New Model Picker</title>
+    <content type="html">&lt;p&gt;This update brings &lt;strong&gt;computer use (beta)&lt;/strong&gt;, letting local models see your screen and interact with apps, plus MCP integrations for Unity, Unreal Engine, Blender and Roblox.&lt;/p&gt;
+&lt;p&gt;MiniMax-H3-Image now supports GGUF, FP8 and INT8, with LoRA training. We&#39;ve also introduced a new model picker, redesigned Connections and improved project folders.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Translate Page:&lt;/strong&gt; Translate any piece of text locally to any language.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New model picker:&lt;/strong&gt; Switch models directly from the composer, with Favorites, On Device, Discover and Connected tabs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Engram:&lt;/strong&gt; Change and swap engrams for Qwen Flash and DeepSeek.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Computer use (beta):&lt;/strong&gt; Local vision models and connected providers can now see your screen and interact with apps. Off by default, with permission controls.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Game engines + creative apps:&lt;/strong&gt; Connect Unreal Engine, Unity, Godot and Roblox through MCP, alongside Blender.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MiniMax-H3-Image:&lt;/strong&gt; GGUF support for CPU, Mac and AMD, plus FP8 and INT8 weights for NVIDIA. LoRA training is also supported.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Revamped Connections:&lt;/strong&gt; Live connection status, a redesigned provider gallery and 9 new providers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New project folders:&lt;/strong&gt; Browse project files, search folders and view Git changes from a redesigned Files tab.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Computer Use (Beta)&lt;/h2&gt;
+&lt;p&gt;Models can now see your screen and control the mouse and keyboard across macOS, Windows and Linux.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Supports local GGUF, safetensors and MLX vision models, plus connected providers.&lt;/li&gt;
+&lt;li&gt;Requires approval before the first action, switching apps and potentially risky actions.&lt;/li&gt;
+&lt;li&gt;Blocked apps remain inaccessible, and you can take control at any time.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Computer use guide: &lt;a href=&quot;https://unsloth.ai/docs/basics/computer-use&quot; rel=&quot;nofollow&quot;&gt;https://unsloth.ai/docs/basics/computer-use&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Game Engines + Creative Apps&lt;/h2&gt;
+&lt;p&gt;Unity, Unreal Engine, Godot, Figma and Roblox are now available in the MCP menu alongside Blender.&lt;/p&gt;
+&lt;p&gt;Connect your apps to let models build scenes, create games and interact with creative projects. Figma is read-only.&lt;/p&gt;
+&lt;p&gt;Game engines guide: &lt;a href=&quot;https://unsloth.ai/docs/basics/mcp/mcp-engines&quot; rel=&quot;nofollow&quot;&gt;https://unsloth.ai/docs/basics/mcp/mcp-engines&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;MiniMax-H3-Image&lt;/h2&gt;
+&lt;p&gt;MiniMax-H3-Image now supports more hardware and faster inference.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;GGUF runs through stable-diffusion.cpp on CPU, Macs, smaller GPUs and AMD.&lt;/li&gt;
+&lt;li&gt;FP8 and INT8 weights are available for NVIDIA GPUs.&lt;/li&gt;
+&lt;li&gt;Automatic precision selects INT8, FP8 or BF16 based on hardware.&lt;/li&gt;
+&lt;li&gt;Train and load custom LoRAs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A 2048px image decodes in &lt;strong&gt;0.28s instead of 2.82s&lt;/strong&gt; on an A100 80GB.&lt;/p&gt;
+&lt;p&gt;GGUF weights: &lt;a href=&quot;https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF&quot; rel=&quot;nofollow&quot;&gt;https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;FP8 / INT8 weights: &lt;a href=&quot;https://huggingface.co/unsloth/MiniMax-H3-Image-FP8&quot; rel=&quot;nofollow&quot;&gt;https://huggingface.co/unsloth/MiniMax-H3-Image-FP8&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Model Picker + Projects&lt;/h2&gt;
+&lt;p&gt;The new composer model picker replaces the Thinking pill, bringing model selection and reasoning settings into one place.&lt;/p&gt;
+&lt;p&gt;Projects also get redesigned folders, a Files tab, Git change tracking and quicker folder navigation.&lt;/p&gt;
+&lt;h2&gt;Connections + Compaction&lt;/h2&gt;
+&lt;p&gt;Connections now display live statuses, including Connected, Key rejected, No credit and Rate limited.&lt;/p&gt;
+&lt;p&gt;The provider gallery adds xAI, NVIDIA NIM, Perplexity, Cohere, Vercel AI Gateway, Azure OpenAI, Amazon Bedrock, Google Vertex AI and SGLang.&lt;/p&gt;
+&lt;p&gt;Long conversations on connected providers are now automatically summarized instead of losing older messages. You can configure compaction limits per connection, and &lt;code&gt;/compact&lt;/code&gt; now works with cloud models.&lt;/p&gt;
+&lt;h2&gt;Engram Tables&lt;/h2&gt;
+&lt;p&gt;Qwen3.8-Flash-Next and DeepSeek-V4.1 GGUFs keep their Engram table in its own file, so you can now run any quant with a smaller or lossless table. The &lt;a href=&quot;https://unsloth.ai/docs/models/qwen3.8-next&quot; rel=&quot;nofollow&quot;&gt;Qwen3.8-Flash-Next&lt;/a&gt; and &lt;a href=&quot;https://unsloth.ai/docs/models/deepseek-v4.1-flash&quot; rel=&quot;nofollow&quot;&gt;DeepSeek-V4.1&lt;/a&gt; guides list each table&#39;s size.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Click a model&#39;s gear icon in the model picker, turn on &lt;strong&gt;Advanced settings&lt;/strong&gt;, then pick a table under &lt;strong&gt;Memory &amp;gt; Engram Table&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;The table you pick downloads on the next load, and the quant&#39;s own table is skipped if it isn&#39;t downloaded yet.&lt;/li&gt;
+&lt;li&gt;From the terminal, add &lt;code&gt;--engram&lt;/code&gt;, like &lt;code&gt;unsloth run --model unsloth/Qwen3.8-Flash-Next-GGUF:UD-Q4_K_XL --engram Q8_0&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training + Performance&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Gemma 4 12B training is &lt;strong&gt;1.4–2.6x faster&lt;/strong&gt; with new attention kernels.&lt;/li&gt;
+&lt;li&gt;DeepSeek-V4.1 adds native LoRA, QLoRA and distributed training support.&lt;/li&gt;
+&lt;li&gt;SFT now packs text datasets by default on epoch-based runs.&lt;/li&gt;
+&lt;li&gt;LoRA training is available for FLUX.3 Klein and Qwen-Image-2.1.&lt;/li&gt;
+&lt;li&gt;New INT8 attention kernels improve FLUX.3 Klein rendering by 15–23% on supported GPUs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2&gt;What&#39;s Changed&lt;/h2&gt;
+&lt;p&gt;This release also includes extensive improvements across Unsloth Studio and training:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Improved model loading, image and video generation, and LoRA workflows.&lt;/li&gt;
+&lt;li&gt;Faster INT8 attention and diffusion kernels.&lt;/li&gt;
+&lt;li&gt;Expanded distributed training support, including FSDP2 and tensor parallelism.&lt;/li&gt;
+&lt;li&gt;Improved AMD GPU and NPU support.&lt;/li&gt;
+&lt;li&gt;Better browser, chat, project and connection reliability.&lt;/li&gt;
+&lt;li&gt;Numerous bug fixes, performance optimizations and compatibility updates.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Thanks to everyone who contributed to this release!&lt;/p&gt;
+&lt;h2&gt;Contributors for the release:&lt;/h2&gt;
+&lt;p&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/danielhanchen/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/danielhanchen&quot;&gt;@danielhanchen&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/wasimysaid/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/wasimysaid&quot;&gt;@wasimysaid&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/oobabooga/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/oobabooga&quot;&gt;@oobabooga&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Etherll/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Etherll&quot;&gt;@Etherll&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/LeoBorcherding/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/LeoBorcherding&quot;&gt;@LeoBorcherding&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/shimmyshimmer/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/shimmyshimmer&quot;&gt;@shimmyshimmer&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;organization&quot; data-hovercard-url=&quot;/orgs/dependabot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/dependabot&quot;&gt;@dependabot&lt;/a&gt;[bot], &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/NilayYadav/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/NilayYadav&quot;&gt;@NilayYadav&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Imagineer99/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Imagineer99&quot;&gt;@Imagineer99&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Aafimalek/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Aafimalek&quot;&gt;@Aafimalek&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/vineethsaivs/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/vineethsaivs&quot;&gt;@vineethsaivs&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/lonexreb/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/lonexreb&quot;&gt;@lonexreb&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/jaeminbird/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/jaeminbird&quot;&gt;@jaeminbird&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/DimitriChrysafis/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/DimitriChrysafis&quot;&gt;@DimitriChrysafis&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/MohammadHijjawi97/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/MohammadHijjawi97&quot;&gt;@MohammadHijjawi97&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/gabrielkmbo/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/gabrielkmbo&quot;&gt;@gabrielkmbo&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/csun365/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/csun365&quot;&gt;@csun365&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/sfjchen/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/sfjchen&quot;&gt;@sfjchen&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/debojyoti-dev/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/debojyoti-dev&quot;&gt;@debojyoti-dev&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/bezabyte/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/bezabyte&quot;&gt;@bezabyte&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/CelesteHeartsong/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/CelesteHeartsong&quot;&gt;@CelesteHeartsong&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/TaskPuppyNatani/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/TaskPuppyNatani&quot;&gt;@TaskPuppyNatani&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/hsusul/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/hsusul&quot;&gt;@hsusul&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/RioPlay/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/RioPlay&quot;&gt;@RioPlay&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/YakshithK/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/YakshithK&quot;&gt;@YakshithK&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lluczel/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lluczel&quot;&gt;@Lluczel&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/taking-lying-flat/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/taking-lying-flat&quot;&gt;@taking-lying-flat&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/chuenchen309/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/chuenchen309&quot;&gt;@chuenchen309&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/bjornts/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/bjornts&quot;&gt;@bjornts&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ellaslan11/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ellaslan11&quot;&gt;@ellaslan11&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/zubincarvalho/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/zubincarvalho&quot;&gt;@zubincarvalho&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Tofuwang45/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Tofuwang45&quot;&gt;@Tofuwang45&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lyxot/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lyxot&quot;&gt;@Lyxot&lt;/a&gt;, &lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/indrajeetapache/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/indrajeetapache&quot;&gt;@indrajeetapache&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;New Contributors&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/jaeminbird/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/jaeminbird&quot;&gt;@jaeminbird&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6290869302&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17285&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17285/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17285&quot;&gt;#17285&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/gabrielkmbo/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/gabrielkmbo&quot;&gt;@gabrielkmbo&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6295346054&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17328&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17328/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17328&quot;&gt;#17328&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/csun365/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/csun365&quot;&gt;@csun365&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6268378819&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17121&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17121/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17121&quot;&gt;#17121&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/bezabyte/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/bezabyte&quot;&gt;@bezabyte&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6365556228&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17648&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17648/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17648&quot;&gt;#17648&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/RioPlay/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/RioPlay&quot;&gt;@RioPlay&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6363884233&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17645&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17645/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17645&quot;&gt;#17645&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lluczel/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lluczel&quot;&gt;@Lluczel&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6386357237&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17731&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17731/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17731&quot;&gt;#17731&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/bjornts/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/bjornts&quot;&gt;@bjornts&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;5873020788&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/13929&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/13929/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/13929&quot;&gt;#13929&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ellaslan11/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ellaslan11&quot;&gt;@ellaslan11&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6416767340&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17938&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17938/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17938&quot;&gt;#17938&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/zubincarvalho/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/zubincarvalho&quot;&gt;@zubincarvalho&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6416503651&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17933&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17933/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17933&quot;&gt;#17933&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Tofuwang45/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Tofuwang45&quot;&gt;@Tofuwang45&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6410614102&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17879&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17879/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17879&quot;&gt;#17879&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/unslothai/unsloth/compare/v0.1.917-beta...v0.1.919-beta&quot;&gt;&lt;tt&gt;v0.1.917-beta...v0.1.919-beta&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/725205304/v0.1.918-beta</id>
+    <updated>2026-11-16T15:58:30Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/unslothai/unsloth/releases/tag/v0.1.918-beta"/>
+    <title>Computer Use, MiniMax-H3-Image + Perf fixes</title>
+    <content type="html">&lt;p&gt;This update brings &lt;strong&gt;computer use (beta)&lt;/strong&gt;, letting local models see your screen and interact with apps, plus MCP integrations for Unity, Unreal Engine, Blender and Roblox.&lt;/p&gt;
+&lt;p&gt;MiniMax-H3-Image now supports GGUF, FP8 and INT8, with LoRA training. We&#39;ve also introduced a new model picker, redesigned Connections and improved project folders.&lt;/p&gt;
+&lt;h2&gt;Highlights&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Engram:&lt;/strong&gt; Change and swap engrams for Qwen Flash and DeepSeek.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Computer use (beta):&lt;/strong&gt; Local vision models and connected providers can now see your screen and interact with apps. Off by default, with permission controls.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Game engines + creative apps:&lt;/strong&gt; Connect Unreal Engine, Unity, Godot and Roblox through MCP, alongside Blender.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MiniMax-H3-Image:&lt;/strong&gt; GGUF support for CPU, Mac and AMD, plus FP8 and INT8 weights for NVIDIA. LoRA training is also supported.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New model picker:&lt;/strong&gt; Switch models directly from the composer, with Favorites, On Device, Discover and Connected tabs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Revamped Connections:&lt;/strong&gt; Live connection status, a redesigned provider gallery and 9 new providers.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auto compaction:&lt;/strong&gt; Long conversations are automatically summarized, with configurable limits for each connection.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;New project folders:&lt;/strong&gt; Browse project files, search folders and view Git changes from a redesigned Files tab.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Computer Use (Beta)&lt;/h2&gt;
+&lt;p&gt;Models can now see your screen and control the mouse and keyboard across macOS, Windows and Linux.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Supports local GGUF, safetensors and MLX vision models, plus connected providers.&lt;/li&gt;
+&lt;li&gt;Requires approval before the first action, switching apps and potentially risky actions.&lt;/li&gt;
+&lt;li&gt;Blocked apps remain inaccessible, and you can take control at any time.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Computer use guide: &lt;a href=&quot;https://unsloth.ai/docs/basics/computer-use&quot; rel=&quot;nofollow&quot;&gt;https://unsloth.ai/docs/basics/computer-use&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Game Engines + Creative Apps&lt;/h2&gt;
+&lt;p&gt;Unity, Unreal Engine, Godot, Figma and Roblox are now available in the MCP menu alongside Blender.&lt;/p&gt;
+&lt;p&gt;Connect your apps to let models build scenes, create games and interact with creative projects. Figma is read-only.&lt;/p&gt;
+&lt;p&gt;Game engines guide: &lt;a href=&quot;https://unsloth.ai/docs/basics/mcp/mcp-engines&quot; rel=&quot;nofollow&quot;&gt;https://unsloth.ai/docs/basics/mcp/mcp-engines&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;MiniMax-H3-Image&lt;/h2&gt;
+&lt;p&gt;MiniMax-H3-Image now supports more hardware and faster inference.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;GGUF runs through stable-diffusion.cpp on CPU, Macs, smaller GPUs and AMD.&lt;/li&gt;
+&lt;li&gt;FP8 and INT8 weights are available for NVIDIA GPUs.&lt;/li&gt;
+&lt;li&gt;Automatic precision selects INT8, FP8 or BF16 based on hardware.&lt;/li&gt;
+&lt;li&gt;Train and load custom LoRAs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;A 2048px image decodes in &lt;strong&gt;0.28s instead of 2.82s&lt;/strong&gt; on an A100 80GB.&lt;/p&gt;
+&lt;p&gt;GGUF weights: &lt;a href=&quot;https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF&quot; rel=&quot;nofollow&quot;&gt;https://huggingface.co/unsloth/MiniMax-H3-Image-GGUF&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;FP8 / INT8 weights: &lt;a href=&quot;https://huggingface.co/unsloth/MiniMax-H3-Image-FP8&quot; rel=&quot;nofollow&quot;&gt;https://huggingface.co/unsloth/MiniMax-H3-Image-FP8&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Model Picker + Projects&lt;/h2&gt;
+&lt;p&gt;The new composer model picker replaces the Thinking pill, bringing model selection and reasoning settings into one place.&lt;/p&gt;
+&lt;p&gt;Projects also get redesigned folders, a Files tab, Git change tracking and quicker folder navigation.&lt;/p&gt;
+&lt;h2&gt;Connections + Compaction&lt;/h2&gt;
+&lt;p&gt;Connections now display live statuses, including Connected, Key rejected, No credit and Rate limited.&lt;/p&gt;
+&lt;p&gt;The provider gallery adds xAI, NVIDIA NIM, Perplexity, Cohere, Vercel AI Gateway, Azure OpenAI, Amazon Bedrock, Google Vertex AI and SGLang.&lt;/p&gt;
+&lt;p&gt;Long conversations on connected providers are now automatically summarized instead of losing older messages. You can configure compaction limits per connection, and &lt;code&gt;/compact&lt;/code&gt; now works with cloud models.&lt;/p&gt;
+&lt;h2&gt;Engram Tables&lt;/h2&gt;
+&lt;p&gt;Qwen3.8-Flash-Next and DeepSeek-V4.1 GGUFs keep their Engram table in its own file, so you can now run any quant with a smaller or lossless table. The &lt;a href=&quot;https://unsloth.ai/docs/models/qwen3.8-next&quot; rel=&quot;nofollow&quot;&gt;Qwen3.8-Flash-Next&lt;/a&gt; and &lt;a href=&quot;https://unsloth.ai/docs/models/deepseek-v4.1-flash&quot; rel=&quot;nofollow&quot;&gt;DeepSeek-V4.1&lt;/a&gt; guides list each table&#39;s size.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Click a model&#39;s gear icon in the model picker, turn on &lt;strong&gt;Advanced settings&lt;/strong&gt;, then pick a table under &lt;strong&gt;Memory &amp;gt; Engram Table&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;The table you pick downloads on the next load, and the quant&#39;s own table is skipped if it isn&#39;t downloaded yet.&lt;/li&gt;
+&lt;li&gt;From the terminal, add &lt;code&gt;--engram&lt;/code&gt;, like &lt;code&gt;unsloth run --model unsloth/Qwen3.8-Flash-Next-GGUF:UD-Q4_K_XL --engram Q8_0&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Training + Performance&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Gemma 4 12B training is &lt;strong&gt;1.4–2.6x faster&lt;/strong&gt; with new attention kernels.&lt;/li&gt;
+&lt;li&gt;DeepSeek-V4.1 adds native LoRA, QLoRA and distributed training support.&lt;/li&gt;
+&lt;li&gt;SFT now packs text datasets by default on epoch-based runs.&lt;/li&gt;
+&lt;li&gt;LoRA training is available for FLUX.3 Klein and Qwen-Image-2.1.&lt;/li&gt;
+&lt;li&gt;New INT8 attention kernels improve FLUX.3 Klein rendering by 15–23% on supported GPUs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2&gt;What&#39;s Changed&lt;/h2&gt;
+&lt;p&gt;This release also includes extensive improvements across Unsloth Studio and training:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Improved model loading, image and video generation, and LoRA workflows.&lt;/li&gt;
+&lt;li&gt;Faster INT8 attention and diffusion kernels.&lt;/li&gt;
+&lt;li&gt;Expanded distributed training support, including FSDP2 and tensor parallelism.&lt;/li&gt;
+&lt;li&gt;Improved AMD GPU and NPU support.&lt;/li&gt;
+&lt;li&gt;Better browser, chat, project and connection reliability.&lt;/li&gt;
+&lt;li&gt;Numerous bug fixes, performance optimizations and compatibility updates.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Thanks to everyone who contributed to this release!&lt;/p&gt;
+&lt;h2&gt;New Contributors&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/jaeminbird/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/jaeminbird&quot;&gt;@jaeminbird&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6290869302&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17285&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17285/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17285&quot;&gt;#17285&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/gabrielkmbo/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/gabrielkmbo&quot;&gt;@gabrielkmbo&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6295346054&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17328&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17328/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17328&quot;&gt;#17328&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/csun365/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/csun365&quot;&gt;@csun365&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6268378819&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17121&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17121/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17121&quot;&gt;#17121&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/bezabyte/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/bezabyte&quot;&gt;@bezabyte&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6365556228&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17648&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17648/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17648&quot;&gt;#17648&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/RioPlay/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/RioPlay&quot;&gt;@RioPlay&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6363884233&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17645&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17645/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17645&quot;&gt;#17645&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Lluczel/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Lluczel&quot;&gt;@Lluczel&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6386357237&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17731&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17731/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17731&quot;&gt;#17731&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/bjornts/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/bjornts&quot;&gt;@bjornts&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;5873020788&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/13929&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/13929/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/13929&quot;&gt;#13929&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/ellaslan11/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/ellaslan11&quot;&gt;@ellaslan11&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6416767340&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17938&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17938/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17938&quot;&gt;#17938&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/zubincarvalho/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/zubincarvalho&quot;&gt;@zubincarvalho&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6416503651&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17933&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17933/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17933&quot;&gt;#17933&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&quot;user-mention notranslate&quot; data-hovercard-type=&quot;user&quot; data-hovercard-url=&quot;/users/Tofuwang45/hovercard&quot; data-octo-click=&quot;hovercard-link-click&quot; data-octo-dimensions=&quot;link_type:self&quot; href=&quot;https://github.com/Tofuwang45&quot;&gt;@Tofuwang45&lt;/a&gt; made their first contribution in &lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;6410614102&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://github.com/unslothai/unsloth/issues/17879&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/unslothai/unsloth/pull/17879/hovercard&quot; href=&quot;https://github.com/unslothai/unsloth/pull/17879&quot;&gt;#17879&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/unslothai/unsloth/compare/v0.1.917-beta...v0.1.918-beta&quot;&gt;&lt;tt&gt;v0.1.917-beta...v0.1.918-beta&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>danielhanchen</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/23090290?s=60&amp;v=4"/>
+  </entry>
+</feed>

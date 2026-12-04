@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04T04:20:52.816Z",
+  "updated_at": "2026-12-04T04:32:34.393Z",
   "generated_on": "2026-12-04",
   "title": "Democratic AI Scorecard",
   "as_of": "2026-11-14",
-  "models": 300,
-  "openness_scored": 300,
+  "models": 303,
+  "openness_scored": 303,
   "performance_scored": 36,
   "research_scored": 13,
-  "average_overall": 43.5,
-  "overall_scored": 300,
+  "average_overall": 43.4,
+  "overall_scored": 303,
   "note": "Current values only. The scorecard computes openness from release terms and takes performance and research from current task benchmarks. Missing axes stay missing; they are not zero.",
   "applied": [
     {
@@ -1321,6 +1321,20 @@
       "overall": 40
     },
     {
+      "id": "medgemma-2-26b-a4b-it",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "medgemma-2-e4b-it",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "mimo-7b-base",
       "openness": 60,
       "performance": null,
@@ -1518,6 +1532,13 @@
     },
     {
       "id": "ming-univision-16b-a3b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "minicpm5-15b-a2-5b",
       "openness": 60,
       "performance": null,
       "research": null,

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:19:19.876Z",
-  "pull_id": "20261204T041720Z",
+  "updated_at": "2026-12-04T04:32:21.278Z",
+  "pull_id": "20261204T043025Z",
   "method": {
     "note": "A count of independent listings and evidence. It is not a quality score, a reciprocity tier, or a measure of weights openness.",
     "weights": {
@@ -32,18 +32,18 @@
     }
   ],
   "counts": {
-    "models": 333,
-    "builds_and_probes_skipped": 459,
+    "models": 335,
+    "builds_and_probes_skipped": 461,
     "average_score": 1.33,
     "bands": {
-      "self-only": 243,
+      "self-only": 245,
       "moderate": 22,
       "emerging": 43,
       "strong": 24,
       "weak": 1
     },
     "sources": {
-      "hugging-face": 333,
+      "hugging-face": 335,
       "models.dev": 64,
       "agent-detect": 60,
       "openrouter": 36
@@ -3150,6 +3150,36 @@
       ],
       "checked_at": "2026-12-04"
     },
+    "google/medgemma-2-26B-A4B-it": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-04"
+    },
+    "google/medgemma-2-E4B-it": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-04"
+    },
     "Helsinki-NLP/opus-mt-en-id": {
       "score": 0,
       "points": 0,
@@ -3218,21 +3248,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-04"
-    },
-    "huggingface/Qwen4-35B-A3B-processor": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/huggingface/Qwen4-35B-A3B-processor",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -5153,6 +5168,21 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/nace-ai/kapitsa-super",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-04"
+    },
+    "openbmb/MiniCPM5-15B-A2.5B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
           "weight": 0,
           "kind": "host",
           "self": true

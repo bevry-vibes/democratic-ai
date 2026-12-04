@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T04:19:19.313Z",
-  "pull_id": "20261204T041720Z",
+  "updated_at": "2026-12-04T04:32:21.181Z",
+  "pull_id": "20261204T043025Z",
   "sources": {
     "models_dev": {
       "url": "https://models.dev/api.json",
@@ -20,7 +20,7 @@
     "models": 244,
     "with_models_dev": 207,
     "with_agent_detect": 146,
-    "unmatched": 548
+    "unmatched": 552
   },
   "models": {
     "allenai/DR-Tulu2-4B": {

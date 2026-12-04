@@ -55,6 +55,9 @@
     "fishaudio/drama-3": "Fish Audio's 35B-parameter (3B active) multilingual text-to-speech model for multi-speaker scenes and long-form content, released under the Fish Audio Research License for non-commercial use.",
     "tencent/Hy4": "Tencent's 770B-parameter (49B active) native-multimodal Hy4 model with a 1M-token context, released under the Tencent Hy License.",
     "openeurollm/prelude-base": "Prelude 9B is the OpenEuroLLM consortium's first model: a 9B dense, text-only base model trained on Leonardo for about 10T tokens across 35 languages, released with its training data, code, logs, and checkpoints under Apache-2.0.",
-    "Qwen/Qwen4-35B-A3B": "Qwen4-35B-A3B is Alibaba's 35B-parameter (3B active) open-weight multimodal MoE, with a native 1M-token context and a 20B n-gram embedding, released under Apache-2.0."
+    "Qwen/Qwen4-35B-A3B": "Qwen4-35B-A3B is Alibaba's 35B-parameter (3B active) open-weight multimodal MoE, with a native 1M-token context and a 20B n-gram embedding, released under Apache-2.0.",
+    "openbmb/MiniCPM5-15B-A2.5B": "OpenBMB's 15B-parameter (2.5B active) MiniCPM5 MoE for on-device agents, with long context, tool calling, and Apache-2.0 weights.",
+    "google/medgemma-2-E4B-it": "Google's MedGemma 2 E4B medical multimodal model, gated under the Health AI Developer Foundations licence.",
+    "google/medgemma-2-26B-A4B-it": "Google's MedGemma 2 26B-A4B medical multimodal MoE, gated under the Health AI Developer Foundations licence."
   }
 }

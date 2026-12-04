@@ -106,6 +106,17 @@
   },
   "builds": [
     {
+      "id": "nace-ai/Qwen4-35B-A3B-MLX-4bit",
+      "name": "nace-ai/Qwen4-35B-A3B-MLX-4bit",
+      "url": "https://huggingface.co/nace-ai/Qwen4-35B-A3B-MLX-4bit",
+      "runtime": [
+        "mlx"
+      ],
+      "quantization": "4-bit",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
       "id": "Qwen/Qwen4-35B-A3B-FP8",
       "name": "Qwen/Qwen4-35B-A3B-FP8",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
@@ -159,7 +170,7 @@
   ],
   "verified_at": "2026-12-04",
   "updated_at": "2026-12-04",
-  "notes": "4 builds are attached.",
+  "notes": "5 builds are attached.",
   "scorecard": {
     "overall": {
       "score": 40,
