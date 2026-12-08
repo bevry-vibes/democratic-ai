@@ -123,7 +123,6 @@
       "hyper",
       "inceptron",
       "inco",
-      "inferall",
       "inference-coop",
       "inferenceapis",
       "inferris",
@@ -179,6 +178,7 @@
       "runinfra",
       "sandbase",
       "sarvam",
+      "saygm",
       "scnet-token-plan",
       "scx-ai",
       "siliconflow",
@@ -676,6 +676,15 @@
           }
         },
         {
+          "id": "accounts/fireworks/routers/glm-5p3-flash-us",
+          "name": "GLM 5.3 Flash (US)",
+          "cost": {
+            "input": 0.225,
+            "output": 0.75,
+            "cache_read": 0.045
+          }
+        },
+        {
           "id": "accounts/fireworks/routers/glm-flash-latest",
           "name": "GLM Flash Latest (GLM 5.3 Flash)",
           "cost": {
@@ -730,8 +739,8 @@
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.0356,
-            "output": 0.0815,
+            "input": 0.0399,
+            "output": 0.0784,
             "cache_read": 0.03
           }
         }
@@ -752,9 +761,9 @@
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM 5.3 Flash",
           "cost": {
-            "input": 0.14,
+            "input": 0.15,
             "output": 0.5,
-            "cache_read": 0.04,
+            "cache_read": 0.045,
             "cache_write": 0
           }
         }
@@ -767,16 +776,6 @@
             "input": 0.3,
             "output": 1,
             "cache_read": 0.06
-          }
-        }
-      ],
-      "inferall": [
-        {
-          "id": "z-ai/glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "cost": {
-            "input": 0,
-            "output": 0
           }
         }
       ],
@@ -1024,6 +1023,15 @@
             "input": 0.07,
             "output": 0.245,
             "cache_read": 0.014
+          }
+        },
+        {
+          "id": "hetzner/glm-5.3-flash",
+          "name": "GLM-5.3 Flash (Hetzner)",
+          "cost": {
+            "input": 0.12,
+            "output": 0.47,
+            "cache_read": 0.03
           }
         },
         {
@@ -1345,8 +1353,8 @@
           "id": "z-ai/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.0546,
-            "output": 0.2392
+            "input": 0.0845,
+            "output": 0.312
           }
         }
       ],
@@ -1408,9 +1416,18 @@
           "id": "z-ai/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
+            "input": 0.0399,
+            "output": 0.0784,
             "cache_read": 0.03
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3-flash:tee",
+          "name": "GLM 5.3 Flash (TEE)",
+          "cost": {
+            "input": 0.08,
+            "output": 0.5,
+            "cache_read": 0.012
           }
         }
       ],
@@ -1615,6 +1632,17 @@
           }
         }
       ],
+      "saygm": [
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
+          }
+        }
+      ],
       "scnet-token-plan": [
         {
           "id": "GLM-5.3-Flash",
@@ -1767,9 +1795,9 @@
           "id": "zai-org/GLM-5.3-Flash:peft:262144",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.84,
-            "output": 2.11,
-            "cache_read": 0.168
+            "input": 0.6,
+            "output": 1.4,
+            "cache_read": 0.12
           }
         }
       ],
@@ -2108,7 +2136,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [
     {
@@ -2138,11 +2166,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
@@ -2260,7 +2288,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

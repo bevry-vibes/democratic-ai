@@ -18,6 +18,7 @@
     "domain:code",
     "domain:language",
     "modality:text",
+    "access:opencode",
     "access:openrouter",
     "access:python",
     "access:vllm",
@@ -35,6 +36,7 @@
       "text"
     ],
     "runtimes": [
+      "opencode",
       "openrouter",
       "python",
       "vllm"
@@ -90,8 +92,11 @@
       "llmgateway-providers",
       "morph",
       "nano-gpt",
+      "ollama-cloud",
+      "opencode",
       "openrouter",
       "orcarouter",
+      "requesty",
       "venice",
       "vercel"
     ],
@@ -136,7 +141,7 @@
           "cost": {
             "input": 0.85,
             "output": 2.65,
-            "cache_read": 0.085
+            "cache_read": 0.030005
           }
         }
       ],
@@ -156,9 +161,9 @@
           "id": "Amazon-FMR/Ergo",
           "name": "Ergo 1.0",
           "cost": {
-            "input": 0.9,
-            "output": 2.7,
-            "cache_read": 0.027
+            "input": 0.8,
+            "output": 2.5,
+            "cache_read": 0.03
           }
         }
       ],
@@ -169,7 +174,7 @@
           "cost": {
             "input": 0.85,
             "output": 2.65,
-            "cache_read": 0.085
+            "cache_read": 0.042857
           }
         }
       ],
@@ -255,6 +260,38 @@
             "output": 3,
             "cache_read": 0.03
           }
+        },
+        {
+          "id": "TEE/ergo-1.0",
+          "name": "Amazon Ergo 1.0 TEE",
+          "cost": {
+            "input": 0.85,
+            "output": 2.65,
+            "cache_read": 0.085
+          }
+        }
+      ],
+      "ollama-cloud": [
+        {
+          "id": "ergo",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1.1,
+            "output": 3.3,
+            "cache_read": 0.033
+          }
+        }
+      ],
+      "opencode": [
+        {
+          "id": "amazon-ergo-1.0",
+          "name": "Amazon Ergo 1.0",
+          "cost": {
+            "input": 1.1,
+            "output": 3.3,
+            "cache_read": 0.033,
+            "cache_write": 1.375
+          }
         }
       ],
       "openrouter": [
@@ -276,6 +313,28 @@
             "input": 1,
             "output": 3,
             "cache_read": 0.03
+          }
+        }
+      ],
+      "requesty": [
+        {
+          "id": "ergo-1.0",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.03,
+            "cache_write": 1.25
+          }
+        },
+        {
+          "id": "ergo-1.0@us",
+          "name": "Ergo 1.0 (US)",
+          "cost": {
+            "input": 1.1,
+            "output": 3.3,
+            "cache_read": 0.033,
+            "cache_write": 1.375
           }
         }
       ],
@@ -332,18 +391,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -453,7 +512,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

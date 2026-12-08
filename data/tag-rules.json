@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-08",
   "notes": "Rules for the first tagging pass. High precision first: a rule publishes a tag only when the source field or the text is specific. Everything else goes to needs_review. A human accepts the vocabulary before any tag is written to a model record.",
   "pipelines": {
     "text-generation": [
@@ -1337,6 +1337,117 @@
       "domain:multimodal",
       "domain:vision",
       "modality:image",
+      "modality:text",
+      "access:python"
+    ],
+    "CohereLabs/cohere-transcribe-2.0": [
+      "task:transcription",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "access:vllm",
+      "language:multilingual",
+      "licensing:commercial-safe"
+    ],
+    "CohereLabs/cohere-transcribe-2.0-nano": [
+      "task:transcription",
+      "domain:speech",
+      "modality:audio",
+      "access:python",
+      "access:vllm",
+      "language:multilingual",
+      "licensing:commercial-safe"
+    ],
+    "Trelis/Duplex-text-2": [
+      "task:text-generation",
+      "task:tool-calling",
+      "task:real-time-interaction",
+      "domain:language",
+      "modality:text",
+      "access:python",
+      "family:qwen"
+    ],
+    "inclusionAI/Ling-3.2-flash": [
+      "task:reasoning",
+      "task:tool-calling",
+      "task:image-understanding",
+      "task:text-generation",
+      "domain:language",
+      "domain:multimodal",
+      "domain:vision",
+      "modality:text",
+      "modality:image",
+      "modality:video",
+      "access:python",
+      "licensing:commercial-safe"
+    ],
+    "SyzygyResearch/Majorana-1": [
+      "status:build",
+      "relation:quantized"
+    ],
+    "CohereLabs/cohere-transcribe-2.0-vllm": [
+      "status:build",
+      "relation:conversion"
+    ],
+    "CohereLabs/cohere-transcribe-2.0-nano-vllm": [
+      "status:build",
+      "relation:conversion"
+    ],
+    "CohereLabs/cohere-transcribe-03-2026": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/cohere-transcribe-arabic-07-2026": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/North-Small-Translate-1.0": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/North-Small-Translate-1.0-w4a16": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/North-Micro-Vision-Instruct": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-base": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-base-32K": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-en-thinker": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-l2-thinker": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-earth": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-fire": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-global": [
+      "status:out-of-window"
+    ],
+    "CohereLabs/tiny-aya-water": [
+      "status:out-of-window"
+    ],
+    "FunAudioLLM/Search-ASR": [
+      "task:transcription",
+      "task:tool-calling",
+      "task:language-identification",
+      "domain:speech",
+      "domain:language",
+      "modality:audio",
+      "access:python",
+      "language:en",
+      "language:zh",
+      "licensing:commercial-safe"
+    ],
+    "antdigital-ai/LingDT-Decision-Fast-1.0": [
+      "task:structured-extraction",
+      "task:reasoning",
+      "domain:language",
       "modality:text",
       "access:python"
     ]

@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "liquid-ai",
   "released": "2026-10-12",
-  "summary": "Efficient open Liquid MoE reasoning model for on-device agents and tool calling",
+  "summary": "Reasoning model for deliberate analysis, multi-step problem solving, and tool use",
   "tags": [
     "task:reasoning",
     "task:text-generation",
@@ -75,6 +75,7 @@
     "providers": [
       "huggingface",
       "kilo",
+      "nano-gpt",
       "openrouter",
       "vercel"
     ],
@@ -94,6 +95,17 @@
         {
           "id": "liquid/lfm-2.5-24b-a2b",
           "name": "LiquidAI: LFM2.5-24B-A2B",
+          "cost": {
+            "input": 0.05,
+            "output": 0.7,
+            "cache_read": 0.025
+          }
+        }
+      ],
+      "nano-gpt": [
+        {
+          "id": "liquid/lfm-2.5-24b-a2b",
+          "name": "LFM2.5 24B A2B",
           "cost": {
             "input": 0.05,
             "output": 0.7,
@@ -146,7 +158,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [
     {
@@ -265,11 +277,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "10 builds are attached.",
   "scorecard": {
     "overall": {
@@ -387,7 +399,7 @@
       "band": "emerging",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

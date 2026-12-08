@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-08",
   "note": "Curated roots for coverage gaps that the watchlist does not reach. They enter the normal pull, tagging, indexing, and scorecard pipeline.",
   "models": [
     "facebook/nllb-200-distilled-600M",
@@ -55,6 +55,10 @@
     "Qwen/Qwen4-35B-A3B",
     "openbmb/MiniCPM5-15B-A2.5B",
     "google/medgemma-2-E4B-it",
-    "google/medgemma-2-26B-A4B-it"
+    "google/medgemma-2-26B-A4B-it",
+    "CohereLabs/cohere-transcribe-2.0",
+    "CohereLabs/cohere-transcribe-2.0-nano",
+    "FunAudioLLM/Search-ASR",
+    "antdigital-ai/LingDT-Decision-Fast-1.0"
   ]
 }

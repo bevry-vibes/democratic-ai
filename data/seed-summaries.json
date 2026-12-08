@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-08",
   "note": "Curated one-line descriptions for seeded roots whose cards do not yield a clean opening sentence.",
   "summaries": {
     "google/madlad400-3b-mt": "MADLAD-400-3B-MT is a multilingual machine translation model based on T5, trained on 1 trillion tokens across more than 450 languages.",
@@ -58,6 +58,12 @@
     "Qwen/Qwen4-35B-A3B": "Qwen4-35B-A3B is Alibaba's 35B-parameter (3B active) open-weight multimodal MoE, with a native 1M-token context and a 20B n-gram embedding, released under Apache-2.0.",
     "openbmb/MiniCPM5-15B-A2.5B": "OpenBMB's 15B-parameter (2.5B active) MiniCPM5 MoE for on-device agents, with long context, tool calling, and Apache-2.0 weights.",
     "google/medgemma-2-E4B-it": "Google's MedGemma 2 E4B medical multimodal model, gated under the Health AI Developer Foundations licence.",
-    "google/medgemma-2-26B-A4B-it": "Google's MedGemma 2 26B-A4B medical multimodal MoE, gated under the Health AI Developer Foundations licence."
+    "google/medgemma-2-26B-A4B-it": "Google's MedGemma 2 26B-A4B medical multimodal MoE, gated under the Health AI Developer Foundations licence.",
+    "CohereLabs/cohere-transcribe-2.0": "Cohere Transcribe 2.0 is a 2B Apache-2.0 speech-recognition model with word-level timestamps, language detection, and verbatim/clean output.",
+    "CohereLabs/cohere-transcribe-2.0-nano": "Cohere Transcribe 2.0 Nano is the sub-1B Apache-2.0 speech-recognition model, built for high-throughput and on-device transcription.",
+    "Trelis/Cluas": "Cluas (v0) is Trelis's 2.0B Irish and English ASR model, fine-tuned from Qwen3-ASR-1.7B with full Irish orthography and automatic language detection.",
+    "FunAudioLLM/Search-ASR": "Search-ASR is Qwen Audio's 31.7B speech agent that searches the web to verify entity spellings while transcribing emerging and long-tail names.",
+    "antdigital-ai/LingDT-Decision-Fast-1.0": "LingDT-Decision-Fast-1.0 is Ant Digital's non-autoregressive decision model built on Ling-3.0-tiny for structured information extraction and agent routing; the weights are open but the repository declares no licence.",
+    "Trelis/Duplex-text-2": "Duplex-Text-2 is Trelis's live, streaming 80 ms multilingual full-duplex text and tool-calling backbone, adapted from Qwen3.5-4B."
   }
 }

@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04T04:32:34.393Z",
-  "generated_on": "2026-12-04",
+  "updated_at": "2026-12-08T04:04:33.064Z",
+  "generated_on": "2026-12-08",
   "title": "Democratic AI Scorecard",
   "as_of": "2026-11-14",
-  "models": 303,
-  "openness_scored": 303,
+  "models": 310,
+  "openness_scored": 310,
   "performance_scored": 36,
   "research_scored": 13,
-  "average_overall": 43.4,
-  "overall_scored": 303,
+  "average_overall": 43.6,
+  "overall_scored": 310,
   "note": "Current values only. The scorecard computes openness from release terms and takes performance and research from current task benchmarks. Missing axes stay missing; they are not zero.",
   "applied": [
     {
@@ -110,6 +110,13 @@
       "overall": 65.6
     },
     {
+      "id": "ling-3-2-flash",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 66.7
+    },
+    {
       "id": "lingsante-3-1-air-vl",
       "openness": 60,
       "performance": null,
@@ -166,6 +173,13 @@
       "overall": 70.6
     },
     {
+      "id": "qwen4-35b-a3b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 66.7
+    },
+    {
       "id": "ripple-65b-preview",
       "openness": 60,
       "performance": null,
@@ -185,6 +199,13 @@
       "performance": null,
       "research": null,
       "overall": 60
+    },
+    {
+      "id": "lfm3-1-7b",
+      "openness": 55,
+      "performance": 43.3,
+      "research": null,
+      "overall": 50.4
     },
     {
       "id": "ling-3-0-flash-fin",
@@ -362,13 +383,6 @@
       "overall": 48.7
     },
     {
-      "id": "lfm3-1-7b",
-      "openness": 55,
-      "performance": 43.3,
-      "research": null,
-      "overall": 45.1
-    },
-    {
       "id": "ling-2-6-1t",
       "openness": 60,
       "performance": null,
@@ -404,6 +418,20 @@
       "overall": 50
     },
     {
+      "id": "medgemma-2-26b-a4b-it",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 46.7
+    },
+    {
+      "id": "medgemma-2-e4b-it",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 46.7
+    },
+    {
       "id": "mimo-v2-6-flash-rl",
       "openness": 60,
       "performance": null,
@@ -426,6 +454,13 @@
     },
     {
       "id": "ming-image-0-2-design-layer",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 50
+    },
+    {
+      "id": "minicpm5-15b-a2-5b",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -656,6 +691,27 @@
       "overall": 36.7
     },
     {
+      "id": "cluas",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "cohere-transcribe-2-0",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "cohere-transcribe-2-0-nano",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "d1-2b",
       "openness": 55,
       "performance": null,
@@ -755,6 +811,13 @@
     },
     {
       "id": "duplex-text-1",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "duplex-text-2",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -1251,6 +1314,13 @@
       "overall": 40
     },
     {
+      "id": "lingdt-decision-fast-1-0",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
       "id": "liquid-codec",
       "openness": 55,
       "performance": null,
@@ -1319,20 +1389,6 @@
       "performance": null,
       "research": null,
       "overall": 40
-    },
-    {
-      "id": "medgemma-2-26b-a4b-it",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "medgemma-2-e4b-it",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
     },
     {
       "id": "mimo-7b-base",
@@ -1538,13 +1594,6 @@
       "overall": 40
     },
     {
-      "id": "minicpm5-15b-a2-5b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
       "id": "minimax-h3-image",
       "openness": 55,
       "performance": null,
@@ -1692,13 +1741,6 @@
       "overall": 40
     },
     {
-      "id": "qwen4-35b-a3b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
       "id": "realtime-venus",
       "openness": 60,
       "performance": null,
@@ -1774,6 +1816,13 @@
       "performance": null,
       "research": null,
       "overall": 36.7
+    },
+    {
+      "id": "search-asr",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "shapes",

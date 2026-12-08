@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "qwen",
   "released": "2026-04-15",
-  "summary": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+  "summary": "Open multimodal Qwen MoE for local agents that need vision, audio, and code",
   "tags": [
     "task:image-understanding",
     "task:reasoning",
@@ -110,6 +110,7 @@
       "phala",
       "qvac",
       "salad-cloud",
+      "saygm",
       "scaleway",
       "siliconflow",
       "siliconflow-cn",
@@ -155,6 +156,16 @@
       ],
       "ambient": [
         {
+          "id": "ambient/small",
+          "name": "Ambient Small",
+          "cost": {
+            "input": 0.1,
+            "output": 0.88,
+            "cache_read": 0.04,
+            "cache_write": 0
+          }
+        },
+        {
           "id": "qwen/qwen3.6-35b-a3b",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
@@ -191,8 +202,9 @@
           "id": "qwen3.6-35b-a3b",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
-            "input": 0.189,
-            "output": 1.281
+            "input": 0.104,
+            "output": 0.613,
+            "cache_read": 0.026
           }
         }
       ],
@@ -277,9 +289,9 @@
           "id": "Qwen/Qwen3.6-35B-A3B",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
-            "input": 0.116,
-            "output": 0.867,
-            "cache_read": 0.104
+            "input": 0.1,
+            "output": 0.89,
+            "cache_read": 0.035
           }
         }
       ],
@@ -469,9 +481,9 @@
           "id": "qwen/qwen3.6-35b-a3b",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
-            "input": 0.117,
-            "output": 0.875,
-            "cache_read": 0.105
+            "input": 0.12,
+            "output": 0.9,
+            "cache_read": 0.108
           }
         }
       ],
@@ -533,6 +545,16 @@
           "cost": {
             "input": 0.09,
             "output": 0.6
+          }
+        }
+      ],
+      "saygm": [
+        {
+          "id": "qwen3.6-35b-a3b",
+          "name": "Qwen3.6 35B-A3B",
+          "cost": {
+            "input": 0.204352,
+            "output": 1.22364
           }
         }
       ],
@@ -689,7 +711,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [
     {
@@ -741,11 +763,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "4 builds are attached.",
   "scorecard": {
     "overall": {
@@ -892,7 +914,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

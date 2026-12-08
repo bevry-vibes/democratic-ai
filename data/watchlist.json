@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-08",
   "x_list": {
     "id": "2084302656580034676",
     "name": "Democratic AI",
     "description": "AIs that are for the people, not empire",
     "url": "https://x.com/i/lists/2084302656580034676",
     "owner_id": "49753661",
-    "member_count": 59,
+    "member_count": 62,
     "private": false,
     "created_at": "2026-08-03T15:37:32.000Z",
-    "fetched_at": "2026-12-03"
+    "fetched_at": "2026-12-08"
   },
   "members": [
     {
@@ -559,9 +559,10 @@
         "model-lab"
       ],
       "x": [
+        "HappyWan_AI",
         "Alibaba_Wan"
       ],
-      "x_url": "https://x.com/Alibaba_Wan",
+      "x_url": "https://x.com/HappyWan_AI",
       "website": "https://wan.video/",
       "hugging_face": "Wan-AI",
       "github": null,
@@ -569,10 +570,10 @@
         "vision"
       ],
       "contexts": [],
-      "x_bio": "Video & Image Generation Model from @Ali_TongyiLab\nDiscord: https://t.co/RI6qTtAnFA",
-      "x_followers": 32248,
-      "notes": "Video and image generation models from Alibaba Tongyi Lab.",
-      "verified_at": "2026-11-14",
+      "x_bio": "",
+      "x_followers": 32149,
+      "notes": "Video and image generation models from Alibaba Tongyi Lab. The X account moved from @Alibaba_Wan to @HappyWan_AI by December 2026.",
+      "verified_at": "2026-12-08",
       "hf_followed": false
     },
     {
@@ -1565,8 +1566,36 @@
       ],
       "x_bio": "Transparent AI for Europe",
       "x_followers": 0,
-      "notes": "European consortium building fully open multilingual models; followed on X and GitHub. The Hugging Face org carries many intermediate checkpoints and ablations, so named roots are seeded instead of pulling the whole org.",
-      "verified_at": "2026-12-04",
+      "notes": "European consortium building fully open multilingual models; X list member as of 8 December 2026. The Hugging Face org carries many intermediate checkpoints and ablations, so named roots are seeded instead of pulling the whole org.",
+      "verified_at": "2026-12-08",
+      "hf_followed": false
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "kind": "organization",
+      "roles": [
+        "model-lab"
+      ],
+      "x": [
+        "cohere"
+      ],
+      "x_url": "https://x.com/cohere",
+      "website": "https://cohere.com/",
+      "hugging_face": "CohereLabs",
+      "github": "cohere-ai",
+      "domains": [
+        "language",
+        "speech"
+      ],
+      "contexts": [
+        "privacy",
+        "sovereign"
+      ],
+      "x_bio": "AI for Empowerment. We build private systems for enterprise, and open-source models for builders, to help people lead better lives.",
+      "x_followers": 130621,
+      "notes": "Enterprise AI lab with open-weight Command, North, and Transcribe releases; added to the X list and watchlist on 8 December 2026.",
+      "verified_at": "2026-12-08",
       "hf_followed": false
     }
   ],

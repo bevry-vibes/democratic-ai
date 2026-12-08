@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "xiaomi-mimo",
   "released": "2026-04-27",
-  "summary": "Open MiMo model for multimodal coding agents and long-context automation",
+  "summary": "MiMo omni model for text, image, video, audio, and agents",
   "tags": [
     "task:reasoning",
     "task:text-generation",
@@ -22,8 +22,7 @@
     "access:opencode",
     "access:python",
     "licensing:commercial-safe",
-    "license:mit",
-    "family:mimo"
+    "license:mit"
   ],
   "capabilities": {
     "tasks": [
@@ -223,7 +222,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [
     {
@@ -240,11 +239,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
@@ -377,7 +376,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

@@ -9,13 +9,14 @@
   "releases": [],
   "organization": "ricursiveai",
   "released": "2026-11-04",
-  "summary": "Dense 65B open-weight model pretrained from scratch on 12T tokens and post-trained for agentic coding",
+  "summary": "Preview model for early access evaluation, prototyping, and compatibility testing",
   "tags": [
     "task:reasoning",
     "task:text-generation",
     "task:tool-calling",
     "domain:language",
     "modality:text",
+    "access:openrouter",
     "licensing:commercial-safe",
     "license:apache-2.0"
   ],
@@ -29,11 +30,13 @@
     "modality": [
       "text"
     ],
-    "runtimes": [],
+    "runtimes": [
+      "openrouter"
+    ],
     "tool_calling": true,
     "reasoning": true,
     "structured_output": true,
-    "context_tokens": 1048576
+    "context_tokens": 131072
   },
   "footprint": {
     "params_b": 65,
@@ -60,11 +63,24 @@
     "models_dev": "https://models.dev/models/ricursiveai/ripple-65b-preview",
     "agent_detect": "https://agent-detect.bevry.me/model/ripple65bpreview",
     "providers": [
+      "kilo",
       "nano-gpt",
+      "openrouter",
       "prime",
       "togetherai"
     ],
     "provider_models": {
+      "kilo": [
+        {
+          "id": "ricursiveai/ripple-65b-preview",
+          "name": "Ricursive: Ripple 65B Preview",
+          "cost": {
+            "input": 0.2,
+            "output": 0.6,
+            "cache_read": 0.02
+          }
+        }
+      ],
       "nano-gpt": [
         {
           "id": "ricursiveai/ripple-65b-preview",
@@ -73,6 +89,17 @@
             "input": 0.2,
             "output": 0.6,
             "cache_read": 0.05
+          }
+        }
+      ],
+      "openrouter": [
+        {
+          "id": "ricursiveai/ripple-65b-preview",
+          "name": "Ripple 65B Preview",
+          "cost": {
+            "input": 0.2,
+            "output": 0.6,
+            "cache_read": 0.02
           }
         }
       ],
@@ -136,18 +163,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -257,7 +284,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

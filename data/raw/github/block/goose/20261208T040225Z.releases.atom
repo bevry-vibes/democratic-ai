@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/aaif-goose/goose/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/aaif-goose/goose/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/aaif-goose/goose/releases.atom"/>
+  <title>Release notes from goose</title>
+  <updated>2026-12-04T16:10:01Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/v1.62.0</id>
+    <updated>2026-12-07T16:09:32Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/v1.62.0"/>
+    <title>v1.62.0</title>
+    <content type="html">&lt;h2&gt;✨ Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Show verified elicitation requesters in CLI &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13926&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13926/hovercard&quot;&gt;#13926&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Show verified elicitation requester in desktop &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13922&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13922/hovercard&quot;&gt;#13922&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Reuse existing window for recipe deep links &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12919&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12919/hovercard&quot;&gt;#12919&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Report the active run in session info (ACP) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12095&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12095/hovercard&quot;&gt;#12095&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Add OPENAI_DAYBREAK to send access_programs.cyber &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13854&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13854/hovercard&quot;&gt;#13854&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Warn when reasoning consumes the output-token budget &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/11551&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/11551/hovercard&quot;&gt;#11551&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;🐛 Bug Fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Emit buffered tool call on [DONE] &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13788&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13788/hovercard&quot;&gt;#13788&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Preserve tool errors across session reloads &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13946&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13946/hovercard&quot;&gt;#13946&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Honor disabled extensions on session resume &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13958&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13958/hovercard&quot;&gt;#13958&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Include reasoning tokens reported outside completion_tokens (OpenAI) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13974&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13974/hovercard&quot;&gt;#13974&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Handle output token limit stops (Google) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13947&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13947/hovercard&quot;&gt;#13947&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Point Perplexity provider at the Agent API &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13627&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13627/hovercard&quot;&gt;#13627&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Send Z.AI thinking levels instead of token budgets &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13805&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13805/hovercard&quot;&gt;#13805&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Drop shut-down Groq models and default to gpt-oss-120b &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13668&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13668/hovercard&quot;&gt;#13668&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Cap capture memory in real-time with concurrent drain task (shell) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/11795&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/11795/hovercard&quot;&gt;#11795&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Preserve selected ADC source during refresh (GCP) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12105&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12105/hovercard&quot;&gt;#12105&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Disable project Agent creation and import (sources) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12104&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12104/hovercard&quot;&gt;#12104&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Restore the map basemap (autovisualiser) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13721&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13721/hovercard&quot;&gt;#13721&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Prevent startup crash from invalid saved themes (desktop) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13925&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13925/hovercard&quot;&gt;#13925&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Stop usage-chip tooltip from flickering on hover (desktop) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13845&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13845/hovercard&quot;&gt;#13845&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Auto-hide the menu bar on Linux (desktop) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13713&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13713/hovercard&quot;&gt;#13713&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Compare mcp_app_proxy secrets in constant time (ACP) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13778&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13778/hovercard&quot;&gt;#13778&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;📚 Documentation&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Snap installation instructions &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12856&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12856/hovercard&quot;&gt;#12856&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/v1.61.1</id>
+    <updated>2026-11-26T00:42:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/v1.61.1"/>
+    <title>v1.61.1</title>
+    <content type="html">&lt;h2&gt;🐛 &lt;strong&gt;Bug Fixes&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Drop tool approval state from imported sessions to prevent automatic tool execution on session load&lt;/li&gt;
+&lt;li&gt;Import sessions with local extensions and goose mode, dropping recipe retry, recipe values, container and provider session IDs&lt;/li&gt;
+&lt;li&gt;Remove recipe template re-rendering on session load and fork&lt;/li&gt;
+&lt;li&gt;Remove dotenv from desktop app to prevent unintended environment variable loading&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;🔧 &lt;strong&gt;Improvements&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Run release follow-up workflows only for pushes to this repository&lt;/li&gt;
+&lt;li&gt;Keep rejected release runs out of the release-notes and pages concurrency groups&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/v1.61.0</id>
+    <updated>2026-11-25T03:58:17Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/v1.61.0"/>
+    <title>v1.61.0</title>
+    <content type="html">&lt;h2&gt;✨ Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Show the provider before the model on the model button &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13491&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13491/hovercard&quot;&gt;#13491&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Gemini 4 Neon added to the model catalog &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13684&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13684/hovercard&quot;&gt;#13684&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Treat all headers as secret in mcpServers configs over ACP &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13435&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13435/hovercard&quot;&gt;#13435&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;MCP extension operation for goose-agent &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13620&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13620/hovercard&quot;&gt;#13620&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Import MCP&#39;s server.json format into goose config &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/11934&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/11934/hovercard&quot;&gt;#11934&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Compaction operation for goose-agent &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13575&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13575/hovercard&quot;&gt;#13575&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;llmman declarative Ollama-compatible provider &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/11974&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/11974/hovercard&quot;&gt;#11974&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;amazee.ai declarative provider &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12873&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12873/hovercard&quot;&gt;#12873&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;🐛 Bug Fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;End TTFT when the first text, thinking or tool call starts &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13780&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13780/hovercard&quot;&gt;#13780&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Make providers/inventory/refresh wait for the refresh, drop refresh field from config responses &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13740&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13740/hovercard&quot;&gt;#13740&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update Identifier help text to fit all session subcommands &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13741&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13741/hovercard&quot;&gt;#13741&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Reject non-image attachments when connected to an external backend &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13607&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13607/hovercard&quot;&gt;#13607&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Time out stalled Databricks OAuth token requests &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13710&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13710/hovercard&quot;&gt;#13710&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Resolve Ollama Cloud model context window from the daemon &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13152&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13152/hovercard&quot;&gt;#13152&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update FriendliAI provider name, description, and docs link &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13412&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13412/hovercard&quot;&gt;#13412&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Enable the sigstore crypto provider for goose update &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13686&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13686/hovercard&quot;&gt;#13686&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Send thinking levels to Gemini 4 and later, including xhigh &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13673&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13673/hovercard&quot;&gt;#13673&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Stop PowerShell 7&#39;s module path from breaking Windows update extraction &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13675&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13675/hovercard&quot;&gt;#13675&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Stop Electron when quitting the Forge dev UI with q &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13657&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13657/hovercard&quot;&gt;#13657&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Gemini API-key model discovery pagination &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13670&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13670/hovercard&quot;&gt;#13670&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Prefix persistent prompts for GPT-6.2 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13663&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13663/hovercard&quot;&gt;#13663&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Validate guest URL and scope postMessage in MCP app proxy &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13608&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13608/hovercard&quot;&gt;#13608&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Handle Metal probe panics in dictation &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12425&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12425/hovercard&quot;&gt;#12425&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Stop &lt;code&gt;tree&lt;/code&gt; hydrating cloud placeholders it lists &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13191&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13191/hovercard&quot;&gt;#13191&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Decode decimal created_at in Responses API payloads &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13490&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13490/hovercard&quot;&gt;#13490&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Strip terminal controls from assistant markdown &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12204&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12204/hovercard&quot;&gt;#12204&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Report an error when edit is a no-op &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12917&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12917/hovercard&quot;&gt;#12917&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Drop the &lt;code&gt;&amp;lt;analysis&amp;gt;&lt;/code&gt; scratchpad that Claude models refuse in compaction &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13572&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13572/hovercard&quot;&gt;#13572&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Recover from thinking-only provider turns instead of ending silently &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12499&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12499/hovercard&quot;&gt;#12499&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Forward images in tool results for chatgpt_codex &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13622&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13622/hovercard&quot;&gt;#13622&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Share catalog-aware vision lookup between SDK and provider registry &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13487&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13487/hovercard&quot;&gt;#13487&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Refresh sidebar session names after a turn or session load &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13489&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13489/hovercard&quot;&gt;#13489&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Keep auto-follow through asynchronous content growth &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13421&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13421/hovercard&quot;&gt;#13421&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Normalize macOS regional locale overrides &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12899&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12899/hovercard&quot;&gt;#12899&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Cap tree line counts to avoid OOM on procfs &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13333&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13333/hovercard&quot;&gt;#13333&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Override vulnerable yaml, brace-expansion, js-yaml and picomatch in /ui &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13781&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13781/hovercard&quot;&gt;#13781&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;🔧 Improvements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Make tool approval optional for execution &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13650&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13650/hovercard&quot;&gt;#13650&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Disable model picker while chat is busy &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13631&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13631/hovercard&quot;&gt;#13631&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Use full Onysoft AI Gateway name and expand description &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13611&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13611/hovercard&quot;&gt;#13611&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Clarify that developer read_image is image-only &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12633&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12633/hovercard&quot;&gt;#12633&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Upgrade @agentclientprotocol/sdk to 2.6.0 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13678&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13678/hovercard&quot;&gt;#13678&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump Node to 24.22.3 to match Electron 45 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13760&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13760/hovercard&quot;&gt;#13760&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump Electron Forge to 8.0.1 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13636&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13636/hovercard&quot;&gt;#13636&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;📚 Documentation&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Rename GDK to oi-kit (Open Intelligence Kit) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13447&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13447/hovercard&quot;&gt;#13447&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Rename internal leftover gdk names to oi-kit &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13679&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13679/hovercard&quot;&gt;#13679&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Hosted OTLP backend example for observability configuration &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13527&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13527/hovercard&quot;&gt;#13527&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update remote server settings path to Settings → External Backend &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13529&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13529/hovercard&quot;&gt;#13529&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;RPM installation instructions for RHEL/Fedora &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13519&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13519/hovercard&quot;&gt;#13519&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bring .goosehints in line with the repo and AGENTS.md &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12945&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12945/hovercard&quot;&gt;#12945&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/oi-kit-v0.1.0-alpha.16</id>
+    <updated>2026-11-25T04:38:40Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/oi-kit-v0.1.0-alpha.16"/>
+    <title>oi-kit-v0.1.0-alpha.16: chore(oi-kit): release v0.1.0-alpha.16 (#13580)</title>
+    <content type="html">&lt;p&gt;Co-authored-by: github-actions[bot] &amp;lt;41898282+github-actions[bot]@users.noreply.github.com&amp;gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/v1.60.2</id>
+    <updated>2026-11-20T08:48:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/v1.60.2"/>
+    <title>v1.60.2</title>
+    <content type="html">&lt;h2&gt;✨ Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Gemini 4 Neon added to the model catalog &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13684&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13684/hovercard&quot;&gt;#13684&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;🐛 Bug Fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Thinking levels now sent to Gemini 4 and later, including xhigh &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13673&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13673/hovercard&quot;&gt;#13673&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/oi-kit-v0.1.0-alpha.15</id>
+    <updated>2026-11-19T19:50:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/oi-kit-v0.1.0-alpha.15"/>
+    <title>oi-kit-v0.1.0-alpha.15</title>
+    <content type="html">&lt;p&gt;oi-kit 0.1.0-alpha.15&lt;/p&gt;</content>
+    <author>
+      <name>jamadeo</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/u/5307860?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/v1.60.1</id>
+    <updated>2026-11-18T01:48:41Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/v1.60.1"/>
+    <title>v1.60.1</title>
+    <content type="html">&lt;h2&gt;🐛 Bug Fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Compaction: drop the &lt;code&gt;&amp;lt;analysis&amp;gt;&lt;/code&gt; scratchpad that Claude models refuse &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13572&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13572/hovercard&quot;&gt;#13572&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/v1.60.0</id>
+    <updated>2026-11-17T23:40:50Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/v1.60.0"/>
+    <title>v1.60.0</title>
+    <content type="html">&lt;h2&gt;✨ Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;SkillOperation and drop the Skills extension &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13574&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13574/hovercard&quot;&gt;#13574&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Executable commands and SlashCommandOperation in oi-kit &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13533&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13533/hovercard&quot;&gt;#13533&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bang command operation in oi-kit &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13535&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13535/hovercard&quot;&gt;#13535&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Steering operation in oi-kit &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13502&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13502/hovercard&quot;&gt;#13502&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Dutch (nl) translation &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13240&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13240/hovercard&quot;&gt;#13240&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Cortecs declarative provider &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12617&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12617/hovercard&quot;&gt;#12617&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Onysoft declarative provider &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13582&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13582/hovercard&quot;&gt;#13582&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Reusable turn limits in GDK &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13194&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13194/hovercard&quot;&gt;#13194&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;🐛 Bug Fixes&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Restore AGENT and GOOSE_TERMINAL in developer shell &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13598&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13598/hovercard&quot;&gt;#13598&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Validate cron before changing existing schedules &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13599&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13599/hovercard&quot;&gt;#13599&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Keep think tags in Ollama XML tool-call arguments &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13563&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13563/hovercard&quot;&gt;#13563&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Send tool_choice auto when tools are present (OpenAI) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12716&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12716/hovercard&quot;&gt;#12716&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update missing and outdated zh-CN translations &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13494&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13494/hovercard&quot;&gt;#13494&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Load supporting files for skills under symlinked directories &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13531&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13531/hovercard&quot;&gt;#13531&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bound empty response retries in oi-kit &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13516&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13516/hovercard&quot;&gt;#13516&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Drop thinking blocks bound to a different prefix (Databricks) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13551&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13551/hovercard&quot;&gt;#13551&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Handle a closed stdout pipe when exporting a session &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13385&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13385/hovercard&quot;&gt;#13385&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Build llama.cpp without OpenSSL so goose builds with openssl 4 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13492&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13492/hovercard&quot;&gt;#13492&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Keep request logs private on Unix &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13253&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13253/hovercard&quot;&gt;#13253&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Keep goose temporary directories private on shared systems &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12868&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12868/hovercard&quot;&gt;#12868&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Do not retry 400s that reject the thinking setting &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13325&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13325/hovercard&quot;&gt;#13325&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Send adaptive thinking to MiniMax-M3.1-Flash &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13305&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13305/hovercard&quot;&gt;#13305&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Exclude native libraries from Kotlin sources jar &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13446&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13446/hovercard&quot;&gt;#13446&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Give Gemini tool calls unique ids (Databricks) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13483&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13483/hovercard&quot;&gt;#13483&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Use adaptive thinking for Claude Fable 5.2 (Anthropic) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13478&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13478/hovercard&quot;&gt;#13478&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Report auto-compaction pending at the capped threshold &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13476&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13476/hovercard&quot;&gt;#13476&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Store token counts as i64 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13422&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13422/hovercard&quot;&gt;#13422&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Refresh Vercel AI Gateway models from the API &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13442&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13442/hovercard&quot;&gt;#13442&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Finish Windows ZIP updates after the app quits &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13423&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13423/hovercard&quot;&gt;#13423&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Make final_output visible only to the model &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13382&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13382/hovercard&quot;&gt;#13382&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Surface stream errors and premature completion &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13226&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13226/hovercard&quot;&gt;#13226&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Enable tokio rt for mcp example under --all-targets &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13346&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13346/hovercard&quot;&gt;#13346&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Omit repeated advertised_tools from persisted metadata &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13359&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13359/hovercard&quot;&gt;#13359&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Report Bedrock truncation with streaming disabled &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13266&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13266/hovercard&quot;&gt;#13266&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Preserve tool-image batch ordering in persisted transcripts &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13294&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13294/hovercard&quot;&gt;#13294&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;🔧 Improvements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Separate platform extensions from the MCP runtime &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13568&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13568/hovercard&quot;&gt;#13568&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fire tool hooks from goose&#39;s own run loop &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13566&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13566/hovercard&quot;&gt;#13566&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove chat mode &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13571&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13571/hovercard&quot;&gt;#13571&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Move ExitOnErrorOperation to oi-kit &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13500&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13500/hovercard&quot;&gt;#13500&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove hook APIs from the GDK and fire hooks directly in Goose &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13486&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13486/hovercard&quot;&gt;#13486&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Prepare Goose extension configs and shared MCP types for GDK extraction &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13467&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13467/hovercard&quot;&gt;#13467&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bump Electron to 45.2.3 and raise the macOS minimum to 13 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13455&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13455/hovercard&quot;&gt;#13455&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Register status with state machine operations &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13436&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13436/hovercard&quot;&gt;#13436&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Declare form elicitation capability explicitly (MCP) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13428&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13428/hovercard&quot;&gt;#13428&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Remove the goose review subcommand &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13469&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13469/hovercard&quot;&gt;#13469&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Raise MSRV to 1.95.0 for rustyline 19 &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13597&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13597/hovercard&quot;&gt;#13597&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Publish lean goose-acp as soon as it is built &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13562&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13562/hovercard&quot;&gt;#13562&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;📚 Documentation&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Update the EmpirioLabs AI provider (retired model id, description, catalog link) &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13229&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13229/hovercard&quot;&gt;#13229&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Fix stale agent entry point in AGENTS.md &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13539&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13539/hovercard&quot;&gt;#13539&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Document the Windows installer for goose Desktop &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/12942&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/12942/hovercard&quot;&gt;#12942&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Update grants page for Spiral administration &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13418&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13418/hovercard&quot;&gt;#13418&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/gdk-v0.1.0-alpha.14</id>
+    <updated>2026-11-16T22:01:49Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/gdk-v0.1.0-alpha.14"/>
+    <title>gdk-v0.1.0-alpha.14: chore(GDK): release v0.1.0-alpha.14 (#13468)</title>
+    <content type="html">&lt;p&gt;Co-authored-by: github-actions[bot] &amp;lt;41898282+github-actions[bot]@users.noreply.github.com&amp;gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/846698999/v1.59.2</id>
+    <updated>2026-11-16T05:34:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/aaif-goose/goose/releases/tag/v1.59.2"/>
+    <title>v1.59.2</title>
+    <content type="html">&lt;h2&gt;🐛 &lt;strong&gt;Bug Fixes&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Databricks provider: drop thinking blocks bound to a different prefix &lt;a href=&quot;https://github.com/aaif-goose/goose/pull/13551&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/aaif-goose/goose/pull/13551/hovercard&quot;&gt;#13551&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+</feed>

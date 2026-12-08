@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "ant-ling",
   "released": "2026-11-23",
-  "summary": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+  "summary": "Multimodal reasoning model for visual analysis, planning, and tool use",
   "tags": [
     "task:reasoning",
     "task:text-generation",
@@ -34,7 +34,7 @@
     "runtimes": [],
     "tool_calling": true,
     "reasoning": true,
-    "structured_output": false,
+    "structured_output": true,
     "context_tokens": 262144
   },
   "footprint": {
@@ -86,18 +86,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -207,7 +207,7 @@
       "band": "weak",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

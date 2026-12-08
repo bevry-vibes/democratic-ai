@@ -181,6 +181,7 @@
       "sambanova",
       "sandbase",
       "sarvam",
+      "saygm",
       "scaleway",
       "scnet-token-plan",
       "scx-ai",
@@ -371,6 +372,15 @@
           "cost": {
             "input": 2.395461,
             "output": 8.384113
+          }
+        },
+        {
+          "id": "ZHIPU/GLM-5.3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 1.197492,
+            "output": 4.191221,
+            "cache_read": 0.299373
           }
         }
       ],
@@ -929,7 +939,7 @@
           "name": "GLM 5.3",
           "cost": {
             "input": 1,
-            "output": 2.961,
+            "output": 2.82,
             "cache_read": 0.0953,
             "cache_write": 0
           }
@@ -1040,7 +1050,7 @@
           "cost": {
             "input": 1.4,
             "output": 4.4,
-            "cache_read": 0.14
+            "cache_read": 0.26
           }
         },
         {
@@ -1185,6 +1195,15 @@
           }
         },
         {
+          "id": "hetzner/glm-5.3",
+          "name": "GLM-5.3 (Hetzner)",
+          "cost": {
+            "input": 0.74,
+            "output": 2.97,
+            "cache_read": 0.186
+          }
+        },
+        {
           "id": "inference.net/glm-5.3",
           "name": "GLM-5.3 (Inference.net)",
           "cost": {
@@ -1224,8 +1243,8 @@
           "id": "reka-ai/glm-5.3",
           "name": "GLM-5.3 (reka-ai)",
           "cost": {
-            "input": 0.45,
-            "output": 1.8,
+            "input": 0.5,
+            "output": 2,
             "cache_read": 0.135
           }
         },
@@ -1396,9 +1415,9 @@
           "id": "TEE/glm-5.3",
           "name": "GLM 5.3 TEE",
           "cost": {
-            "input": 1.4,
-            "output": 4.4,
-            "cache_read": 0.26
+            "input": 1.8,
+            "output": 5.75,
+            "cache_read": 0.45
           }
         },
         {
@@ -1577,9 +1596,9 @@
           "id": "z-ai/glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 1.26,
-            "output": 3.96,
-            "cache_read": 0.234
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
           }
         }
       ],
@@ -1749,6 +1768,17 @@
             "input": 1.34042553,
             "output": 4.14893617,
             "cache_read": 0.21276596
+          }
+        }
+      ],
+      "saygm": [
+        {
+          "id": "glm-5.3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 1.2978,
+            "output": 4.0788,
+            "cache_read": 0.24102
           }
         }
       ],
@@ -2276,7 +2306,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-04"
+    "checked_at": "2026-12-08"
   },
   "builds": [
     {
@@ -2295,11 +2325,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3",
-      "retrieved_at": "2026-12-04"
+      "retrieved_at": "2026-12-08"
     }
   ],
-  "verified_at": "2026-12-04",
-  "updated_at": "2026-12-04",
+  "verified_at": "2026-12-08",
+  "updated_at": "2026-12-08",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
@@ -2417,7 +2447,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-04",
+    "as_of": "2026-12-08",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }
