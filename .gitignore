@@ -77,3 +77,6 @@ site/public/api/
 # Local secrets
 .dev.vars
 site/.dev.vars
+# Documentation is tracked in this project
+!docs/
+!docs/**
