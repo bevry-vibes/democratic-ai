@@ -98,7 +98,7 @@ const BUILD_MARKERS = [
   "-gguf", "-mlx", "-coreml", "-onnx", "-nvfp4", "-q8_0", "-q4_k_m", "-q4", "-q8", "-q6",
   "-4bit", "-8bit", "-bf16", "-int4", "-int8", "-ov", "-quant", "-dflash", "-singprobe", "-server",
   "-fp8", "-fp4", "-mxfp8", "-w4a4", "-w8a8", "-q3k", "-q4k", "-q5k", "-q6k", "-litert-lm", "-coreai", "-lora", "-peft",
-  "-hf", "-transformers", "-mxfp4", "-eagle",
+  "-hf", "-transformers", "-mxfp4", "-eagle", "-executorch", "-nf4", "-comfy", "-dspark",
 ]
 
 function stripCard(value: string): string {
