@@ -1,0 +1,2209 @@
+{
+  "schema_version": 1,
+  "id": "deepseek-v4-1-flash-1214",
+  "kind": "model",
+  "name": "DeepSeek-V4.1-Flash-1214",
+  "aliases": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+    "deepseek-ai/DeepSeek-V4.1-Flash",
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  ],
+  "releases": [
+    {
+      "id": "deepseek-v4-flash-vision-exp",
+      "name": "deepseek-v4-flash-vision-exp",
+      "hugging_face": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "released": null,
+      "relation": "legacy name",
+      "note": "The 1017 release now serves the deepseek-v4-flash-vision-exp API name."
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "released": "2026-09-10",
+      "relation": "previous release",
+      "note": "1214 is the 14 December 2026 update of V4.1 Flash; 1017 was the 17 October update."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "released": "2026-10-17",
+      "relation": "previous release",
+      "note": "1017 is the 17 October 2026 update; 1214 is the December update of the same line."
+    }
+  ],
+  "organization": "deepseek",
+  "released": "2026-12-12",
+  "summary": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+  "tags": [
+    "task:image-understanding",
+    "task:reasoning",
+    "task:tool-calling",
+    "domain:multimodal",
+    "domain:vision",
+    "modality:image",
+    "modality:pdf",
+    "modality:text",
+    "modality:video",
+    "access:cloudflare",
+    "access:opencode",
+    "access:openrouter",
+    "access:python",
+    "licensing:commercial-safe",
+    "license:mit"
+  ],
+  "capabilities": {
+    "tasks": [
+      "image-understanding",
+      "reasoning",
+      "tool-calling"
+    ],
+    "languages": [],
+    "modality": [
+      "image",
+      "pdf",
+      "text",
+      "video"
+    ],
+    "runtimes": [
+      "cloudflare",
+      "opencode",
+      "openrouter",
+      "python"
+    ],
+    "tool_calling": true,
+    "reasoning": true,
+    "structured_output": true,
+    "context_tokens": 1048576
+  },
+  "footprint": {
+    "params_b": null,
+    "weights_gb": 510,
+    "runtimes": [
+      "python"
+    ]
+  },
+  "license": {
+    "id": "mit",
+    "class": "permissive",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+  },
+  "openness": {
+    "weights": "open-weight",
+    "training_data": "unknown",
+    "training_code": "unknown",
+    "tier": "shared",
+    "tier_method": "reciprocity-v1",
+    "evidence": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ]
+  },
+  "lineage": [],
+  "access": {
+    "hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "models_dev": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1214",
+    "agent_detect": null,
+    "providers": [
+      "302ai",
+      "abacus",
+      "abliteration-ai",
+      "aiand",
+      "aihubmix",
+      "aimlapi",
+      "alibaba",
+      "alibaba-cn",
+      "alibaba-token-plan",
+      "alibaba-token-plan-cn",
+      "baseten",
+      "byteplus",
+      "cheapllm",
+      "chutes",
+      "cloudflare-ai-gateway",
+      "cloudflare-workers-ai",
+      "concentrate",
+      "cortecs",
+      "crusoe",
+      "databricks",
+      "deepinfra",
+      "deepseek",
+      "edenai",
+      "empiriolabs",
+      "engy",
+      "entrim",
+      "ezkielyna",
+      "fireworks-ai",
+      "fortytwo",
+      "greenpt",
+      "huggingface",
+      "hyper",
+      "inceptron",
+      "inference-coop",
+      "keln",
+      "kenari",
+      "kilo",
+      "kimchi",
+      "liquid",
+      "llmgateway",
+      "llmgateway-providers",
+      "lyceum",
+      "melious",
+      "merge-gateway",
+      "minimax",
+      "minimax-cn",
+      "minimax-cn-coding-plan",
+      "minimax-coding-plan",
+      "modelscope",
+      "morph",
+      "munito",
+      "munito-eu",
+      "nano-gpt",
+      "nearai",
+      "neuralwatt",
+      "nodecode",
+      "novita-ai",
+      "oathbreaker",
+      "ofox",
+      "ollama-cloud",
+      "opencode",
+      "opencode-go",
+      "openrouter",
+      "orcarouter",
+      "phala",
+      "prime",
+      "privatemode-ai",
+      "requesty",
+      "sarvam",
+      "saygm",
+      "scaleway",
+      "synthetic",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "tensorx",
+      "thinkingmachines",
+      "tinfoil",
+      "togetherai",
+      "tokenharbor",
+      "trustedrouter",
+      "trustedtokens",
+      "umans-ai",
+      "umans-ai-coding-plan",
+      "unrestricted",
+      "venice",
+      "vercel",
+      "verda",
+      "volcengine",
+      "volcengine-coding-plan",
+      "wafer.ai",
+      "wandb"
+    ],
+    "provider_models": {
+      "302ai": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2
+          }
+        }
+      ],
+      "abacus": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "abliteration-ai": [
+        {
+          "id": "abliterated-model-large-flash-v2",
+          "name": "Abliterated Model Large Flash V2",
+          "cost": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.1
+          }
+        }
+      ],
+      "aiand": [
+        {
+          "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 0.6,
+            "cache_read": 0.02
+          }
+        }
+      ],
+      "aihubmix": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.1617,
+            "output": 0.6468,
+            "cache_read": 0.0032
+          }
+        }
+      ],
+      "aimlapi": [
+        {
+          "id": "deepseek/deepseek-chat",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "alibaba": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "alibaba-cn": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "cost": {
+            "input": 0.29754,
+            "output": 1.19015,
+            "cache_read": 0.005951
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.298429,
+            "output": 1.193717,
+            "cache_read": 0.005969
+          }
+        },
+        {
+          "id": "vanchin/deepseek-v4.1-flash-1214",
+          "name": "vanchin/deepseek-v4.1-flash-1214",
+          "cost": {
+            "input": 0.299373,
+            "output": 1.197492,
+            "cache_read": 0.005987
+          }
+        }
+      ],
+      "alibaba-token-plan": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        }
+      ],
+      "alibaba-token-plan-cn": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        }
+      ],
+      "baseten": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0.005
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.5,
+            "output": 2,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "byteplus": [
+        {
+          "id": "deepseek-v4-1-flash-261214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-economy-261214",
+          "name": "DeepSeek V4.1 Flash 1214 Economy",
+          "cost": {
+            "input": 0.12,
+            "output": 0.48,
+            "cache_read": 0.002
+          }
+        }
+      ],
+      "cheapllm": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.14,
+            "output": 0.55,
+            "cache_read": 0.00298
+          }
+        }
+      ],
+      "chutes": [
+        {
+          "id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
+          "name": "DeepSeek V4.1 Flash 1214 UNCENSORED TEE",
+          "cost": {
+            "input": 0.55,
+            "output": 1.4,
+            "cache_read": 0.077
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.2,
+            "output": 0.8,
+            "cache_read": 0.005
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+          "name": "DeepSeek V4.1 Flash 1214 TEE",
+          "cost": {
+            "input": 0.65,
+            "output": 3.35,
+            "cache_read": 0.0065
+          }
+        }
+      ],
+      "cloudflare-ai-gateway": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "cloudflare-workers-ai": [
+        {
+          "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "concentrate": [
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.007
+          }
+        }
+      ],
+      "cortecs": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.102,
+            "output": 0.511,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "crusoe": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.29,
+            "output": 1.2,
+            "cache_read": 0.007
+          }
+        }
+      ],
+      "databricks": [
+        {
+          "id": "databricks-deepseek-v4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0.005
+          }
+        },
+        {
+          "id": "databricks-deepseek-v4-1-flash-1214-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.5,
+            "output": 2,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "deepinfra": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.098,
+            "output": 0.294,
+            "cache_read": 0.00294
+          }
+        }
+      ],
+      "deepseek": [
+        {
+          "id": "deepseek-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "reasoning": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek-v4-flash",
+          "name": "DeepSeek V4 Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "reasoning": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek-v4-flash-vision-exp",
+          "name": "DeepSeek V4 Flash Vision Exp",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "reasoning": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "edenai": [
+        {
+          "id": "~deepseek-flash-latest",
+          "name": "DeepSeek Flash Latest (DeepSeek V4.1 Flash 1214)",
+          "cost": {
+            "input": 0.098,
+            "output": 0.294,
+            "cache_read": 0.00294
+          }
+        }
+      ],
+      "empiriolabs": [
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.1125,
+            "output": 0.45,
+            "cache_read": 0.00225
+          }
+        }
+      ],
+      "engy": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.06,
+            "output": 0.24,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "entrim": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.2,
+            "output": 0.6,
+            "cache_read": 0.005
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored",
+          "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "ezkielyna": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "fireworks-ai": [
+        {
+          "id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+          "name": "DeepSeek V4.1 Flash 1214 Flex",
+          "cost": {
+            "input": 0.075,
+            "output": 0.6,
+            "cache_read": 0
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
+          "name": "DeepSeek V4.1 Flash 1214 Flex Spot",
+          "cost": {
+            "input": 0.0375,
+            "output": 0.3,
+            "cache_read": 0
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+          "name": "DeepSeek V4.1 Flash 1214 Spot",
+          "cost": {
+            "input": 0.075,
+            "output": 0.3,
+            "cache_read": 0.0015
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+          "name": "DeepSeek V4.1 Flash 1214 Ultra-fast",
+          "cost": {
+            "input": 0.375,
+            "output": 1.5,
+            "cache_read": 0.0075
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+          "name": "DeepSeek V4.1 Flash 1214 (US)",
+          "cost": {
+            "input": 0.1875,
+            "output": 0.75,
+            "cache_read": 0.00375
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+          "name": "DeepSeek V4.1 Flash 1214 Spot (US)",
+          "cost": {
+            "input": 0.09375,
+            "output": 0.375,
+            "cache_read": 0.001875
+          }
+        }
+      ],
+      "fortytwo": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "greenpt": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.364922,
+            "output": 1.438222,
+            "cache_read": 0.075131
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-honey",
+          "name": "DeepSeek V4.1 Flash 1214 Honey",
+          "cost": {
+            "input": 0.363936,
+            "output": 1.434336,
+            "cache_read": 0.074928
+          }
+        }
+      ],
+      "huggingface": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.02,
+            "output": 0.1,
+            "cache_read": 0.018
+          }
+        }
+      ],
+      "hyper": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.35,
+            "output": 1.4,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "inceptron": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.1,
+            "output": 0.5,
+            "cache_read": 0.003,
+            "cache_write": 0
+          }
+        }
+      ],
+      "inference-coop": [
+        {
+          "id": "greenpt/deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.364,
+            "output": 1.434,
+            "cache_read": 0.075
+          }
+        }
+      ],
+      "keln": [
+        {
+          "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.007
+          }
+        }
+      ],
+      "kenari": [
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.0903,
+            "output": 0.1667,
+            "cache_read": 0.0026
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.3611,
+            "output": 0.6667,
+            "cache_read": 0.0106
+          }
+        }
+      ],
+      "kilo": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0.005
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.5,
+            "output": 2,
+            "cache_read": 0.01
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+          "cost": {
+            "input": 0.21,
+            "output": 1.1,
+            "cache_read": 0.0021
+          }
+        }
+      ],
+      "kimchi": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek-V4.1-Flash-1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "liquid": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.063,
+            "output": 0.231,
+            "cache_read": 0.00315
+          }
+        }
+      ],
+      "llmgateway": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.09,
+            "output": 0.35,
+            "cache_read": 0.002
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-abliterated",
+          "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "cost": {
+            "input": 0.25,
+            "output": 0.65,
+            "cache_read": 0.002
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-uncensored",
+          "name": "DeepSeek V4.1 Flash 1214 Uncensored (HeimdaLLM)",
+          "cost": {
+            "input": 0.25,
+            "output": 0.65,
+            "cache_read": 0.002
+          }
+        }
+      ],
+      "llmgateway-providers": [
+        {
+          "id": "alibaba/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (Alibaba Cloud)",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        },
+        {
+          "id": "canopywave/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (CanopyWave)",
+          "cost": {
+            "input": 0.09,
+            "output": 0.35,
+            "cache_read": 0.002
+          }
+        },
+        {
+          "id": "cloudflare/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (Cloudflare)",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        },
+        {
+          "id": "consensusprotocol/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (consensusprotocol)",
+          "cost": {
+            "input": 0.1,
+            "output": 0.7,
+            "cache_read": 0.01
+          }
+        },
+        {
+          "id": "deepinfra/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (DeepInfra)",
+          "cost": {
+            "input": 0.2,
+            "output": 0.6,
+            "cache_read": 0.006
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (DeepSeek)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "entrim/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (entrim)",
+          "cost": {
+            "input": 0.18,
+            "output": 0.54,
+            "cache_read": 0.0045
+          }
+        },
+        {
+          "id": "entrim/deepseek-v4.1-flash-latest",
+          "name": "DeepSeek V4.1 Flash Latest (entrim)",
+          "cost": {
+            "input": 0.18,
+            "output": 0.54,
+            "cache_read": 0.0045
+          }
+        },
+        {
+          "id": "flexai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (flexai)",
+          "cost": {
+            "input": 0.08536,
+            "output": 0.67706,
+            "cache_read": 0.00873
+          }
+        },
+        {
+          "id": "inference.net/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (Inference.net)",
+          "cost": {
+            "input": 0.088,
+            "output": 0.698,
+            "cache_read": 0.007
+          }
+        },
+        {
+          "id": "prime-intellect/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (Prime Intellect)",
+          "cost": {
+            "input": 0.12,
+            "output": 0.48,
+            "cache_read": 0.0024
+          }
+        },
+        {
+          "id": "prime-intellect/deepseek-v4.1-flash-latest",
+          "name": "DeepSeek V4.1 Flash Latest (Prime Intellect)",
+          "cost": {
+            "input": 0.12,
+            "output": 0.48,
+            "cache_read": 0.0024
+          }
+        },
+        {
+          "id": "reka-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (reka-ai)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "runware/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (runware)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "scx-ai-gp/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (scx-ai-gp)",
+          "cost": {
+            "input": 0.1,
+            "output": 0.4,
+            "cache_read": 0.0025
+          }
+        },
+        {
+          "id": "tencent/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (Tencent Cloud)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "tencent/deepseek-v4.1-flash-latest",
+          "name": "DeepSeek V4.1 Flash Latest (Tencent Cloud)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "thaumic-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (thaumic-ai)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "thaumic-ai/deepseek-v4.1-flash-latest",
+          "name": "DeepSeek V4.1 Flash Latest (thaumic-ai)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "together-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (Together AI)",
+          "cost": {
+            "input": 0.24,
+            "output": 0.96,
+            "cache_read": 0.0048
+          }
+        }
+      ],
+      "lyceum": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.33,
+            "output": 1.3,
+            "cache_read": 0.033
+          }
+        }
+      ],
+      "melious": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.32199,
+            "output": 1.28796,
+            "cache_read": 0.032199
+          }
+        }
+      ],
+      "merge-gateway": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "minimax": [
+        {
+          "id": "DeepSeek-Flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "minimax-cn": [
+        {
+          "id": "DeepSeek-Flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.1498,
+            "output": 0.5993,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "minimax-cn-coding-plan": [
+        {
+          "id": "DeepSeek-Flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        }
+      ],
+      "minimax-coding-plan": [
+        {
+          "id": "DeepSeek-Flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        }
+      ],
+      "modelscope": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ],
+      "morph": [
+        {
+          "id": "morph-dsv41flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.12,
+            "output": 0.8,
+            "cache_read": 0.008
+          }
+        }
+      ],
+      "munito": [
+        {
+          "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.23,
+            "output": 0.9,
+            "cache_read": 0.0045
+          }
+        }
+      ],
+      "munito-eu": [
+        {
+          "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "nano-gpt": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.1425,
+            "output": 0.57,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+          "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "cost": {
+            "input": 0.3,
+            "output": 1.25,
+            "cache_read": 0.055
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:thinking",
+          "name": "DeepSeek V4.1 Flash 1214 (Thinking)",
+          "cost": {
+            "input": 0.1425,
+            "output": 0.57,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "orca/orcacyber-flash-1214",
+          "name": "OrcaCyber Flash 1214",
+          "cost": {
+            "input": 1.6,
+            "output": 3.2,
+            "cache_read": 0.3
+          }
+        },
+        {
+          "id": "TEE/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 TEE",
+          "cost": {
+            "input": 0.35,
+            "output": 1.4,
+            "cache_read": 0.049
+          }
+        },
+        {
+          "id": "TEE/deepseek-v4.1-flash-1214:thinking",
+          "name": "DeepSeek V4.1 Flash 1214 TEE (Thinking)",
+          "cost": {
+            "input": 0.35,
+            "output": 1.4,
+            "cache_read": 0.049
+          }
+        }
+      ],
+      "nearai": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
+          "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "neuralwatt": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.015
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-flex",
+          "name": "DeepSeek V4.1 Flash Flex",
+          "cost": {
+            "input": 0.0975,
+            "output": 0.39,
+            "cache_read": 0.00975
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-speed",
+          "name": "DeepSeek V4.1 Flash (Speed)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.015
+          }
+        },
+        {
+          "id": "nw-flash",
+          "name": "Neuralwatt Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.015
+          }
+        },
+        {
+          "id": "nw-flash-flex",
+          "name": "Neuralwatt Flash (flex)",
+          "cost": {
+            "input": 0.0975,
+            "output": 0.39,
+            "cache_read": 0.00975
+          }
+        }
+      ],
+      "nodecode": [
+        {
+          "id": "nodecode-cyber-v1",
+          "name": "Cyber v1",
+          "cost": {
+            "input": 0.33,
+            "output": 1.32,
+            "cache_read": 0.009,
+            "tiers": [
+              {
+                "input": 0.33,
+                "output": 1.32,
+                "cache_read": 0.036,
+                "tier": {
+                  "type": "context",
+                  "size": 262144
+                }
+              }
+            ],
+            "context_over_200k": {
+              "input": 0.33,
+              "output": 1.32,
+              "cache_read": 0.036
+            }
+          }
+        }
+      ],
+      "novita-ai": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "oathbreaker": [
+        {
+          "id": "oathbreaker-deepseek-v4.1-flash",
+          "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated",
+          "cost": {
+            "input": 0.4,
+            "output": 1.2,
+            "cache_read": 0.05
+          }
+        },
+        {
+          "id": "oathbreaker-deepseek-v4.1-flash-1214",
+          "name": "Oathbreaker DeepSeek V4.1 Flash 1214 Abliterated",
+          "cost": {
+            "input": 0.4,
+            "output": 1.2,
+            "cache_read": 0.05
+          }
+        }
+      ],
+      "ofox": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "ollama-cloud": [
+        {
+          "id": "deepseek-v4.1-flash:1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "opencode": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.12,
+            "output": 0.48,
+            "cache_read": 0.0024
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.6,
+            "output": 2.4,
+            "cache_read": 0.012
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-ultra-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
+          "cost": {
+            "input": 1.2,
+            "output": 4.8,
+            "cache_read": 0.024
+          }
+        }
+      ],
+      "opencode-go": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        }
+      ],
+      "openrouter": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.02,
+            "output": 0.1,
+            "cache_read": 0.018
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+          "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+          "cost": {
+            "input": 0.21,
+            "output": 1.1,
+            "cache_read": 0.0021
+          }
+        }
+      ],
+      "orcarouter": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214-free",
+          "name": "DeepSeek V4.1 Flash 1214 (free)",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ],
+      "phala": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.006
+          }
+        },
+        {
+          "id": "phala/deepseek-v4.1-flash-1214-uncensored",
+          "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "prime": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.12,
+            "output": 0.48,
+            "cache_read": 0.0024,
+            "cache_write": 0.12
+          }
+        }
+      ],
+      "privatemode-ai": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "cost": {
+            "input": 0.2311,
+            "output": 0.9244,
+            "cache_read": 0.0116
+          }
+        }
+      ],
+      "requesty": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.33,
+            "output": 1.32,
+            "cache_read": 0.066
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214@eu",
+          "name": "DeepSeek V4.1 Flash 1214 (EU)",
+          "cost": {
+            "input": 0.33,
+            "output": 1.32,
+            "cache_read": 0.066
+          }
+        }
+      ],
+      "sarvam": [
+        {
+          "id": "deepseekv4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.14893617,
+            "output": 0.58510638,
+            "cache_read": 0.00265957
+          }
+        }
+      ],
+      "saygm": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.2472,
+            "output": 0.9888,
+            "cache_read": 0.004944
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-tee",
+          "name": "DeepSeek V4.1 Flash 1214 TEE",
+          "cost": {
+            "input": 0.35,
+            "output": 1.4,
+            "cache_read": 0.049
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-uncensored-tee",
+          "name": "DeepSeek V4.1 Flash 1214 Uncensored TEE",
+          "cost": {
+            "input": 0.55,
+            "output": 1.4,
+            "cache_read": 0.077
+          }
+        }
+      ],
+      "scaleway": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.64242,
+            "output": 1.92726,
+            "reasoning": 1.92726,
+            "cache_read": 0.128484
+          }
+        }
+      ],
+      "synthetic": [
+        {
+          "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.6,
+            "output": 1.2,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "tencent-token-plan": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.149215,
+            "output": 0.59686,
+            "cache_read": 0.002984
+          }
+        },
+        {
+          "id": "deepseek/deepseek-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15013085,
+            "output": 0.60052342,
+            "cache_read": 0.00300262
+          }
+        }
+      ],
+      "tencent-token-plan-intl": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": null
+        },
+        {
+          "id": "deepseek/deepseek-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": null
+        }
+      ],
+      "tencent-tokenhub": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek/deepseek-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "tensorx": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.33,
+            "output": 1.32,
+            "cache_read": 0.066
+          }
+        }
+      ],
+      "thinkingmachines": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.35,
+            "output": 1.4,
+            "cache_read": 0.035
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144:serving",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.35,
+            "output": 1.4,
+            "cache_read": 0.035
+          }
+        }
+      ],
+      "tinfoil": [
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.6,
+            "output": 1.45,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "togetherai": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.24,
+            "output": 0.96,
+            "cache_read": 0.0048
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.48,
+            "output": 1.92,
+            "cache_read": 0.0096
+          }
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+          "name": "DeepSeek V4.1 Flash 1214 Spot",
+          "cost": {
+            "input": 0.075,
+            "output": 0.3,
+            "cache_read": 0.0015
+          }
+        }
+      ],
+      "tokenharbor": [
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.5,
+            "output": 2,
+            "cache_read": 0.01
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214-ultrafast",
+          "name": "DeepSeek V4.1 Flash 1214 Ultrafast",
+          "cost": {
+            "input": 0.375,
+            "output": 1.5,
+            "cache_read": 0.0075
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.030595,
+            "output": 0.180405,
+            "cache_read": 0.01
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.26375,
+            "output": 1.055,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "trustedtokens": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": null
+        }
+      ],
+      "umans-ai": [
+        {
+          "id": "umans-coder",
+          "name": "Umans Coder",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.028
+          }
+        },
+        {
+          "id": "umans-deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.028
+          }
+        },
+        {
+          "id": "umans-deepseek-v4.1-flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.028
+          }
+        },
+        {
+          "id": "umans-flash",
+          "name": "Umans Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.028
+          }
+        }
+      ],
+      "umans-ai-coding-plan": [
+        {
+          "id": "umans-coder",
+          "name": "Umans Coder",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        },
+        {
+          "id": "umans-deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        },
+        {
+          "id": "umans-deepseek-v4.1-flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        },
+        {
+          "id": "umans-flash",
+          "name": "Umans Flash",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        }
+      ],
+      "unrestricted": [
+        {
+          "id": "deepseek-v4.1-flash-1214-uncensored",
+          "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+          "cost": {
+            "input": 0.43,
+            "output": 1.485,
+            "cache_read": 0.072
+          }
+        }
+      ],
+      "venice": [
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash (1214)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.0075
+          }
+        }
+      ],
+      "vercel": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.25,
+            "output": 1,
+            "cache_read": 0.005
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "cost": {
+            "input": 0.5,
+            "output": 2,
+            "cache_read": 0.01
+          }
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
+          "name": "DeepSeek V4.1 Flash 1214 Ultrafast",
+          "cost": {
+            "input": 0.375,
+            "output": 1.5,
+            "cache_read": 0.0075
+          }
+        }
+      ],
+      "verda": [
+        {
+          "id": "deepseek-4-1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.3,
+            "output": 1.2,
+            "cache_read": 0.012
+          }
+        }
+      ],
+      "volcengine": [
+        {
+          "id": "deepseek-v4-1-flash-261214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.14922,
+            "output": 0.59686,
+            "cache_read": 0.00298
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-economy-261214",
+          "name": "DeepSeek V4.1 Flash 1214 Economy",
+          "cost": {
+            "input": 0.11937,
+            "output": 0.47749,
+            "cache_read": 0.00239
+          }
+        }
+      ],
+      "volcengine-coding-plan": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        },
+        {
+          "id": "deepseek-v4.1-flash-economy",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        }
+      ],
+      "wafer.ai": [
+        {
+          "id": "DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.066,
+            "output": 0.5,
+            "cache_read": 0.0065
+          }
+        }
+      ],
+      "wandb": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "cost": {
+            "input": 0.15,
+            "output": 0.6,
+            "cache_read": 0.003
+          }
+        }
+      ]
+    },
+    "gated": null
+  },
+  "syndication": {
+    "score": 5,
+    "points": 5,
+    "band": "moderate",
+    "sources": [
+      {
+        "id": "models.dev",
+        "url": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1214",
+        "weight": 3,
+        "kind": "registry",
+        "self": false
+      },
+      {
+        "id": "openrouter",
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+        "weight": 2,
+        "kind": "aggregator",
+        "self": false
+      },
+      {
+        "id": "hugging-face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "weight": 0,
+        "kind": "host",
+        "self": true
+      }
+    ],
+    "checked_at": "2026-12-28"
+  },
+  "builds": [
+    {
+      "id": "nace-ai/DeepSeek-V4.1-Flash-Coding-GGUF",
+      "name": "nace-ai/DeepSeek-V4.1-Flash-Coding-GGUF",
+      "url": "https://huggingface.co/nace-ai/DeepSeek-V4.1-Flash-Coding-GGUF",
+      "runtime": [
+        "llama.cpp"
+      ],
+      "quantization": "GGUF",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
+      "id": "unsloth/DeepSeek-V4.1-Flash-1214",
+      "name": "unsloth/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214",
+      "runtime": [
+        "python"
+      ],
+      "quantization": null,
+      "relation": null,
+      "status": "build"
+    },
+    {
+      "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "name": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "runtime": [
+        "llama.cpp"
+      ],
+      "quantization": "GGUF",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
+      "id": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+      "name": "unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017-GGUF",
+      "runtime": [
+        "llama.cpp"
+      ],
+      "quantization": "GGUF",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
+      "id": "unsloth/DeepSeek-V4.1-Flash-1017",
+      "name": "unsloth/DeepSeek-V4.1-Flash-1017",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1017",
+      "runtime": [
+        "python"
+      ],
+      "quantization": null,
+      "relation": null,
+      "status": "build"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "hugging-face",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "retrieved_at": "2026-12-28"
+    }
+  ],
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "notes": "5 builds are attached.",
+  "scorecard": {
+    "overall": {
+      "score": 56.7,
+      "coverage": 2,
+      "weights": {
+        "syndication": 15,
+        "performance": 40,
+        "openness": 30,
+        "research": 15
+      },
+      "components": [
+        {
+          "key": "syndication",
+          "label": "Syndication",
+          "score": 50,
+          "weight": 15,
+          "included": true,
+          "effective_weight": 33.3,
+          "contribution": 16.7
+        },
+        {
+          "key": "performance",
+          "label": "Performance/Intelligence",
+          "score": null,
+          "weight": 40,
+          "included": false,
+          "effective_weight": 0,
+          "contribution": null
+        },
+        {
+          "key": "openness",
+          "label": "Openness/Morality",
+          "score": 60,
+          "weight": 30,
+          "included": true,
+          "effective_weight": 66.7,
+          "contribution": 40
+        },
+        {
+          "key": "research",
+          "label": "Citation/Research",
+          "score": null,
+          "weight": 15,
+          "included": false,
+          "effective_weight": 0,
+          "contribution": null
+        }
+      ],
+      "note": "Weighted mean of the available scorecard axes. Missing axes are excluded, not treated as zero. Coverage is shown so a sparse score is not mistaken for a complete one."
+    },
+    "openness_morality": {
+      "score": 60,
+      "tier": "shared",
+      "note": "The score counts only what the record can currently evidence. Unchecked training data and code add nothing; they are not treated as closed.",
+      "components": [
+        {
+          "label": "Weights",
+          "value": "open-weight",
+          "points": 50,
+          "max": 50
+        },
+        {
+          "label": "Training data",
+          "value": "unknown",
+          "points": 0,
+          "max": 25
+        },
+        {
+          "label": "Training code",
+          "value": "unknown",
+          "points": 0,
+          "max": 15
+        },
+        {
+          "label": "Licence",
+          "value": "mit",
+          "points": 10,
+          "max": 10
+        }
+      ]
+    },
+    "performance": {
+      "score": null,
+      "basis": null,
+      "match": null,
+      "inherited_from": null,
+      "benchmarks": [],
+      "own_benchmarks": [],
+      "metric": null,
+      "source": null,
+      "as_of": null,
+      "note": "Not measured. No current benchmark is recorded."
+    },
+    "research_citation": {
+      "score": null,
+      "basis": null,
+      "benchmarks": [],
+      "source": null,
+      "as_of": null,
+      "note": "Not measured. No current research benchmark is recorded.",
+      "citation": "not measured"
+    },
+    "syndication": {
+      "score": 5,
+      "max": 10,
+      "band": "moderate",
+      "note": "Independent listings, not quality. The model's own host has weight 0."
+    },
+    "as_of": "2026-12-28",
+    "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
+    "source": "internal://democratic-ai/scorecard-v2"
+  }
+}

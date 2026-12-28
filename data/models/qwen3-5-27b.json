@@ -94,9 +94,11 @@
       "orcarouter",
       "phala",
       "requesty",
+      "saygm",
       "siliconflow",
       "siliconflow-cn",
       "tokenharbor",
+      "trustedrouter",
       "watt"
     ],
     "provider_models": {
@@ -145,9 +147,9 @@
           "id": "Qwen/Qwen3.5-27B-TEE",
           "name": "Qwen3.5 27B TEE",
           "cost": {
-            "input": 0.18,
-            "output": 1.5,
-            "cache_read": 0.018
+            "input": 0.225,
+            "output": 1.88,
+            "cache_read": 0.05625
           }
         }
       ],
@@ -176,14 +178,12 @@
           "id": "qwen3-5-27b",
           "name": "Qwen3.5 27B",
           "cost": {
-            "input": 0.086,
-            "output": 0.688,
-            "cache_read": 0.086,
+            "input": 0.13,
+            "output": 1,
             "tiers": [
               {
-                "input": 0.258,
-                "output": 2.064,
-                "cache_read": 0.258,
+                "input": 0.29,
+                "output": 2.3,
                 "tier": {
                   "type": "context",
                   "size": 128000
@@ -218,9 +218,17 @@
           "id": "qwen/qwen3.5-27b",
           "name": "Qwen3.5 27B",
           "cost": {
-            "input": 0.18,
-            "output": 1.5,
-            "cache_read": 0.018
+            "input": 0.26,
+            "output": 2.6
+          }
+        },
+        {
+          "id": "qwen/qwen3.5-27b:tee",
+          "name": "Qwen: Qwen3.5-27B (TEE)",
+          "cost": {
+            "input": 0.225,
+            "output": 1.88,
+            "cache_read": 0.05625
           }
         }
       ],
@@ -270,18 +278,18 @@
           "id": "qwen/qwen3.5-27b",
           "name": "Qwen3.5 27B",
           "cost": {
-            "input": 0.18,
-            "output": 1.5,
-            "cache_read": 0.018
+            "input": 0.225,
+            "output": 1.88,
+            "cache_read": 0.05625
           }
         },
         {
           "id": "qwen/qwen3.5-27b:thinking",
           "name": "Qwen3.5 27B Thinking",
           "cost": {
-            "input": 0.18,
-            "output": 1.5,
-            "cache_read": 0.018
+            "input": 0.225,
+            "output": 1.88,
+            "cache_read": 0.05625
           }
         }
       ],
@@ -302,6 +310,15 @@
           "cost": {
             "input": 0.26,
             "output": 2.6
+          }
+        },
+        {
+          "id": "qwen/qwen3.5-27b:tee",
+          "name": "Qwen3.5-27B (TEE)",
+          "cost": {
+            "input": 0.225,
+            "output": 1.88,
+            "cache_read": 0.05625
           }
         }
       ],
@@ -346,6 +363,17 @@
           }
         }
       ],
+      "saygm": [
+        {
+          "id": "qwen3.5-27b-tee",
+          "name": "Qwen3.5 27B TEE",
+          "cost": {
+            "input": 0.3,
+            "output": 2.4,
+            "cache_read": 0.3
+          }
+        }
+      ],
       "siliconflow": [
         {
           "id": "Qwen/Qwen3.5-27B",
@@ -383,6 +411,16 @@
           "cost": {
             "input": 0.3,
             "output": 2.4
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "qwen/qwen3.5-27b",
+          "name": "Qwen3.5-27B",
+          "cost": {
+            "input": 0.26375,
+            "output": 2.11
           }
         }
       ],
@@ -426,18 +464,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -547,7 +585,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

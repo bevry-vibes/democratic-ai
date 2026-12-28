@@ -103,6 +103,7 @@
       "siliconflow",
       "siliconflow-cn",
       "stepping-stone",
+      "trustedrouter",
       "venice",
       "watt"
     ],
@@ -219,12 +220,10 @@
           "cost": {
             "input": 0.057,
             "output": 0.459,
-            "cache_read": 0.057,
             "tiers": [
               {
                 "input": 0.229,
                 "output": 1.835,
-                "cache_read": 0.229,
                 "tier": {
                   "type": "context",
                   "size": 128000
@@ -260,9 +259,9 @@
           "id": "qwen/qwen3.5-35b-a3b",
           "name": "Qwen3.5 35B-A3B",
           "cost": {
-            "input": 0.065,
-            "output": 0.75,
-            "cache_read": 0.0325
+            "input": 0.14,
+            "output": 1,
+            "cache_read": 0.05
           }
         }
       ],
@@ -421,6 +420,17 @@
           }
         }
       ],
+      "trustedrouter": [
+        {
+          "id": "qwen/qwen3.5-35b-a3b",
+          "name": "Qwen3.5-35B-A3B",
+          "cost": {
+            "input": 0.1477,
+            "output": 1.055,
+            "cache_read": 0.05275
+          }
+        }
+      ],
       "venice": [
         {
           "id": "qwen3-5-35b-a3b",
@@ -472,18 +482,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -593,7 +603,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

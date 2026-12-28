@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "thinking-machines-lab",
   "released": "2026-11-04",
-  "summary": "Inkling 2 Small, free for a limited time",
+  "summary": "Multimodal MoE reasoning model (594B total, 17B active) for agentic coding, vision, and knowledge work",
   "tags": [
     "task:image-understanding",
     "task:reasoning",
@@ -18,6 +18,7 @@
     "domain:vision",
     "modality:image",
     "modality:text",
+    "access:cloudflare",
     "access:opencode",
     "access:openrouter",
     "access:python",
@@ -36,6 +37,7 @@
       "text"
     ],
     "runtimes": [
+      "cloudflare",
       "opencode",
       "openrouter",
       "python"
@@ -73,12 +75,21 @@
     "models_dev": "https://models.dev/models/thinkingmachines/inkling-2-small",
     "agent_detect": "https://agent-detect.bevry.me/model/inkling2small",
     "providers": [
+      "abacus",
+      "cerebras",
+      "cloudflare-workers-ai",
+      "concentrate",
       "cortecs",
       "deepinfra",
+      "digitalocean",
       "edenai",
+      "ezkielyna",
       "fireworks-ai",
       "huggingface",
+      "inference-coop",
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
       "nano-gpt",
       "nebius",
       "nvidia",
@@ -90,16 +101,61 @@
       "tinfoil",
       "togetherai",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ],
     "provider_models": {
+      "abacus": [
+        {
+          "id": "thinkingmachines/Inkling-2-Small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.6,
+            "output": 2,
+            "cache_read": 0.06
+          }
+        }
+      ],
+      "cerebras": [
+        {
+          "id": "inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.19,
+            "output": 1.5,
+            "cache_read": 0.19
+          }
+        }
+      ],
+      "cloudflare-workers-ai": [
+        {
+          "id": "@cf/thinkingmachines/inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.1
+          }
+        }
+      ],
+      "concentrate": [
+        {
+          "id": "inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.1
+          }
+        }
+      ],
       "cortecs": [
         {
           "id": "inkling-2-small",
           "name": "Inkling 2 Small",
           "cost": {
             "input": 0.306,
-            "output": 1.023,
+            "output": 1.021,
             "cache_read": 0.061
           }
         }
@@ -109,9 +165,20 @@
           "id": "thinkingmachines/Inkling-2-Small",
           "name": "Inkling 2 Small",
           "cost": {
-            "input": 0.285,
-            "output": 0.95,
-            "cache_read": 0.0285
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "digitalocean": [
+        {
+          "id": "inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
           }
         }
       ],
@@ -120,9 +187,20 @@
           "id": "inkling-2-small",
           "name": "Inkling 2 Small",
           "cost": {
-            "input": 0.285,
-            "output": 0.95,
-            "cache_read": 0.0285
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "ezkielyna": [
+        {
+          "id": "inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.724,
+            "output": 2.41331,
+            "cache_read": 0.0724
           }
         }
       ],
@@ -148,14 +226,109 @@
           }
         }
       ],
+      "inference-coop": [
+        {
+          "id": "tinfoil/inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        }
+      ],
       "kilo": [
         {
           "id": "thinkingmachines/inkling-2-small",
           "name": "Thinking Machines: Inkling 2 Small",
           "cost": {
-            "input": 0.075,
-            "output": 0.25,
-            "cache_read": 0.015
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small:tee",
+          "name": "Thinking Machines: Inkling 2 Small (TEE)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "llmgateway": [
+        {
+          "id": "inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "llmgateway-providers": [
+        {
+          "id": "cerebras/inkling-2-small",
+          "name": "Inkling 2 Small (Cerebras)",
+          "cost": {
+            "input": 0.19,
+            "output": 1.5
+          }
+        },
+        {
+          "id": "cloudflare/inkling-2-small",
+          "name": "Inkling 2 Small (Cloudflare)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.1
+          }
+        },
+        {
+          "id": "deepinfra/inkling-2-small",
+          "name": "Inkling 2 Small (DeepInfra)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "fireworks/inkling-2-small",
+          "name": "Inkling 2 Small (Fireworks AI)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "prime-intellect/inkling-2-small",
+          "name": "Inkling 2 Small (Prime Intellect)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "reka-ai/inkling-2-small",
+          "name": "Inkling 2 Small (reka-ai)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "together-ai/inkling-2-small",
+          "name": "Inkling 2 Small (Together AI)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
           }
         }
       ],
@@ -166,6 +339,15 @@
           "cost": {
             "input": 0.3,
             "output": 1,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
             "cache_read": 0.03
           }
         }
@@ -223,6 +405,15 @@
             "output": 0.5,
             "cache_read": 0.03
           }
+        },
+        {
+          "id": "thinkingmachines/inkling-2-small:tee",
+          "name": "Inkling 2 Small (TEE)",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
         }
       ],
       "prime": [
@@ -265,6 +456,15 @@
             "output": 1,
             "cache_read": 0.03
           }
+        },
+        {
+          "id": "thinkingmachines/Inkling-2-Small:peft:262144:serving",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.03
+          }
         }
       ],
       "tinfoil": [
@@ -297,6 +497,17 @@
             "input": 0.3,
             "output": 1,
             "cache_read": 0.03
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "thinkingmachines/inkling-2-small",
+          "name": "Inkling 2 Small",
+          "cost": {
+            "input": 0.3165,
+            "output": 1.055,
+            "cache_read": 0.03165
           }
         }
       ],
@@ -348,7 +559,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [
     {
@@ -378,11 +589,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
@@ -508,7 +719,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

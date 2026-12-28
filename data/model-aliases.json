@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-29",
   "note": "When a release is the same model under a new name, or a later update of the same lineage, the older record folds into the canonical page. The alias keeps a redirect and a release-history entry. A build is still a build, never a model page.",
   "aliases": [
     {
       "id": "deepseek-v4-flash-vision-exp",
-      "canonical_id": "deepseek-v4-1-flash-1017",
+      "canonical_id": "deepseek-v4-1-flash-1214",
       "hugging_face": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-      "canonical_hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "canonical_hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "relation": "legacy name",
       "note": "The 1017 release now serves the deepseek-v4-flash-vision-exp API name."
     },
     {
       "id": "deepseek-v4-1-flash",
-      "canonical_id": "deepseek-v4-1-flash-1017",
+      "canonical_id": "deepseek-v4-1-flash-1214",
       "hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "canonical_hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "canonical_hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "relation": "previous release",
-      "note": "1017 is the 17 October 2026 update of V4.1 Flash."
+      "note": "1214 is the 14 December 2026 update of V4.1 Flash; 1017 was the 17 October update."
     },
     {
       "id": "ling-3-1-flash",
@@ -66,6 +66,38 @@
       "canonical_hugging_face": "fishaudio/drama-3",
       "relation": "previous release",
       "note": "Drama 3 is Fish Audio's next-generation TTS; S2 Pro remains available under the same research licence."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "canonical_id": "deepseek-v4-1-flash-1214",
+      "hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "canonical_hugging_face": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "relation": "previous release",
+      "note": "1017 is the 17 October 2026 update; 1214 is the December update of the same line."
+    },
+    {
+      "id": "muse-glimmer-30b",
+      "canonical_id": "muse-glimmer-1-5-30b",
+      "hugging_face": "meta-models/Muse-Glimmer-30B",
+      "canonical_hugging_face": "meta-models/Muse-Glimmer-1.5-30B",
+      "relation": "previous release",
+      "note": "Muse Glimmer 1.5 is the December 2026 update of the 30B model, built on the Muse Glimmer 1.0 architecture with stronger agentic, coding, and reasoning capabilities."
+    },
+    {
+      "id": "loyal-puli-30b",
+      "canonical_id": "loyal-puli-1-5-30b",
+      "hugging_face": "LoyalAI/Loyal-Puli-30B",
+      "canonical_hugging_face": "LoyalAI/Loyal-Puli-1.5-30B",
+      "relation": "previous release",
+      "note": "Loyal Puli 1.5 is built on Muse Glimmer 1.5 and replaces Puli 1.0 (Loyal-Puli-30B, built on Muse Glimmer 30B) at the same 6.9 GB size."
+    },
+    {
+      "id": "fusealign",
+      "canonical_id": "zyphra-fusealign-v2",
+      "hugging_face": "Zyphra/fusealign",
+      "canonical_hugging_face": "Zyphra/zyphra-fusealign-v2",
+      "relation": "previous release",
+      "note": "FuseAlign multilingual v2 fine-tunes the v1 noisy student on hand-segmented Dutch and merges it back into v1."
     }
   ]
 }

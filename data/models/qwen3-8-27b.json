@@ -77,6 +77,7 @@
     "models_dev": "https://models.dev/models/alibaba/qwen3.8-27b",
     "agent_detect": "https://agent-detect.bevry.me/model/qwen3827b",
     "providers": [
+      "abacus",
       "adaption",
       "aiand",
       "aimlapi",
@@ -92,20 +93,17 @@
       "commandcode",
       "concentrate",
       "cortecs",
+      "crusoe",
       "deepinfra",
       "doubleword",
       "edenai",
       "empiriolabs",
       "engy",
-      "entrim",
       "evroc",
-      "fortytwo",
       "graphn",
       "groq",
-      "hetzner",
       "huggingface",
       "hyper",
-      "keln",
       "kilo",
       "klavo",
       "kosmik",
@@ -114,6 +112,7 @@
       "llmgateway-providers",
       "lyceum",
       "merge-gateway",
+      "modelscope",
       "modular",
       "munito",
       "munito-eu",
@@ -132,8 +131,10 @@
       "phala",
       "powerspring",
       "prime",
+      "qvac",
       "regolo-ai",
       "runinfra",
+      "sarvam",
       "saygm",
       "scaleway",
       "siliconflow-cn",
@@ -146,6 +147,7 @@
       "thinkingmachines",
       "tokenharbor",
       "tokenwatt",
+      "trustedrouter",
       "trustedtokens",
       "venice",
       "vercel",
@@ -154,6 +156,16 @@
       "wandb"
     ],
     "provider_models": {
+      "abacus": [
+        {
+          "id": "Qwen/Qwen3.8-27B",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.45,
+            "output": 3.2
+          }
+        }
+      ],
       "adaption": [
         {
           "id": "qwen3.8-27b",
@@ -265,18 +277,18 @@
           "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
           "name": "Qwen3.8 27B Uncensored TEE",
           "cost": {
-            "input": 0.039,
-            "output": 1.25,
-            "cache_read": 0.0039
+            "input": 0.1,
+            "output": 2,
+            "cache_read": 0.05
           }
         },
         {
           "id": "Qwen/Qwen3.8-27B-TEE",
           "name": "Qwen3.8 27B TEE",
           "cost": {
-            "input": 0.034,
-            "output": 1.25,
-            "cache_read": 0.0034
+            "input": 0.075,
+            "output": 1.56,
+            "cache_read": 0.0204
           }
         }
       ],
@@ -318,9 +330,20 @@
           "id": "qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.1,
-            "output": 0.4,
-            "cache_read": 0.04
+            "input": 0.102,
+            "output": 0.408,
+            "cache_read": 0.041
+          }
+        }
+      ],
+      "crusoe": [
+        {
+          "id": "Qwen/Qwen3.8-27B",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.25,
+            "output": 2,
+            "cache_read": 0.15
           }
         }
       ],
@@ -380,17 +403,6 @@
           }
         }
       ],
-      "entrim": [
-        {
-          "id": "Qwen/Qwen3.8-27B",
-          "name": "Qwen3.8 27B",
-          "cost": {
-            "input": 0.1,
-            "output": 0.4,
-            "cache_read": 0.04
-          }
-        }
-      ],
       "evroc": [
         {
           "id": "Qwen/Qwen3.8-27B",
@@ -398,17 +410,6 @@
           "cost": {
             "input": 0.87,
             "output": 3.5
-          }
-        }
-      ],
-      "fortytwo": [
-        {
-          "id": "qwen/qwen3.8-27b",
-          "name": "Qwen3.8 27B",
-          "cost": {
-            "input": 0.425,
-            "output": 2.55,
-            "cache_read": 0.085
           }
         }
       ],
@@ -430,17 +431,6 @@
           "cost": {
             "input": 0.8,
             "output": 4
-          }
-        }
-      ],
-      "hetzner": [
-        {
-          "id": "Qwen3.8-27B",
-          "name": "Qwen3.8-27B",
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cache_read": 0
           }
         }
       ],
@@ -466,25 +456,23 @@
           }
         }
       ],
-      "keln": [
-        {
-          "id": "qwen/qwen3.8-27b",
-          "name": "Qwen3.8 27B",
-          "cost": {
-            "input": 0.5,
-            "output": 3.2,
-            "cache_read": 0.15
-          }
-        }
-      ],
       "kilo": [
         {
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.034,
+            "input": 0.5,
+            "output": 3,
+            "cache_read": 0.1
+          }
+        },
+        {
+          "id": "qwen/qwen3.8-27b:tee",
+          "name": "Qwen: Qwen3.8 27B (TEE)",
+          "cost": {
+            "input": 0.04,
             "output": 1.25,
-            "cache_read": 0.0034
+            "cache_read": 0.01632
           }
         }
       ],
@@ -515,9 +503,9 @@
           "id": "qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.08,
-            "output": 0.525,
-            "cache_read": 0.0525
+            "input": 0.133875,
+            "output": 0.39375,
+            "cache_read": 0.0357
           }
         }
       ],
@@ -560,6 +548,15 @@
             "output": 3,
             "cache_read": 0.085
           }
+        },
+        {
+          "id": "prime-intellect/qwen3.8-27b",
+          "name": "Qwen3.8 27B (Prime Intellect)",
+          "cost": {
+            "input": 0.24,
+            "output": 2.2,
+            "cache_read": 0.05
+          }
         }
       ],
       "lyceum": [
@@ -581,6 +578,16 @@
             "input": 0.4,
             "output": 3,
             "cache_read": 0.05
+          }
+        }
+      ],
+      "modelscope": [
+        {
+          "id": "Qwen/Qwen3.8-27B",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0,
+            "output": 0
           }
         }
       ],
@@ -722,9 +729,9 @@
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.1755,
-            "output": 0.819,
-            "cache_read": 0.0468
+            "input": 0.26,
+            "output": 1.82,
+            "cache_read": 0.195
           }
         }
       ],
@@ -758,6 +765,15 @@
             "input": 0.06,
             "output": 1.96,
             "cache_read": 0.059
+          }
+        },
+        {
+          "id": "qwen/qwen3.8-27b:tee",
+          "name": "Qwen3.8 27B (TEE)",
+          "cost": {
+            "input": 0.04,
+            "output": 1.25,
+            "cache_read": 0.01632
           }
         }
       ],
@@ -804,6 +820,15 @@
       ],
       "phala": [
         {
+          "id": "phala/qwen3.8-27b-uncensored",
+          "name": "Qwen3.8 27B Uncensored",
+          "cost": {
+            "input": 0.3,
+            "output": 1.5,
+            "cache_read": 0.05
+          }
+        },
+        {
           "id": "qwen/qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
@@ -844,13 +869,23 @@
           }
         }
       ],
+      "qvac": [
+        {
+          "id": "qwen3.8-27b",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ],
       "regolo-ai": [
         {
           "id": "qwen3.8-27b",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.58,
-            "output": 2.42
+            "input": 0.54,
+            "output": 3.68
           }
         }
       ],
@@ -865,10 +900,39 @@
           }
         }
       ],
+      "sarvam": [
+        {
+          "id": "qwen38-27b",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.19148936,
+            "output": 2.44680851,
+            "cache_read": 0.05319149
+          }
+        }
+      ],
       "saygm": [
         {
           "id": "qwen3.8-27b",
           "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.5,
+            "output": 3,
+            "cache_read": 0.1
+          }
+        },
+        {
+          "id": "qwen3.8-27b-tee",
+          "name": "Qwen3.8 27B TEE",
+          "cost": {
+            "input": 0.31724,
+            "output": 2.3793,
+            "cache_read": 0.031724
+          }
+        },
+        {
+          "id": "qwen3.8-27b-uncensored-tee",
+          "name": "Qwen3.8 27B Uncensored TEE",
           "cost": {
             "input": 0.5,
             "output": 3,
@@ -938,8 +1002,8 @@
           "name": "Qwen3.8 27B",
           "cost": {
             "input": 0.45,
-            "output": 3.6,
-            "cache_read": 0.45
+            "output": 2.2,
+            "cache_read": 0.09
           }
         }
       ],
@@ -983,6 +1047,15 @@
             "output": 3.5,
             "cache_read": 0.1
           }
+        },
+        {
+          "id": "Qwen/Qwen3.8-27B:peft:262144:serving",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.5,
+            "output": 3.5,
+            "cache_read": 0.1
+          }
         }
       ],
       "tokenharbor": [
@@ -1005,6 +1078,17 @@
             "input": 0.06,
             "output": 2,
             "cache_read": 0.03
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen3.8 27B",
+          "cost": {
+            "input": 0.047475,
+            "output": 0.3376,
+            "cache_read": 0.015825
           }
         }
       ],
@@ -1052,7 +1136,7 @@
           "name": "Qwen3.8 27B",
           "cost": {
             "input": 0.06,
-            "output": 2.3,
+            "output": 1.96,
             "cache_read": 0.05
           }
         }
@@ -1062,8 +1146,8 @@
           "id": "Qwen/Qwen3.8-27B",
           "name": "Qwen3.8 27B",
           "cost": {
-            "input": 0.4,
-            "output": 3,
+            "input": 0.2,
+            "output": 1.25,
             "cache_read": 0.15
           }
         }
@@ -1105,7 +1189,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [
     {
@@ -1285,11 +1369,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "16 builds are attached.",
   "scorecard": {
     "overall": {
@@ -1421,7 +1505,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

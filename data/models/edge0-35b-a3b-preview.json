@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "edge0-ai",
   "released": "2026-09-08",
-  "summary": "",
+  "summary": "Edge0-35b-a3b Preview Edge0 website A 35B-class sparse MoE that runs in phone-class memory. 3 GiB active memory · 15 tok/s · 4-bit Native engines on iOS · macOS · Android · Windows. Edge0-35b-a3b — a 35B MoE LLM that runs at viable speed in under 3 GiB of active memory, via the edge0 streaming inference framework.",
   "tags": [
     "task:text-generation",
     "domain:language",
@@ -69,10 +69,17 @@
     "gated": null
   },
   "syndication": {
-    "score": 0,
-    "points": 0,
-    "band": "self-only",
+    "score": 1,
+    "points": 1,
+    "band": "weak",
     "sources": [
+      {
+        "id": "research",
+        "url": "https://arxiv.org/abs/2609.18063",
+        "weight": 1,
+        "kind": "research",
+        "self": false
+      },
       {
         "id": "hugging-face",
         "url": "https://huggingface.co/Edge0/Edge0-35B-A3B-preview",
@@ -81,22 +88,22 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Edge0/Edge0-35B-A3B-preview",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
-      "score": 40,
+      "score": 43.3,
       "coverage": 2,
       "weights": {
         "syndication": 15,
@@ -108,11 +115,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 0,
+          "score": 10,
           "weight": 15,
           "included": true,
           "effective_weight": 33.3,
-          "contribution": 0
+          "contribution": 3.3
         },
         {
           "key": "performance",
@@ -197,12 +204,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 0,
+      "score": 1,
       "max": 10,
-      "band": "self-only",
+      "band": "weak",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

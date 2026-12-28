@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:github.com,2008:https://github.com/cline/cline/releases</id>
+  <link type="text/html" rel="alternate" href="https://github.com/cline/cline/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://github.com/cline/cline/releases.atom"/>
+  <title>Release notes from cline</title>
+  <updated>2026-12-16T19:26:01Z</updated>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/v4.1.30</id>
+    <updated>2026-12-16T20:55:46Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/v4.1.30"/>
+    <title>v4.1.30</title>
+    <content type="html">&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body. The banner is one clickable strip that links to the announcement.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/v4.1.29...v4.1.30&quot;&gt;&lt;tt&gt;v4.1.29...v4.1.30&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/v4.1.29</id>
+    <updated>2026-12-16T17:34:40Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/v4.1.29"/>
+    <title>v4.1.29</title>
+    <content type="html">&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Settings has a &lt;strong&gt;Local Models&lt;/strong&gt; tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it.&lt;/li&gt;
+&lt;li&gt;Local Models: each downloaded model has a context length slider, any model can be downloaded by name or by pasting a Hugging Face link, and the runtime&#39;s server URL and API key can be set from the tab.&lt;/li&gt;
+&lt;li&gt;Onboarding has a &lt;strong&gt;Run local model&lt;/strong&gt; option.&lt;/li&gt;
+&lt;li&gt;Cline now asks before starting in a folder you haven&#39;t trusted, since a folder&#39;s rules, skills, hooks and plugins load automatically. In a multi-root window it asks about each folder, and hooks from an untrusted folder are not loaded.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Skills: the model now sees each skill&#39;s description, and can resolve files a skill refers to relative to the skill&#39;s folder.&lt;/li&gt;
+&lt;li&gt;Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. Default models change for 90 providers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Scrolling up in the chat with the keyboard no longer gets yanked back to the bottom while Cline is working. End turns auto-scroll back on.&lt;/li&gt;
+&lt;li&gt;Compaction summaries keep the output of &lt;code&gt;run_commands&lt;/code&gt; and &lt;code&gt;read_files&lt;/code&gt;. Before, the summarizer saw those results as empty.&lt;/li&gt;
+&lt;li&gt;Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/v4.1.28...v4.1.29&quot;&gt;&lt;tt&gt;v4.1.28...v4.1.29&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/ui/v0.2.3</id>
+    <updated>2026-12-16T16:21:26Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fui%2Fv0.2.3"/>
+    <title>sdk/ui/v0.2.3</title>
+    <content type="html">&lt;p&gt;@cline/ui@0.2.3&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/shared/v0.2.3</id>
+    <updated>2026-12-16T16:21:14Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fshared%2Fv0.2.3"/>
+    <title>sdk/shared/v0.2.3</title>
+    <content type="html">&lt;p&gt;@cline/shared@0.2.3&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/sdk/v0.2.3</id>
+    <updated>2026-12-16T16:21:39Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.2.3"/>
+    <title>SDK v0.2.3</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Local model management moved into the SDK. &lt;code&gt;@cline/core&lt;/code&gt; exports &lt;code&gt;getLocalModelsStatus&lt;/code&gt;, &lt;code&gt;LOCAL_RUNTIME_BACKENDS&lt;/code&gt;, &lt;code&gt;startLocalModelPull&lt;/code&gt; and &lt;code&gt;cancelLocalModelPull&lt;/code&gt; for Ollama and LM Studio. &lt;code&gt;@cline/shared&lt;/code&gt; exports &lt;code&gt;LOCAL_MODEL_CATALOG&lt;/code&gt;, &lt;code&gt;evaluateLocalModelFit&lt;/code&gt; and &lt;code&gt;getRecommendedLocalModel&lt;/code&gt;. &lt;code&gt;@cline/core&lt;/code&gt; now depends on &lt;code&gt;ollama&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;@cline/shared/storage&lt;/code&gt; adds a trusted-folder allow list: &lt;code&gt;isWorkspaceTrusted&lt;/code&gt;, &lt;code&gt;trustWorkspace&lt;/code&gt; and &lt;code&gt;resolveTrustedWorkspacesPath&lt;/code&gt;. Trust applies to the exact folder, not its children. Folders inside Cline&#39;s own directories are always trusted&lt;/li&gt;
+&lt;li&gt;The skills tool now lists each skill&#39;s description, and every skill&#39;s instructions start with a &lt;code&gt;&amp;lt;skill-root&amp;gt;&lt;/code&gt; tag so the model can resolve the skill&#39;s relative paths. Before, only agent-plugin skills had it. Derived session titles skip the tag&lt;/li&gt;
+&lt;li&gt;Compaction summaries keep structured tool results such as &lt;code&gt;run_commands&lt;/code&gt; and &lt;code&gt;read_files&lt;/code&gt; output. Before, the summarizer saw them as empty. Nested image payloads are left out&lt;/li&gt;
+&lt;li&gt;Anthropic: the prompt cache now advances through tool loops. Before, every tool-result turn after the last user message was re-sent uncached&lt;/li&gt;
+&lt;li&gt;Bedrock: the prompt-cache checkpoint now advances through tool results&lt;/li&gt;
+&lt;li&gt;The Dify provider is vendored into &lt;code&gt;@cline/llms&lt;/code&gt;, so installing it no longer pulls in &lt;code&gt;undici&lt;/code&gt; 5.29.0 or &lt;code&gt;@fastify/busboy&lt;/code&gt; 2.1.1. Dify requests and attachment uploads now use the caller&#39;s &lt;code&gt;fetch&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;Refreshed the bundled model catalog. Adds AMD Token Lab, Gnani AI, Kimchi Inference, Respan, SayGM, SubQ, Tencent Token Plan (International) and Token Harbor. Drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads &lt;code&gt;COPILOT_GITHUB_TOKEN&lt;/code&gt; instead of &lt;code&gt;GITHUB_TOKEN&lt;/code&gt;. Base URLs change for Alibaba Token Plan (both regions) and Inference. Default models change for 90 providers. The Cline list drops &lt;code&gt;reflection/beam-free&lt;/code&gt;, and ClinePass drops Muse Spark 1.3 Contributor&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/sdk/sdk/v0.2.2...sdk/sdk/v0.2.3&quot;&gt;&lt;tt&gt;sdk/sdk/v0.2.2...sdk/sdk/v0.2.3&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/llms/v0.2.3</id>
+    <updated>2026-12-16T16:21:17Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fllms%2Fv0.2.3"/>
+    <title>sdk/llms/v0.2.3</title>
+    <content type="html">&lt;p&gt;@cline/llms@0.2.3&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/core/v0.2.3</id>
+    <updated>2026-12-16T16:21:22Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fcore%2Fv0.2.3"/>
+    <title>sdk/core/v0.2.3</title>
+    <content type="html">&lt;p&gt;@cline/core@0.2.3&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/sdk/agents/v0.2.3</id>
+    <updated>2026-12-16T16:21:19Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/sdk%2Fagents%2Fv0.2.3"/>
+    <title>sdk/agents/v0.2.3</title>
+    <content type="html">&lt;p&gt;@cline/agents@0.2.3&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/desktop-v0.0.52</id>
+    <updated>2026-12-16T17:10:27Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/desktop-v0.0.52"/>
+    <title>Desktop v0.0.52</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;Local Models: downloaded models now come first and run from there. Each has a context length slider. You can download any model by name or by pasting a Hugging Face link, and catalog models link to their page&lt;/li&gt;
+&lt;li&gt;Local Models: set a runtime&#39;s server URL and API key from the page, under the runtime picker&lt;/li&gt;
+&lt;li&gt;Switching to a local model unloads the previous one first. On Ollama, the app now says when a model didn&#39;t load for lack of memory&lt;/li&gt;
+&lt;li&gt;Onboarding has a &lt;strong&gt;Run local model&lt;/strong&gt; card that finishes setup and opens the Local Models page&lt;/li&gt;
+&lt;li&gt;Cline now asks before starting in a folder you haven&#39;t trusted, since a folder&#39;s rules, skills, hooks and plugins load automatically. The app&#39;s launch folder only becomes the default workspace if it is already trusted&lt;/li&gt;
+&lt;li&gt;Switching from a reasoning model to one without reasoning support now clears the thinking level. Before, Ollama rejected the run with &lt;code&gt;&quot;&amp;lt;model&amp;gt;&quot; does not support thinking&lt;/code&gt; until the page was reloaded&lt;/li&gt;
+&lt;li&gt;Skills: the model now sees each skill&#39;s description, and can resolve files a skill refers to relative to the skill&#39;s folder&lt;/li&gt;
+&lt;li&gt;Compaction summaries keep the output of &lt;code&gt;run_commands&lt;/code&gt; and &lt;code&gt;read_files&lt;/code&gt;. Before, the summarizer saw those results as empty&lt;/li&gt;
+&lt;li&gt;Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached&lt;/li&gt;
+&lt;li&gt;Security: Next.js updated to 16.4.6&lt;/li&gt;
+&lt;li&gt;Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. Default models change for 90 providers&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/desktop-v0.0.51...desktop-v0.0.52&quot;&gt;&lt;tt&gt;desktop-v0.0.51...desktop-v0.0.52&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:github.com,2008:Repository/824874689/cli-v3.0.77</id>
+    <updated>2026-12-16T16:42:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/cline/cline/releases/tag/cli-v3.0.77"/>
+    <title>CLI v3.0.77</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;New &lt;code&gt;cline local&lt;/code&gt; command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it. &lt;code&gt;--json&lt;/code&gt; or a non-terminal prints the same information&lt;/li&gt;
+&lt;li&gt;The same screen opens from &lt;code&gt;/settings&lt;/code&gt; → Local models, and from Run local model in the first-run welcome menu&lt;/li&gt;
+&lt;li&gt;Cline now asks before starting in a folder you haven&#39;t trusted, since a folder&#39;s rules, skills, hooks and plugins load automatically. Non-interactive runs in an untrusted folder exit 1. Set &lt;code&gt;CLINE_TRUST_WORKSPACE=1&lt;/code&gt; to allow them in CI and scripts&lt;/li&gt;
+&lt;li&gt;Skills: the model now sees each skill&#39;s description, and can resolve files a skill refers to relative to the skill&#39;s folder&lt;/li&gt;
+&lt;li&gt;Compaction summaries keep the output of &lt;code&gt;run_commands&lt;/code&gt; and &lt;code&gt;read_files&lt;/code&gt;. Before, the summarizer saw those results as empty&lt;/li&gt;
+&lt;li&gt;Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached&lt;/li&gt;
+&lt;li&gt;Security: &lt;code&gt;npm install cline&lt;/code&gt; no longer installs &lt;code&gt;undici&lt;/code&gt; 5.29.0. Dify requests now go through your proxy settings&lt;/li&gt;
+&lt;li&gt;Refreshed the model catalog. Adds 8 providers and drops AI21 Labs, Clarifai, Jad AI and LLM Tech. GitHub Copilot now reads &lt;code&gt;COPILOT_GITHUB_TOKEN&lt;/code&gt; instead of &lt;code&gt;GITHUB_TOKEN&lt;/code&gt;. Default models change for 90 providers&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Full Changelog&lt;/strong&gt;: &lt;a class=&quot;commit-link&quot; href=&quot;https://github.com/cline/cline/compare/cli-v3.0.76...cli-v3.0.77&quot;&gt;&lt;tt&gt;cli-v3.0.76...cli-v3.0.77&lt;/tt&gt;&lt;/a&gt;&lt;/p&gt;</content>
+    <author>
+      <name>github-actions[bot]</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.githubusercontent.com/in/15368?s=60&amp;v=4"/>
+  </entry>
+</feed>

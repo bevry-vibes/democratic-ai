@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-29",
   "note": "Curated one-line descriptions for seeded roots whose cards do not yield a clean opening sentence.",
   "summaries": {
     "google/madlad400-3b-mt": "MADLAD-400-3B-MT is a multilingual machine translation model based on T5, trained on 1 trillion tokens across more than 450 languages.",
@@ -64,6 +64,23 @@
     "Trelis/Cluas": "Cluas (v0) is Trelis's 2.0B Irish and English ASR model, fine-tuned from Qwen3-ASR-1.7B with full Irish orthography and automatic language detection.",
     "FunAudioLLM/Search-ASR": "Search-ASR is Qwen Audio's 31.7B speech agent that searches the web to verify entity spellings while transcribing emerging and long-tail names.",
     "antdigital-ai/LingDT-Decision-Fast-1.0": "LingDT-Decision-Fast-1.0 is Ant Digital's non-autoregressive decision model built on Ling-3.0-tiny for structured information extraction and agent routing; the weights are open but the repository declares no licence.",
-    "Trelis/Duplex-text-2": "Duplex-Text-2 is Trelis's live, streaming 80 ms multilingual full-duplex text and tool-calling backbone, adapted from Qwen3.5-4B."
+    "Trelis/Duplex-text-2": "Duplex-Text-2 is Trelis's live, streaming 80 ms multilingual full-duplex text and tool-calling backbone, adapted from Qwen3.5-4B.",
+    "meta-models/Muse-Glimmer-1.5-30B": "Muse Glimmer 1.5 is Meta Superintelligence Labs' 30B open-weight multimodal model for agentic workflows and coding, built on the Muse Glimmer 1.0 architecture with stronger agentic, coding, reasoning, and local inference performance.",
+    "LoyalAI/Loyal-Puli-1.5-30B": "Loyal Puli 1.5 is Loyal AI's 30B ternary model for local assistants: a 6.9 GB build of Muse Glimmer 1.5 30B with thinking and tool use.",
+    "inworld/voice-isolator-v1.5": "Inworld Voice Isolator v1.5 is an Apache-2.0 48 kHz offline voice isolator with 131M parameters, replacing the offline v1 model while sharing the 58M v1 realtime checkpoint.",
+    "ideogram-ai/Ideogram-4.6-dev": "Ideogram 4.6 dev is Ideogram's gated image-generation and editing model, released under the non-commercial Ideogram 4.6 licence.",
+    "ideogram-ai/Ideogram-4.6-dev-prompt-enhancer": "Prompt enhancer for Ideogram 4.6, a fine-tune of Qwen3-VL-8B-Instruct under Apache-2.0, available behind Ideogram's gated access.",
+    "thinkingmachines/TML-d24-reward-seeker-research": "TML-d24-reward-seeker-research is a pre-final Thinking Machines research checkpoint fine-tuned from Inkling-2-Mini-Base under a non-commercial research licence, intended for safety, alignment, and interpretability research.",
+    "inclusionAI/Duo-1.2-distill": "Duo 1.2 distill is Ant Ling's full-duplex multimodal world model distilled for real-time audio-visual interaction.",
+    "inclusionAI/DT-OCR-1.0": "DT-OCR-1.0 is Ant Digital's lightweight 0.8B document OCR model for text, tables, and formulas, fine-tuned from Qwen3.5.",
+    "weightspacelabs/theta-200M": "Theta 200M is Weight Space Labs' 200M-parameter checkpoint of Theta, a foundation model of neural networks that encodes model weights into a differentiable latent space and decodes them back.",
+    "weightspacelabs/theta-1B": "Theta 1B is Weight Space Labs' 1B-parameter checkpoint of Theta, a foundation model of neural networks that encodes model weights into a differentiable latent space and decodes them back.",
+    "weightspacelabs/theta-3B": "Theta 3B is Weight Space Labs' 3B-parameter checkpoint of Theta, a foundation model of neural networks that encodes model weights into a differentiable latent space and decodes them back.",
+    "meituan-longcat/VGR-Searcher-9B": "VGR-Searcher-9B is Meituan LongCat's 9B multimodal web-search agent, applying reinforcement learning to the VGR-Searcher-9B-SFT fine-tune of Qwen3.5-9B.",
+    "meituan-longcat/LongCat-AudioDiT2-AR-2.5B": "LongCat-AudioDiT2 AR 2.5B is Meituan's block-autoregressive diffusion text-to-speech model with reward-fine-tuned and schedule checkpoints.",
+    "meituan-longcat/LongCat-AudioDiT2-NAR-3.5B": "LongCat-AudioDiT2 NAR 3.5B is Meituan's non-autoregressive diffusion text-to-speech model with reward-fine-tuned and schedule checkpoints.",
+    "inclusionAI/finerich_4B": "FineRich 4B is Ant Ling's vision-language model for reading text-rich images, OCR, visual grounding, and document understanding, with FRBench released alongside.",
+    "inclusionAI/finerich_8B": "FineRich 8B is Ant Ling's vision-language model for reading text-rich images, OCR, visual grounding, and document understanding, with FRBench released alongside.",
+    "inclusionAI/finerich_27B": "FineRich 27B is Ant Ling's vision-language model for reading text-rich images, OCR, visual grounding, and document understanding, with FRBench released alongside."
   }
 }

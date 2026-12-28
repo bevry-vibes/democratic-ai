@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-29",
   "x_list": {
     "id": "2084302656580034676",
     "name": "Democratic AI",
     "description": "AIs that are for the people, not empire",
     "url": "https://x.com/i/lists/2084302656580034676",
     "owner_id": "49753661",
-    "member_count": 62,
+    "member_count": 71,
     "private": false,
     "created_at": "2026-08-03T15:37:32.000Z",
-    "fetched_at": "2026-12-08"
+    "fetched_at": "2026-12-29"
   },
   "members": [
     {
@@ -685,9 +685,10 @@
         "model-lab"
       ],
       "x": [
+        "MiniMax__AI",
         "MiniMax_AI"
       ],
-      "x_url": "https://x.com/MiniMax_AI",
+      "x_url": "https://x.com/MiniMax__AI",
       "website": "https://www.minimax.io/",
       "hugging_face": "MiniMaxAI",
       "github": null,
@@ -697,9 +698,9 @@
       ],
       "contexts": [],
       "x_bio": "Code: @MiniMax_Code \nMiniMax Design: @Hailuo_AI\nAPI: https://t.co/fHRdSV73Hr\nM Plan: https://t.co/XfJWSyauda",
-      "x_followers": 131577,
-      "notes": "MiniMax model family.",
-      "verified_at": "2026-11-14",
+      "x_followers": 145891,
+      "notes": "MiniMax model family. The main X account renamed from @MiniMax_AI to @MiniMax__AI by December 2026.",
+      "verified_at": "2026-12-29",
       "hf_followed": true
     },
     {
@@ -1597,6 +1598,284 @@
       "notes": "Enterprise AI lab with open-weight Command, North, and Transcribe releases; added to the X list and watchlist on 8 December 2026.",
       "verified_at": "2026-12-08",
       "hf_followed": false
+    },
+    {
+      "id": "anomaly",
+      "name": "Anomaly",
+      "kind": "organization",
+      "roles": [
+        "harness",
+        "tooling"
+      ],
+      "x": [
+        "anomalyco"
+      ],
+      "x_url": "https://x.com/anomalyco",
+      "website": "https://anomaly.com/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling"
+      ],
+      "contexts": [
+        "agents"
+      ],
+      "x_bio": "Makers of https://t.co/9bHmdIkS9R https://t.co/tAPR481J4v https://t.co/6rPBfGE1ef",
+      "x_followers": 33680,
+      "notes": "Makers of OpenCode, Hex, and OpenTUI; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "ideogram",
+      "name": "Ideogram",
+      "kind": "organization",
+      "roles": [
+        "model-lab"
+      ],
+      "x": [
+        "ideogram_ai"
+      ],
+      "x_url": "https://x.com/ideogram_ai",
+      "website": "https://ideogram.ai/",
+      "hugging_face": "ideogram-ai",
+      "github": null,
+      "domains": [
+        "vision"
+      ],
+      "contexts": [],
+      "x_bio": "Think it. Make it. Own it. Research and product company building the future of generative media and design.",
+      "x_followers": 79935,
+      "notes": "Generative media and design company; open-weight Ideogram 4.6 dev releases under ideogram-ai; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": true
+    },
+    {
+      "id": "kit-langton",
+      "name": "Kit Langton",
+      "kind": "person",
+      "roles": [
+        "developer"
+      ],
+      "x": [
+        "kitlangton"
+      ],
+      "x_url": "https://x.com/kitlangton",
+      "website": "https://kitlangton.com/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling"
+      ],
+      "contexts": [
+        "agents"
+      ],
+      "x_bio": "Over 9,000x Developer ⋅ 𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ 𝚋𝚕𝚘𝚘𝚍 🩸",
+      "x_followers": 49746,
+      "notes": "OpenCode developer at Anomaly; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "monid",
+      "name": "Monid",
+      "kind": "organization",
+      "roles": [
+        "platform"
+      ],
+      "x": [
+        "MonidHQ"
+      ],
+      "x_url": "https://x.com/MonidHQ",
+      "website": "https://monid.ai/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling"
+      ],
+      "contexts": [
+        "agents"
+      ],
+      "x_bio": "OpenRouter for agent tools.\n\nhttps://t.co/gJKqPCTqPW",
+      "x_followers": 28625,
+      "notes": "OpenRouter for agent tools; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "open-intelligence-foundation",
+      "name": "Open Intelligence Foundation",
+      "kind": "organization",
+      "roles": [
+        "consortium"
+      ],
+      "x": [
+        "open_intel_fdn"
+      ],
+      "x_url": "https://x.com/open_intel_fdn",
+      "website": "https://openintelligence.foundation/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [],
+      "contexts": [],
+      "x_bio": "Nonprofit protecting and advancing open-source AI.\n\nIntelligence for everyone.",
+      "x_followers": 4551,
+      "notes": "Community-led nonprofit foundation protecting and advancing open-source AI and open models; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "amphion",
+      "name": "Amphion Team",
+      "kind": "organization",
+      "roles": [
+        "model-lab",
+        "researcher"
+      ],
+      "x": [
+        "realamphion"
+      ],
+      "x_url": "https://x.com/realamphion",
+      "website": "https://amphion.dev/",
+      "hugging_face": "Amphion",
+      "github": null,
+      "domains": [
+        "speech"
+      ],
+      "contexts": [],
+      "x_bio": "Open-source speech, audio & music AI lab led by @drwuz. Makers of Emilia, MaskGCT, Vevo and the Amphion toolkit. Models · datasets · benchmarks.",
+      "x_followers": 571,
+      "notes": "Open-source speech, audio, and music AI lab (Emilia, MaskGCT, Vevo, Amphion toolkit); X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": true
+    },
+    {
+      "id": "ryan-vogel",
+      "name": "vogel",
+      "kind": "person",
+      "roles": [
+        "developer"
+      ],
+      "x": [
+        "ryanvogel"
+      ],
+      "x_url": "https://x.com/ryanvogel",
+      "website": "https://vogel.dev/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling"
+      ],
+      "contexts": [
+        "agents"
+      ],
+      "x_bio": "@anomalyco\n\nhttps://t.co/CTv37t1JwZ",
+      "x_followers": 31418,
+      "notes": "Anomaly; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "sandflow",
+      "name": "Sandflow",
+      "kind": "organization",
+      "roles": [
+        "model-lab"
+      ],
+      "x": [
+        "Sandflow_ai"
+      ],
+      "x_url": "https://x.com/Sandflow_ai",
+      "website": "https://sandflow.ai/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "vision"
+      ],
+      "contexts": [],
+      "x_bio": "Building frontier foundation models for 3D.\n\n3D library · 100K+ assets : https://t.co/IWDNTmwdgp",
+      "x_followers": 3306,
+      "notes": "3D foundation models and the Sand3D library; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "shengkun-ye",
+      "name": "Shengkun",
+      "kind": "person",
+      "roles": [
+        "developer",
+        "founder"
+      ],
+      "x": [
+        "shengkunye"
+      ],
+      "x_url": "https://x.com/shengkunye",
+      "website": "https://monid.ai/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling"
+      ],
+      "contexts": [
+        "agents"
+      ],
+      "x_bio": "building @MonidHQ, openrouter for agent tools | @fdotinc @uw",
+      "x_followers": 20073,
+      "notes": "Building Monid; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "dax",
+      "name": "dax",
+      "kind": "person",
+      "roles": [
+        "developer"
+      ],
+      "x": [
+        "thdxr"
+      ],
+      "x_url": "https://x.com/thdxr",
+      "website": "https://thdxr.com/",
+      "hugging_face": null,
+      "github": null,
+      "domains": [
+        "tooling"
+      ],
+      "contexts": [
+        "agents"
+      ],
+      "x_bio": "building @opencode at @anomalyco\nnot the ceo",
+      "x_followers": 213373,
+      "notes": "Building OpenCode at Anomaly; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": false
+    },
+    {
+      "id": "weight-space-labs",
+      "name": "Weight Space Labs",
+      "kind": "organization",
+      "roles": [
+        "model-lab",
+        "researcher"
+      ],
+      "x": [
+        "WeightSpaceLabs"
+      ],
+      "x_url": "https://x.com/WeightSpaceLabs",
+      "website": "https://www.weightspacelabs.ai/",
+      "hugging_face": "weightspacelabs",
+      "github": null,
+      "domains": [
+        "language"
+      ],
+      "contexts": [],
+      "x_bio": "Weight Space Learning, Weight Space Programming, Weight Space Labs - building a foundation model of neural networks.",
+      "x_followers": 8840,
+      "notes": "Weight Space Learning and the theta model family; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": true
     }
   ],
   "notes": "Seeded from the owner's public X list and Hugging Face following list on 2026-11-14. The two Kimi accounts are merged into one entity. Follower counts are context, not a quality signal.",

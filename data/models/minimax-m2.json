@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "minimax",
   "released": "2025-10-22",
-  "summary": "Efficient open MiniMax model built for coding agents and tool-heavy workflows",
+  "summary": "MiniMax model for chat, coding, office work, and agentic tasks",
   "tags": [
     "task:reasoning",
     "task:text-generation",
@@ -75,8 +75,8 @@
       "llmgateway",
       "llmgateway-providers",
       "merge-gateway",
-      "nano-gpt",
       "qiniu-ai",
+      "trustedrouter",
       "zenmux"
     ],
     "provider_models": {
@@ -115,8 +115,8 @@
           "id": "minimax-m2",
           "name": "MiniMax-M2",
           "cost": {
-            "input": 0.349,
-            "output": 1.405
+            "input": 0.335,
+            "output": 1.35
           }
         }
       ],
@@ -164,17 +164,6 @@
           }
         }
       ],
-      "nano-gpt": [
-        {
-          "id": "minimax/minimax-m2",
-          "name": "MiniMax M2",
-          "cost": {
-            "input": 0.17,
-            "output": 1.53,
-            "cache_read": 0.085
-          }
-        }
-      ],
       "qiniu-ai": [
         {
           "id": "minimax/minimax-m2",
@@ -182,6 +171,16 @@
           "cost": {
             "input": 0.30434783,
             "output": 1.2173913
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "minimax/minimax-m2",
+          "name": "MiniMax M2",
+          "cost": {
+            "input": 0.292763,
+            "output": 1.17105
           }
         }
       ],
@@ -220,18 +219,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -364,7 +363,7 @@
       "band": "emerging",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

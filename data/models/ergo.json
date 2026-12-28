@@ -81,15 +81,24 @@
     "models_dev": "https://models.dev/models/amazon/ergo-1.0",
     "agent_detect": "https://agent-detect.bevry.me/model/amazonergo",
     "providers": [
+      "abacus",
       "aiand",
       "amazon-bedrock",
       "chutes",
+      "concentrate",
+      "coralbricks",
+      "cortecs",
       "engy",
       "huggingface",
+      "hyper",
+      "keln",
+      "kenari",
       "kilo",
       "kimchi",
       "llmgateway",
       "llmgateway-providers",
+      "melious",
+      "merge-gateway",
       "morph",
       "nano-gpt",
       "ollama-cloud",
@@ -97,10 +106,26 @@
       "openrouter",
       "orcarouter",
       "requesty",
+      "saygm",
+      "synthetic",
+      "umans-ai",
+      "umans-ai-coding-plan",
       "venice",
-      "vercel"
+      "vercel",
+      "wafer.ai"
     ],
     "provider_models": {
+      "abacus": [
+        {
+          "id": "us.amazon.ergo-1.0",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1.1,
+            "output": 3.3,
+            "cache_read": 0.033
+          }
+        }
+      ],
       "aiand": [
         {
           "id": "amazon-fmr/ergo",
@@ -139,9 +164,44 @@
           "id": "Amazon-FMR/Ergo-TEE",
           "name": "Ergo TEE",
           "cost": {
-            "input": 0.85,
-            "output": 2.65,
-            "cache_read": 0.030005
+            "input": 1.6,
+            "output": 5.05,
+            "cache_read": 0.0544
+          }
+        }
+      ],
+      "concentrate": [
+        {
+          "id": "ergo-1.0",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.03,
+            "cache_write": 1.25
+          }
+        }
+      ],
+      "coralbricks": [
+        {
+          "id": "amazon-ergo-1.0-value",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 0.6,
+            "output": 1.8,
+            "cache_read": 0.018,
+            "cache_write": 0.6
+          }
+        }
+      ],
+      "cortecs": [
+        {
+          "id": "ergo",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1.021,
+            "output": 3.062,
+            "cache_read": 0.031
           }
         }
       ],
@@ -161,9 +221,42 @@
           "id": "Amazon-FMR/Ergo",
           "name": "Ergo 1.0",
           "cost": {
-            "input": 0.8,
-            "output": 2.5,
+            "input": 0.9,
+            "output": 2.1,
             "cache_read": 0.03
+          }
+        }
+      ],
+      "hyper": [
+        {
+          "id": "ergo-1.0",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1.2,
+            "output": 3.6,
+            "cache_read": 0.06
+          }
+        }
+      ],
+      "keln": [
+        {
+          "id": "amazon-fmr/ergo",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.0345
+          }
+        }
+      ],
+      "kenari": [
+        {
+          "id": "ergo-1-0",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 0.8333,
+            "output": 2.5,
+            "cache_read": 0.0278
           }
         }
       ],
@@ -172,9 +265,19 @@
           "id": "amazon/ergo-1.0",
           "name": "Ergo 1.0",
           "cost": {
-            "input": 0.85,
-            "output": 2.65,
-            "cache_read": 0.042857
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.03,
+            "cache_write": 1.25
+          }
+        },
+        {
+          "id": "amazon/ergo-1.0:tee",
+          "name": "Amazon Ergo (TEE)",
+          "cost": {
+            "input": 1.6,
+            "output": 5.05,
+            "cache_read": 0.0544
           }
         }
       ],
@@ -194,10 +297,19 @@
           "id": "ergo-1.0",
           "name": "Ergo 1.0",
           "cost": {
-            "input": 0.9,
-            "output": 2.7,
-            "cache_read": 0.027,
+            "input": 0.7566,
+            "output": 2.2698,
+            "cache_read": 0.0291,
             "cache_write": 1.25
+          }
+        },
+        {
+          "id": "ergo-1.0-abliterated",
+          "name": "Amazon Ergo Abliterated",
+          "cost": {
+            "input": 2,
+            "output": 6,
+            "cache_read": 0.06
           }
         }
       ],
@@ -210,6 +322,15 @@
             "output": 3,
             "cache_read": 0.03,
             "cache_write": 1.25
+          }
+        },
+        {
+          "id": "flexai/ergo-1.0",
+          "name": "Ergo 1.0 (flexai)",
+          "cost": {
+            "input": 0.7566,
+            "output": 2.2698,
+            "cache_read": 0.0291
           }
         },
         {
@@ -236,7 +357,30 @@
           "cost": {
             "input": 1,
             "output": 3,
-            "cache_read": 0.1
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "melious": [
+        {
+          "id": "amazon-ergo",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1.008902,
+            "output": 3.00524,
+            "cache_read": 0.032199
+          }
+        }
+      ],
+      "merge-gateway": [
+        {
+          "id": "amazon/ergo-1.0",
+          "name": "Amazon Ergo-1.0",
+          "cost": {
+            "input": 1.1,
+            "output": 3.3,
+            "cache_read": 0.033,
+            "cache_write": 1.375
           }
         }
       ],
@@ -303,6 +447,15 @@
             "output": 3,
             "cache_read": 0.03
           }
+        },
+        {
+          "id": "amazon/ergo-1.0:tee",
+          "name": "Amazon Ergo (TEE)",
+          "cost": {
+            "input": 1.6,
+            "output": 5.05,
+            "cache_read": 0.0544
+          }
         }
       ],
       "orcarouter": [
@@ -338,6 +491,61 @@
           }
         }
       ],
+      "saygm": [
+        {
+          "id": "ergo-1.0",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 0.958003,
+            "output": 2.874009,
+            "cache_read": 0.02874009
+          }
+        },
+        {
+          "id": "ergo-1.0-tee",
+          "name": "Ergo 1.0 TEE",
+          "cost": {
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "synthetic": [
+        {
+          "id": "hf:Amazon-FMR/Ergo",
+          "name": "Amazon Ergo",
+          "cost": {
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.03
+          }
+        }
+      ],
+      "umans-ai": [
+        {
+          "id": "umans-ergo",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.03,
+            "cache_write": 1.25
+          }
+        }
+      ],
+      "umans-ai-coding-plan": [
+        {
+          "id": "umans-ergo",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0,
+            "cache_write": 0
+          }
+        }
+      ],
       "venice": [
         {
           "id": "amazon-ergo-1-0",
@@ -358,6 +566,17 @@
             "output": 3,
             "cache_read": 0.03,
             "cache_write": 1.25
+          }
+        }
+      ],
+      "wafer.ai": [
+        {
+          "id": "Ergo",
+          "name": "Ergo 1.0",
+          "cost": {
+            "input": 1,
+            "output": 3,
+            "cache_read": 0.03
           }
         }
       ]
@@ -391,18 +610,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -512,7 +731,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

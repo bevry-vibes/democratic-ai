@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "ant-ling",
   "released": "2026-11-19",
-  "summary": "Multimodal reasoning model for visual analysis, planning, and tool use",
+  "summary": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model, a 124B total / 5.5B active MoE. It takes text and up to 16 images (scans, skin and meal photos, lab...",
   "tags": [
     "task:image-understanding",
     "task:reasoning",
@@ -73,7 +73,8 @@
       "huggingface",
       "kilo",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ],
     "provider_models": {
       "deepinfra": [
@@ -114,9 +115,9 @@
           "id": "inclusionai/lingsante-3.1-air-vl",
           "name": "LingSante 3.1 Air VL",
           "cost": {
-            "input": 0.06,
-            "output": 0.18,
-            "cache_read": 0.012
+            "input": 0.12,
+            "output": 0.36,
+            "cache_read": 0.024
           }
         }
       ],
@@ -128,6 +129,17 @@
             "input": 0.12,
             "output": 0.36,
             "cache_read": 0.024
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "inclusionai/lingsante-3.1-air-vl",
+          "name": "LingSante 3.1 Air VL",
+          "cost": {
+            "input": 0.1266,
+            "output": 0.3798,
+            "cache_read": 0.02532
           }
         }
       ]
@@ -168,7 +180,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [
     {
@@ -185,11 +197,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
@@ -299,7 +311,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

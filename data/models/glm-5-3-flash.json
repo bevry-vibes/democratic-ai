@@ -47,7 +47,7 @@
     "tool_calling": true,
     "reasoning": true,
     "structured_output": true,
-    "context_tokens": 1000000
+    "context_tokens": 1048560
   },
   "footprint": {
     "params_b": null,
@@ -78,6 +78,7 @@
     "agent_detect": "https://agent-detect.bevry.me/model/glm53flash",
     "providers": [
       "302ai",
+      "abacus",
       "abliteratedllm",
       "above",
       "adaption",
@@ -100,10 +101,12 @@
       "chutes",
       "cline-pass",
       "cloudcode",
+      "cloudflare-ai-gateway",
       "commandcode",
       "concentrate",
       "cortecs",
       "crossmodel",
+      "crusoe",
       "databricks",
       "deepinfra",
       "digitalocean",
@@ -133,10 +136,10 @@
       "kenari",
       "kilo",
       "kimchi",
-      "kitani",
       "klavo",
       "korouter",
       "liquid",
+      "lithosai",
       "llmgateway",
       "llmgateway-providers",
       "lyceum",
@@ -172,8 +175,10 @@
       "primalabs",
       "privatemode-ai",
       "proxystacks",
+      "qvac",
       "refuseless",
       "requesty",
+      "respan",
       "runcrate",
       "runinfra",
       "sandbase",
@@ -198,6 +203,7 @@
       "tokengo",
       "tokenharbor",
       "tokenify",
+      "trustedrouter",
       "trustedtokens",
       "umans-ai",
       "umans-ai-coding-plan",
@@ -231,6 +237,17 @@
             "input": 0.075,
             "output": 0.25,
             "cache_read": 0.015
+          }
+        }
+      ],
+      "abacus": [
+        {
+          "id": "zai-org/GLM-5.3-Flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
           }
         }
       ],
@@ -463,9 +480,9 @@
           "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
           "name": "GLM 5.3 Flash UNCENSORED TEE",
           "cost": {
-            "input": 0.12,
-            "output": 0.45,
-            "cache_read": 0.012
+            "input": 0.7,
+            "output": 2.4,
+            "cache_read": 0.161
           }
         }
       ],
@@ -491,6 +508,17 @@
           }
         }
       ],
+      "cloudflare-ai-gateway": [
+        {
+          "id": "z-ai/glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 1,
+            "output": 4,
+            "cache_read": 0.1
+          }
+        }
+      ],
       "commandcode": [
         {
           "id": "z-ai/glm-5.3-flash",
@@ -507,9 +535,9 @@
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.45,
-            "output": 1.5,
-            "cache_read": 0.09
+            "input": 0.188,
+            "output": 0.625,
+            "cache_read": 0.038
           }
         }
       ],
@@ -518,8 +546,8 @@
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.1,
-            "output": 0.35,
+            "input": 0.102,
+            "output": 0.358,
             "cache_read": 0.018
           }
         }
@@ -533,6 +561,17 @@
             "output": 0.5,
             "cache_read": 0.03,
             "cache_write": 0.15
+          }
+        }
+      ],
+      "crusoe": [
+        {
+          "id": "zai-org/GLM-5.3-Flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
           }
         }
       ],
@@ -608,7 +647,7 @@
           "cost": {
             "input": 0.075,
             "output": 0.25,
-            "cache_read": 0.075
+            "cache_read": 0.0675
           }
         }
       ],
@@ -631,6 +670,15 @@
             "input": 0.1,
             "output": 0.35,
             "cache_read": 0.0175
+          }
+        },
+        {
+          "id": "zai-org/GLM-5.3-Flash-Uncensored",
+          "name": "GLM 5.3 Flash Uncensored",
+          "cost": {
+            "input": 0.2,
+            "output": 0.5,
+            "cache_read": 0.02
           }
         }
       ],
@@ -676,12 +724,48 @@
           }
         },
         {
+          "id": "accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+          "name": "GLM 5.3 Flash Flex Spot",
+          "cost": {
+            "input": 0.0375,
+            "output": 0.125,
+            "cache_read": 0.0075
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/glm-5p3-flash-spot",
+          "name": "GLM 5.3 Flash Spot",
+          "cost": {
+            "input": 0.075,
+            "output": 0.25,
+            "cache_read": 0.015
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+          "name": "GLM 5.3 Flash Ultra-fast",
+          "cost": {
+            "input": 0.375,
+            "output": 1.25,
+            "cache_read": 0.075
+          }
+        },
+        {
           "id": "accounts/fireworks/routers/glm-5p3-flash-us",
           "name": "GLM 5.3 Flash (US)",
           "cost": {
             "input": 0.225,
             "output": 0.75,
             "cache_read": 0.045
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/glm-5p3-flash-us-spot",
+          "name": "GLM 5.3 Flash Spot (US)",
+          "cost": {
+            "input": 0.1125,
+            "output": 0.375,
+            "cache_read": 0.0225
           }
         },
         {
@@ -725,13 +809,26 @@
             "output": 0.511016,
             "cache_read": 0.0255508
           }
+        },
+        {
+          "id": "glm-5.3-flash-honey",
+          "name": "GLM-5.3-Flash Honey",
+          "cost": {
+            "input": 0.117744,
+            "output": 0.470976,
+            "cache_read": 0.023549
+          }
         }
       ],
       "hetzner": [
         {
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM-5.3-Flash",
-          "cost": null
+          "cost": {
+            "input": 0.12,
+            "output": 0.47,
+            "cache_read": 0.03
+          }
         }
       ],
       "huggingface": [
@@ -739,9 +836,9 @@
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.0399,
-            "output": 0.0784,
-            "cache_read": 0.03
+            "input": 0.042,
+            "output": 0.184,
+            "cache_read": 0.041
           }
         }
       ],
@@ -761,9 +858,9 @@
           "id": "zai-org/GLM-5.3-Flash",
           "name": "GLM 5.3 Flash",
           "cost": {
-            "input": 0.15,
+            "input": 0.16,
             "output": 0.5,
-            "cache_read": 0.045,
+            "cache_read": 0.05,
             "cache_write": 0
           }
         }
@@ -784,9 +881,9 @@
           "id": "greenpt/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.11,
-            "output": 0.44,
-            "cache_read": 0.022
+            "input": 0.118,
+            "output": 0.471,
+            "cache_read": 0.024
           }
         }
       ],
@@ -851,7 +948,7 @@
           "cost": {
             "input": 0.15,
             "output": 0.5,
-            "cache_read": 0.05
+            "cache_read": 0.0345
           }
         }
       ],
@@ -860,9 +957,9 @@
           "id": "glm-5-3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.1143,
-            "output": 0.3429,
-            "cache_read": 0.0229
+            "input": 0.1111,
+            "output": 0.3333,
+            "cache_read": 0.0222
           }
         }
       ],
@@ -889,17 +986,6 @@
       "kimchi": [
         {
           "id": "glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cache_read": 0.03
-          }
-        }
-      ],
-      "kitani": [
-        {
-          "id": "z-ai/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
             "input": 0.15,
@@ -935,9 +1021,29 @@
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.112,
-            "output": 0.315,
-            "cache_read": 0.0278
+            "input": 0.060375,
+            "output": 0.17325,
+            "cache_read": 0.0228375
+          }
+        }
+      ],
+      "lithosai": [
+        {
+          "id": "zai-org/GLM-5.3-Flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
+          }
+        },
+        {
+          "id": "zai-org/GLM-5.3-Flash-ultra",
+          "name": "GLM-5.3-Flash Ultra",
+          "cost": {
+            "input": 0.3,
+            "output": 1,
+            "cache_read": 0.06
           }
         }
       ],
@@ -946,9 +1052,9 @@
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.07,
-            "output": 0.245,
-            "cache_read": 0.014
+            "input": 0.05,
+            "output": 0.2,
+            "cache_read": 0.03
           }
         }
       ],
@@ -966,8 +1072,8 @@
           "id": "canopywave/glm-5.3-flash",
           "name": "GLM-5.3 Flash (CanopyWave)",
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
+            "input": 0.05,
+            "output": 0.2,
             "cache_read": 0.03
           }
         },
@@ -975,8 +1081,8 @@
           "id": "consensusprotocol/glm-5.3-flash",
           "name": "GLM-5.3 Flash (Consensus Protocol)",
           "cost": {
-            "input": 0.1,
-            "output": 0.25,
+            "input": 0.08,
+            "output": 0.2,
             "cache_read": 0.01
           }
         },
@@ -1011,9 +1117,9 @@
           "id": "flexai/glm-5.3-flash",
           "name": "GLM-5.3 Flash (flexai)",
           "cost": {
-            "input": 0.08536,
+            "input": 0.07275,
             "output": 0.2425,
-            "cache_read": 0.012804
+            "cache_read": 0.010864
           }
         },
         {
@@ -1038,9 +1144,9 @@
           "id": "inference.net/glm-5.3-flash",
           "name": "GLM-5.3 Flash (Inference.net)",
           "cost": {
-            "input": 0.09,
-            "output": 0.28,
-            "cache_read": 0.02
+            "input": 0.1,
+            "output": 0.4,
+            "cache_read": 0.026
           }
         },
         {
@@ -1068,6 +1174,15 @@
             "input": 0.135,
             "output": 0.45,
             "cache_read": 0.027
+          }
+        },
+        {
+          "id": "perplexity/glm-5.3-flash",
+          "name": "GLM-5.3 Flash (Perplexity)",
+          "cost": {
+            "input": 0.15,
+            "output": 0.5,
+            "cache_read": 0.03
           }
         },
         {
@@ -1416,9 +1531,9 @@
           "id": "z-ai/glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.0399,
-            "output": 0.0784,
-            "cache_read": 0.03
+            "input": 0.075,
+            "output": 0.25,
+            "cache_read": 0.015
           }
         },
         {
@@ -1541,10 +1656,21 @@
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.0975,
-            "output": 0.33,
-            "reasoning": 0.33,
-            "cache_read": 0.0195
+            "input": 0.105,
+            "output": 0.35,
+            "reasoning": 0.35,
+            "cache_read": 0.021,
+            "cache_write": 0.105
+          }
+        }
+      ],
+      "qvac": [
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0,
+            "output": 0
           }
         }
       ],
@@ -1585,6 +1711,16 @@
             "input": 0.2,
             "output": 0.6,
             "cache_read": 0.07
+          }
+        }
+      ],
+      "respan": [
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.07,
+            "output": 0.15
           }
         }
       ],
@@ -1637,9 +1773,27 @@
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "cost": {
-            "input": 0.15,
-            "output": 0.5,
-            "cache_read": 0.03
+            "input": 0.149865,
+            "output": 0.49955,
+            "cache_read": 0.029973
+          }
+        },
+        {
+          "id": "glm-5.3-flash-tee",
+          "name": "GLM-5.3-Flash TEE",
+          "cost": {
+            "input": 0.146775,
+            "output": 0.48925,
+            "cache_read": 0.029355
+          }
+        },
+        {
+          "id": "glm-5.3-flash-uncensored-tee",
+          "name": "GLM-5.3-Flash Uncensored TEE",
+          "cost": {
+            "input": 0.165,
+            "output": 0.55,
+            "cache_read": 0.076065
           }
         }
       ],
@@ -1799,6 +1953,15 @@
             "output": 1.4,
             "cache_read": 0.12
           }
+        },
+        {
+          "id": "zai-org/GLM-5.3-Flash:peft:262144:serving",
+          "name": "GLM-5.3-Flash",
+          "cost": {
+            "input": 0.6,
+            "output": 1.4,
+            "cache_read": 0.12
+          }
         }
       ],
       "togetherai": [
@@ -1844,6 +2007,17 @@
             "output": 0.5,
             "reasoning": 0.5,
             "cache_read": 0.03
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "z-ai/glm-5.3-flash",
+          "name": "GLM 5.3 Flash",
+          "cost": {
+            "input": 0.05275,
+            "output": 0.211,
+            "cache_read": 0.03165
           }
         }
       ],
@@ -2136,7 +2310,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [
     {
@@ -2166,11 +2340,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "2 builds are attached.",
   "scorecard": {
     "overall": {
@@ -2288,7 +2462,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

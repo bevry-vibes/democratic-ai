@@ -77,7 +77,9 @@
     "agent_detect": "https://agent-detect.bevry.me/model/glm53",
     "providers": [
       "302ai",
+      "abacus",
       "abliteratedllm",
+      "abliteration-ai",
       "adzuki",
       "agentrouter",
       "aiand",
@@ -135,14 +137,13 @@
       "inferris",
       "iteracompute",
       "jzstoken",
-      "keln",
       "kenari",
       "kilo",
       "kimchi",
-      "kitani",
       "klavo",
       "korouter",
       "liquid",
+      "lithosai",
       "llmgateway",
       "llmgateway-providers",
       "lyceum",
@@ -175,7 +176,9 @@
       "privatemode-ai",
       "proxystacks",
       "refuseless",
+      "regolo-ai",
       "requesty",
+      "respan",
       "runcrate",
       "runinfra",
       "sambanova",
@@ -202,6 +205,7 @@
       "tokengo",
       "tokenharbor",
       "tokenrouter",
+      "trustedrouter",
       "trustedtokens",
       "umans-ai",
       "umans-ai-coding-plan",
@@ -236,6 +240,17 @@
           }
         }
       ],
+      "abacus": [
+        {
+          "id": "zai-org/GLM-5.3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
+          }
+        }
+      ],
       "abliteratedllm": [
         {
           "id": "glm-5.3",
@@ -262,6 +277,17 @@
             "input": 1.89,
             "output": 5.94,
             "cache_read": 0.351
+          }
+        }
+      ],
+      "abliteration-ai": [
+        {
+          "id": "abliterated-model-large-v2",
+          "name": "Abliterated Model Large V2",
+          "cost": {
+            "input": 3,
+            "output": 5,
+            "cache_read": 0.3
           }
         }
       ],
@@ -545,6 +571,15 @@
             "output": 3.85,
             "cache_read": 0.245
           }
+        },
+        {
+          "id": "zai-org/GLM-5.3-Prime",
+          "name": "GLM 5.3 Prime",
+          "cost": {
+            "input": 1.867,
+            "output": 5.867,
+            "cache_read": 0.374
+          }
         }
       ],
       "cline-pass": [
@@ -629,8 +664,8 @@
           "name": "GLM-5.3",
           "cost": {
             "input": 0.511,
-            "output": 2.045,
-            "cache_read": 0.154
+            "output": 2.041,
+            "cache_read": 0.153
           }
         }
       ],
@@ -684,9 +719,9 @@
           "id": "glm-5.3",
           "name": "GLM5.3",
           "cost": {
-            "input": 1.4,
-            "output": 4.4,
-            "cache_read": 0.26
+            "input": 0.7,
+            "output": 2.2,
+            "cache_read": 0.13
           }
         }
       ],
@@ -704,30 +739,12 @@
       ],
       "edenai": [
         {
-          "id": "~glm-latest",
-          "name": "GLM Latest (GLM-5.3)",
-          "cost": {
-            "input": 0.2,
-            "output": 0.64,
-            "cache_read": 0.018
-          }
-        },
-        {
           "id": "glm-5.3",
           "name": "GLM-5.3",
           "cost": {
             "input": 0.2,
             "output": 0.64,
             "cache_read": 0.018
-          }
-        },
-        {
-          "id": "glm-5.3-fast",
-          "name": "GLM-5.3 (glm-5.3-fast)",
-          "cost": {
-            "input": 2.1,
-            "output": 6.6,
-            "cache_read": 0.39
           }
         }
       ],
@@ -738,7 +755,7 @@
           "cost": {
             "input": 1.4,
             "output": 4.4,
-            "cache_read": 1.4
+            "cache_read": 0.26
           }
         }
       ],
@@ -762,6 +779,15 @@
             "output": 2,
             "cache_read": 0.15
           }
+        },
+        {
+          "id": "zai-org/GLM-5.3-Uncensored",
+          "name": "GLM 5.3 Uncensored",
+          "cost": {
+            "input": 1,
+            "output": 2,
+            "cache_read": 0.25
+          }
         }
       ],
       "ezkielyna": [
@@ -769,9 +795,9 @@
           "id": "glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.2244,
-            "output": 0.7013,
-            "cache_read": 0.04208
+            "input": 0.376539,
+            "output": 1.31789,
+            "cache_read": 0.0941349
           }
         }
       ],
@@ -804,6 +830,15 @@
           }
         },
         {
+          "id": "accounts/fireworks/routers/glm-5p3-flex-spot",
+          "name": "GLM 5.3 Flex Spot",
+          "cost": {
+            "input": 0.35,
+            "output": 1.1,
+            "cache_read": 0.065
+          }
+        },
+        {
           "id": "accounts/fireworks/routers/glm-5p3-spot",
           "name": "GLM 5.3 Spot",
           "cost": {
@@ -819,6 +854,15 @@
             "input": 2.1,
             "output": 6.6,
             "cache_read": 0.39
+          }
+        },
+        {
+          "id": "accounts/fireworks/routers/glm-5p3-us-spot",
+          "name": "GLM 5.3 Spot (US)",
+          "cost": {
+            "input": 1.05,
+            "output": 3.3,
+            "cache_read": 0.195
           }
         },
         {
@@ -845,9 +889,9 @@
           "id": "zai-org/GLM-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 1.26,
-            "output": 3.96,
-            "cache_read": 0.234
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
           }
         }
       ],
@@ -892,13 +936,26 @@
             "output": 5.11016,
             "cache_read": 0.319385
           }
+        },
+        {
+          "id": "glm-5.3-honey",
+          "name": "GLM-5.3 Honey",
+          "cost": {
+            "input": 1.17744,
+            "output": 4.70976,
+            "cache_read": 0.29436
+          }
         }
       ],
       "hetzner": [
         {
           "id": "zai-org/GLM-5.3",
           "name": "GLM-5.3",
-          "cost": null
+          "cost": {
+            "input": 0.74,
+            "output": 2.97,
+            "cache_read": 0.186
+          }
         }
       ],
       "huawei-maas": [
@@ -917,8 +974,9 @@
           "id": "zai-org/GLM-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.0698,
-            "output": 1.32
+            "input": 0.0774,
+            "output": 1.554,
+            "cache_read": 0.0765
           }
         }
       ],
@@ -938,9 +996,9 @@
           "id": "zai-org/GLM-5.3",
           "name": "GLM 5.3",
           "cost": {
-            "input": 1,
-            "output": 2.82,
-            "cache_read": 0.0953,
+            "input": 0.6,
+            "output": 2.75,
+            "cache_read": 0.14,
             "cache_write": 0
           }
         }
@@ -961,9 +1019,9 @@
           "id": "greenpt/glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 1.1,
-            "output": 4.4,
-            "cache_read": 0.275
+            "input": 1.177,
+            "output": 4.71,
+            "cache_read": 0.294
           }
         },
         {
@@ -1021,25 +1079,14 @@
           }
         }
       ],
-      "keln": [
-        {
-          "id": "zai-org/glm-5.3",
-          "name": "GLM-5.3",
-          "cost": {
-            "input": 1.4,
-            "output": 4.4,
-            "cache_read": 0.29
-          }
-        }
-      ],
       "kenari": [
         {
           "id": "glm-5-3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.2857,
-            "output": 3.43,
-            "cache_read": 0.0429
+            "input": 0.2778,
+            "output": 3.33,
+            "cache_read": 0.0417
           }
         }
       ],
@@ -1057,10 +1104,18 @@
           "id": "z-ai/glm-5.3-fast",
           "name": "Z.ai: GLM 5.3 Fast",
           "cost": {
-            "input": 2.8,
-            "output": 8.8,
-            "reasoning": 0,
-            "cache_read": 0.56
+            "input": 2.1,
+            "output": 6.6,
+            "cache_read": 0.21
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3:tee",
+          "name": "Z.ai: GLM 5.3 (TEE)",
+          "cost": {
+            "input": 1.8,
+            "output": 5.75,
+            "cache_read": 0.45
           }
         }
       ],
@@ -1072,17 +1127,6 @@
             "input": 1.4,
             "output": 4.4,
             "cache_read": 0.14
-          }
-        }
-      ],
-      "kitani": [
-        {
-          "id": "z-ai/glm-5.3",
-          "name": "GLM-5.3",
-          "cost": {
-            "input": 1.3,
-            "output": 4.25,
-            "cache_read": 0.26
           }
         }
       ],
@@ -1113,8 +1157,19 @@
           "id": "glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.84,
-            "output": 3.1,
+            "input": 0.7875,
+            "output": 3.5175,
+            "cache_read": 0.23625
+          }
+        }
+      ],
+      "lithosai": [
+        {
+          "id": "zai-org/GLM-5.3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 1.05,
+            "output": 4.4,
             "cache_read": 0.195
           }
         }
@@ -1164,7 +1219,7 @@
           "cost": {
             "input": 0.84,
             "output": 2.64,
-            "cache_read": 0.156
+            "cache_read": 0.16
           }
         },
         {
@@ -1207,9 +1262,9 @@
           "id": "inference.net/glm-5.3",
           "name": "GLM-5.3 (Inference.net)",
           "cost": {
-            "input": 0.9,
-            "output": 3,
-            "cache_read": 0.15
+            "input": 0.32,
+            "output": 2.8,
+            "cache_read": 0.085
           }
         },
         {
@@ -1246,15 +1301,6 @@
             "input": 0.5,
             "output": 2,
             "cache_read": 0.135
-          }
-        },
-        {
-          "id": "runpod/glm-5.3",
-          "name": "GLM-5.3 (Runpod)",
-          "cost": {
-            "input": 0.77,
-            "output": 2.42,
-            "cache_read": 0.143
           }
         },
         {
@@ -1519,9 +1565,9 @@
           "id": "z-ai/glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.702,
-            "output": 1.287,
-            "cache_read": 0.234
+            "input": 0.78,
+            "output": 1.43,
+            "cache_read": 0.26
           }
         }
       ],
@@ -1530,9 +1576,9 @@
           "id": "z-ai/glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 1.4,
-            "output": 4.4,
-            "cache_read": 0.26
+            "input": 1.47,
+            "output": 4.62,
+            "cache_read": 0.2866
           }
         }
       ],
@@ -1556,6 +1602,15 @@
             "output": 1.76,
             "cache_read": 0.104
           }
+        },
+        {
+          "id": "glm-5.3-fast",
+          "name": "GLM-5.3 Fast",
+          "cost": {
+            "input": 2.8,
+            "output": 8.8,
+            "cache_read": 0.52
+          }
         }
       ],
       "opencode-go": [
@@ -1567,6 +1622,15 @@
             "output": 4.4,
             "cache_read": 0.26
           }
+        },
+        {
+          "id": "glm-5.3-fast",
+          "name": "GLM-5.3 Fast",
+          "cost": {
+            "input": 2.8,
+            "output": 8.8,
+            "cache_read": 0.52
+          }
         }
       ],
       "openrouter": [
@@ -1574,9 +1638,26 @@
           "id": "z-ai/glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.0697,
-            "output": 1.4,
-            "cache_read": 0.0689
+            "input": 0.45,
+            "output": 2,
+            "cache_read": 0
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "GLM 5.3 (free)",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3:tee",
+          "name": "GLM 5.3 (TEE)",
+          "cost": {
+            "input": 1.8,
+            "output": 5.75,
+            "cache_read": 0.45
           }
         }
       ],
@@ -1614,6 +1695,15 @@
         }
       ],
       "phala": [
+        {
+          "id": "phala/glm-5.3-uncensored",
+          "name": "GLM 5.3 Uncensored",
+          "cost": {
+            "input": 1.4,
+            "output": 4.4,
+            "cache_read": 0.26
+          }
+        },
         {
           "id": "z-ai/glm-5.3",
           "name": "GLM-5.3",
@@ -1659,10 +1749,10 @@
           "id": "glm-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.78,
-            "output": 2.86,
-            "reasoning": 2.86,
-            "cache_read": 0.17
+            "input": 0.98,
+            "output": 3.08,
+            "reasoning": 3.08,
+            "cache_read": 0.182
           }
         }
       ],
@@ -1674,6 +1764,16 @@
             "input": 1,
             "output": 2,
             "cache_read": 0.15
+          }
+        }
+      ],
+      "regolo-ai": [
+        {
+          "id": "glm5.3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 2.49,
+            "output": 7.47
           }
         }
       ],
@@ -1713,6 +1813,16 @@
             "output": 4.4,
             "cache_read": 0.26,
             "cache_write": 1.4
+          }
+        }
+      ],
+      "respan": [
+        {
+          "id": "glm-5.3",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 0.179,
+            "output": 1.4
           }
         }
       ],
@@ -1954,6 +2064,15 @@
             "output": 12.15,
             "cache_read": 0.756
           }
+        },
+        {
+          "id": "zai-org/GLM-5.3:peft:262144:serving",
+          "name": "GLM-5.3",
+          "cost": {
+            "input": 3.78,
+            "output": 12.15,
+            "cache_read": 0.756
+          }
         }
       ],
       "tinfoil": [
@@ -1972,9 +2091,9 @@
           "id": "zai-org/GLM-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 1.4,
-            "output": 4.4,
-            "cache_read": 0.26
+            "input": 1.26,
+            "output": 3.96,
+            "cache_read": 0.234
           }
         }
       ],
@@ -2016,6 +2135,26 @@
           "cost": {
             "input": 0,
             "output": 0
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "z-ai/glm-5.3",
+          "name": "GLM 5.3",
+          "cost": {
+            "input": 0.1899,
+            "output": 1.477,
+            "cache_read": 0.18779
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3-fast",
+          "name": "GLM 5.3 Fast",
+          "cost": {
+            "input": 2.2155,
+            "output": 6.963,
+            "cache_read": 0.41145
           }
         }
       ],
@@ -2151,9 +2290,9 @@
           "id": "GLM-5.3",
           "name": "GLM-5.3",
           "cost": {
-            "input": 0.2,
-            "output": 1.8,
-            "cache_read": 0.18
+            "input": 0.179,
+            "output": 1.4,
+            "cache_read": 0.178
           }
         }
       ],
@@ -2205,16 +2344,6 @@
         {
           "id": "glm-5.3",
           "name": "GLM-5.3",
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cache_read": 0,
-            "cache_write": 0
-          }
-        },
-        {
-          "id": "glm-5.3-highspeed",
-          "name": "GLM-5.3 Highspeed",
           "cost": {
             "input": 0,
             "output": 0,
@@ -2306,7 +2435,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [
     {
@@ -2325,11 +2454,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/zai-org/GLM-5.3",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
@@ -2447,7 +2576,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

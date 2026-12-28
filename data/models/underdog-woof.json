@@ -9,12 +9,13 @@
   "releases": [],
   "organization": "underdog-ai",
   "released": "2026-11-05",
-  "summary": "",
+  "summary": "Underdog Woof by Loyal AI · Model Overview - 1,022x smaller than Fish Audio Drama 3 (41.5 GB), with 25% fewer word errors - 1.42% word error rate on Gradium TTS Hard Cases (English, Mira) - 13.8x faster than real time on one CPU thread (Juno), with no GPU, server or API key - 40.6 MB for the whole model, both voices included, and 402 MB of memory at peak while it runs (Juno) Underdog Woof is a sma",
   "tags": [
     "task:speech-synthesis",
     "domain:speech",
     "modality:audio",
-    "license:other"
+    "licensing:non-commercial",
+    "license:cc-by-nc-4.0"
   ],
   "capabilities": {
     "tasks": [
@@ -36,8 +37,8 @@
     "runtimes": []
   },
   "license": {
-    "id": "other",
-    "class": "use-restricted",
+    "id": "cc-by-nc-4.0",
+    "class": "non-commercial",
     "url": "https://huggingface.co/LoyalAI/Underdog-Woof"
   },
   "openness": {
@@ -72,18 +73,28 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
+  "usage": [
+    {
+      "language": "bash",
+      "code": "pip install numpy\nhf download ConwayResearch/Underdog-Woof --local-dir underdog-woof\ncd underdog-woof\npython -m underdog_woof \"Your order ships on March 3rd. Call 415-555-0199 with questions.\" -o hello.wav\npython -m underdog_woof \"Your order ships on March 3rd. Call 415-555-0199 with questions.\" --voice mira -o mira.wav"
+    },
+    {
+      "language": "python",
+      "code": "from underdog_woof import Woof\n\ntts = Woof(voice=\"mira\")   # \"juno\" (default) or \"mira\"\naudio = tts(\"Hey! Thanks for calling. How can I help you today?\", seed=0)   # float32 mono, 24 kHz\ntts.save(\"hello.wav\", audio)"
+    }
+  ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/LoyalAI/Underdog-Woof",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -160,7 +171,7 @@
         },
         {
           "label": "Licence",
-          "value": "other",
+          "value": "cc-by-nc-4.0",
           "points": 5,
           "max": 10
         }
@@ -193,7 +204,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

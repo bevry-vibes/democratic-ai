@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-29",
   "status": "proposed",
   "notes": "Proposed vocabulary after the first pull. No model is tagged yet. A value becomes accepted after a review against the pull. Values can be added, renamed, or retired; a tag is never a rigid category.",
   "namespaces": {
@@ -61,7 +61,9 @@
         "world-model": "Model an environment or interaction for simulation.",
         "image-segmentation": "Segment objects or regions in an image.",
         "3d-generation": "Generate a 3D asset, Gaussian splat, or mesh from an image or text prompt.",
-        "video-understanding": "Understand events, objects, audio, and text in video."
+        "video-understanding": "Understand events, objects, audio, and text in video.",
+        "tabular-classification": "Predict a categorical label from tabular rows.",
+        "tabular-regression": "Predict a numeric value from tabular data."
       }
     },
     "modality": {

@@ -17,7 +17,6 @@
     "domain:language",
     "modality:text",
     "access:opencode",
-    "access:openrouter",
     "licensing:commercial-safe",
     "license:mit"
   ],
@@ -32,8 +31,7 @@
       "text"
     ],
     "runtimes": [
-      "opencode",
-      "openrouter"
+      "opencode"
     ],
     "tool_calling": true,
     "reasoning": true,
@@ -68,15 +66,12 @@
     "providers": [
       "aihubmix",
       "bailing",
-      "deepinfra",
-      "huggingface",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
       "novita-ai",
       "opencode",
-      "openrouter",
       "vercel"
     ],
     "provider_models": {
@@ -101,36 +96,14 @@
           }
         }
       ],
-      "deepinfra": [
-        {
-          "id": "inclusionAI/Ling-3.0-flash",
-          "name": "Ling 3.0 Flash",
-          "cost": {
-            "input": 0.06,
-            "output": 0.18,
-            "cache_read": 0.012
-          }
-        }
-      ],
-      "huggingface": [
-        {
-          "id": "inclusionAI/Ling-3.0-flash",
-          "name": "Ling 3.0 Flash",
-          "cost": {
-            "input": 0.06,
-            "output": 0.18,
-            "cache_read": 0.012
-          }
-        }
-      ],
       "kilo": [
         {
           "id": "inclusionai/ling-3.0-flash",
           "name": "inclusionAI: Ling 3.0 Flash",
           "cost": {
-            "input": 0.06,
-            "output": 0.18,
-            "cache_read": 0.012
+            "input": 0.021,
+            "output": 0.063,
+            "cache_read": 0.0042
           }
         }
       ],
@@ -146,15 +119,6 @@
         }
       ],
       "llmgateway-providers": [
-        {
-          "id": "deepinfra/ling-3.0-flash",
-          "name": "InclusionAI Ling 3.0 Flash (DeepInfra)",
-          "cost": {
-            "input": 0.06,
-            "output": 0.18,
-            "cache_read": 0.012
-          }
-        },
         {
           "id": "novita/ling-3.0-flash",
           "name": "InclusionAI Ling 3.0 Flash (NovitaAI)",
@@ -207,17 +171,6 @@
           }
         }
       ],
-      "openrouter": [
-        {
-          "id": "inclusionai/ling-3.0-flash",
-          "name": "Ling 3.0 Flash",
-          "cost": {
-            "input": 0.021,
-            "output": 0.063,
-            "cache_read": 0.0042
-          }
-        }
-      ],
       "vercel": [
         {
           "id": "inclusionai/ling-3.0-flash",
@@ -233,9 +186,9 @@
     "gated": null
   },
   "syndication": {
-    "score": 8,
-    "points": 8,
-    "band": "strong",
+    "score": 6,
+    "points": 6,
+    "band": "moderate",
     "sources": [
       {
         "id": "models.dev",
@@ -252,13 +205,6 @@
         "self": false
       },
       {
-        "id": "openrouter",
-        "url": "https://openrouter.ai/inclusionai/ling-3.0-flash",
-        "weight": 2,
-        "kind": "aggregator",
-        "self": false
-      },
-      {
         "id": "hugging-face",
         "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash",
         "weight": 0,
@@ -266,22 +212,34 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
-  "builds": [],
+  "builds": [
+    {
+      "id": "inclusionAI/Ling-3.0-flash-dspark",
+      "name": "inclusionAI/Ling-3.0-flash-dspark",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash-dspark",
+      "runtime": [
+        "python"
+      ],
+      "quantization": null,
+      "relation": "quantized",
+      "status": "build"
+    }
+  ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/inclusionAI/Ling-3.0-flash",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
-  "notes": "",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "notes": "1 builds are attached.",
   "scorecard": {
     "overall": {
-      "score": 67.1,
+      "score": 64.1,
       "coverage": 4,
       "weights": {
         "syndication": 15,
@@ -293,11 +251,11 @@
         {
           "key": "syndication",
           "label": "Syndication",
-          "score": 80,
+          "score": 60,
           "weight": 15,
           "included": true,
           "effective_weight": 15,
-          "contribution": 12
+          "contribution": 9
         },
         {
           "key": "performance",
@@ -419,12 +377,12 @@
       "citation": "not measured"
     },
     "syndication": {
-      "score": 8,
+      "score": 6,
       "max": 10,
-      "band": "strong",
+      "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

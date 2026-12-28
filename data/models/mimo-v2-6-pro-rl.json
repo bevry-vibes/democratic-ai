@@ -9,7 +9,7 @@
   "releases": [],
   "organization": "xiaomi-mimo",
   "released": "2026-09-21",
-  "summary": "",
+  "summary": "Introduction MiMo-V2.6-Pro-RL is the flagship checkpoint of the MiMo-V2.6 series.",
   "tags": [
     "task:text-generation",
     "domain:language",
@@ -63,6 +63,7 @@
     "models_dev": "https://models.dev/models/xiaomi/mimo-v2.6-pro",
     "agent_detect": "https://agent-detect.bevry.me/model/mimov26pro",
     "providers": [
+      "abacus",
       "above",
       "aihubmix",
       "boundless",
@@ -75,12 +76,12 @@
       "empiriolabs",
       "huggingface",
       "infersia",
+      "kenari",
       "kilo",
       "klavo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
-      "neuralwatt",
       "novita-ai",
       "ollama-cloud",
       "opencode-go",
@@ -91,6 +92,7 @@
       "standardcompute",
       "tencent-tokenhub",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vultr",
       "xiaomi",
@@ -100,6 +102,17 @@
       "zenmux"
     ],
     "provider_models": {
+      "abacus": [
+        {
+          "id": "mimo-v2.6-pro",
+          "name": "MiMo-V2.6-Pro",
+          "cost": {
+            "input": 0.435,
+            "output": 0.87,
+            "cache_read": 0.0036
+          }
+        }
+      ],
       "above": [
         {
           "id": "mimo-v2.6-pro",
@@ -207,7 +220,7 @@
           "cost": {
             "input": 0.435,
             "output": 0.87,
-            "cache_read": 0.435
+            "cache_read": 0.004
           }
         }
       ],
@@ -216,9 +229,9 @@
           "id": "XiaomiMiMo/MiMo-V2.6-Pro-RL",
           "name": "MiMo-V2.6-Pro",
           "cost": {
-            "input": 0.387,
-            "output": 0.783,
-            "cache_read": 0.00324
+            "input": 0.3655,
+            "output": 0.7395,
+            "cache_read": 0.00306
           }
         }
       ],
@@ -233,12 +246,23 @@
           }
         }
       ],
+      "kenari": [
+        {
+          "id": "mimo-v2-6-pro",
+          "name": "MiMo-V2.6-Pro",
+          "cost": {
+            "input": 0.5,
+            "output": 1,
+            "cache_read": 0.05
+          }
+        }
+      ],
       "kilo": [
         {
           "id": "xiaomi/mimo-v2.6-pro",
           "name": "MiMo-V2.6-Pro",
           "cost": {
-            "input": 0.43,
+            "input": 0.435,
             "output": 0.87,
             "cache_read": 0.0036
           }
@@ -304,26 +328,6 @@
             "output": 0.87,
             "cache_read": 0.0036,
             "cache_write": 0
-          }
-        }
-      ],
-      "neuralwatt": [
-        {
-          "id": "mimo-v2.6-pro",
-          "name": "MiMo-V2.6-Pro",
-          "cost": {
-            "input": 0.435,
-            "output": 0.87,
-            "cache_read": 0.0036
-          }
-        },
-        {
-          "id": "mimo-v2.6-pro-flex",
-          "name": "MiMo-V2.6-Pro Flex",
-          "cost": {
-            "input": 0.28275,
-            "output": 0.5655,
-            "cache_read": 0.00234
           }
         }
       ],
@@ -437,6 +441,17 @@
           }
         }
       ],
+      "trustedrouter": [
+        {
+          "id": "xiaomi/mimo-v2.6-pro",
+          "name": "MiMo-V2.6-Pro",
+          "cost": {
+            "input": 0.408285,
+            "output": 0.826065,
+            "cache_read": 0.01
+          }
+        }
+      ],
       "vercel": [
         {
           "id": "xiaomi/mimo-v2.6-pro",
@@ -543,18 +558,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -664,7 +679,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

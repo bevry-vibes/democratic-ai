@@ -110,9 +110,9 @@
       "edenai",
       "empiriolabs",
       "engy",
+      "fastrouter",
       "fireworks-ai",
       "frogbot",
-      "github-copilot",
       "greenpt",
       "hostinger-router",
       "huggingface",
@@ -131,7 +131,6 @@
       "liquid",
       "llmgateway",
       "llmgateway-providers",
-      "melious",
       "merge-gateway",
       "moark",
       "modal",
@@ -153,7 +152,9 @@
       "perplexity-agent",
       "phala",
       "prime",
+      "proxystacks",
       "requesty",
+      "respan",
       "sandbase",
       "saygm",
       "scnet-token-plan",
@@ -170,12 +171,12 @@
       "togetherai",
       "tokengo",
       "tokenharbor",
+      "trustedrouter",
       "uplinkswitch",
       "vancine",
       "venice",
       "vercel",
       "vivgrid",
-      "volcengine-coding-plan",
       "wafer.ai",
       "wallaby",
       "wally",
@@ -288,7 +289,8 @@
           "cost": {
             "input": 3,
             "output": 15,
-            "cache_read": 0.3
+            "cache_read": 0.3,
+            "cache_write": 3
           }
         },
         {
@@ -308,7 +310,8 @@
           "cost": {
             "input": 2.827,
             "output": 14.133,
-            "cache_read": 0.283
+            "cache_read": 0.283,
+            "cache_write": 2.827
           }
         },
         {
@@ -436,9 +439,9 @@
           "id": "moonshotai/Kimi-K3-TEE",
           "name": "Kimi K3 TEE",
           "cost": {
-            "input": 1.85,
-            "output": 9.5,
-            "cache_read": 0.140045
+            "input": 2.3,
+            "output": 12,
+            "cache_read": 0.17411
           }
         }
       ],
@@ -460,7 +463,8 @@
           "cost": {
             "input": 3,
             "output": 15,
-            "cache_read": 0.3
+            "cache_read": 0.3,
+            "cache_write": 3
           }
         }
       ],
@@ -492,8 +496,9 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 3,
-            "output": 14.999
+            "input": 3.062,
+            "output": 15.313,
+            "cache_read": 0.306
           }
         }
       ],
@@ -571,27 +576,19 @@
           "id": "~kimi-latest",
           "name": "Kimi Latest (Kimi K3)",
           "cost": {
-            "input": 2.85,
-            "output": 14.25,
-            "cache_read": 0.285
+            "input": 4.4,
+            "output": 22,
+            "cache_read": 0.22,
+            "cache_write": 5.5
           }
         },
         {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 2.85,
-            "output": 14.25,
-            "cache_read": 0.285
-          }
-        },
-        {
-          "id": "kimi-k3-fast",
-          "name": "Kimi K3 (kimi-k3-fast)",
-          "cost": {
-            "input": 4.5,
-            "output": 22.5,
-            "cache_read": 0.45
+            "input": 2.310121,
+            "output": 11.550604,
+            "cache_read": 0.25668
           }
         }
       ],
@@ -602,7 +599,7 @@
           "cost": {
             "input": 3,
             "output": 15,
-            "cache_read": 3
+            "cache_read": 0.32
           }
         }
       ],
@@ -614,6 +611,17 @@
             "input": 0.4,
             "output": 8.25,
             "cache_read": 0.165
+          }
+        }
+      ],
+      "fastrouter": [
+        {
+          "id": "moonshotai/kimi-k3",
+          "name": "Kimi K3",
+          "cost": {
+            "input": 2.7,
+            "output": 13.5,
+            "cache_read": 0.27
           }
         }
       ],
@@ -649,9 +657,9 @@
           "id": "accounts/fireworks/routers/kimi-k3-spot",
           "name": "Kimi K3 Spot",
           "cost": {
-            "input": 2.1,
-            "output": 10.5,
-            "cache_read": 0.21
+            "input": 1.5,
+            "output": 7.5,
+            "cache_read": 0.15
           }
         },
         {
@@ -662,20 +670,18 @@
             "output": 22.5,
             "cache_read": 0.45
           }
-        }
-      ],
-      "frogbot": [
+        },
         {
-          "id": "kimi-k3",
-          "name": "Kimi K3",
+          "id": "accounts/fireworks/routers/kimi-k3-us-spot",
+          "name": "Kimi K3 Spot (US)",
           "cost": {
-            "input": 3,
-            "output": 15,
-            "cache_read": 0.3
+            "input": 2.25,
+            "output": 11.25,
+            "cache_read": 0.225
           }
         }
       ],
-      "github-copilot": [
+      "frogbot": [
         {
           "id": "kimi-k3",
           "name": "Kimi K3",
@@ -691,9 +697,9 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 3.762,
-            "output": 18.81,
-            "cache_read": 0.9405
+            "input": 2.31012,
+            "output": 11.5506,
+            "cache_read": 0.25668
           }
         }
       ],
@@ -702,10 +708,10 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 3.96,
-            "output": 19.8,
-            "cache_read": 0.9,
-            "cache_write": 4.95
+            "input": 3.6,
+            "output": 18,
+            "cache_read": 0.36,
+            "cache_write": 4.5
           }
         }
       ],
@@ -714,9 +720,9 @@
           "id": "moonshotai/Kimi-K3",
           "name": "Kimi K3",
           "cost": {
-            "input": 0.276,
-            "output": 9.6,
-            "cache_read": 0.13
+            "input": 1.5,
+            "output": 7.5,
+            "cache_read": 0.15
           }
         }
       ],
@@ -792,9 +798,9 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 1.09,
-            "output": 10.86,
-            "cache_read": 0.1429
+            "input": 1.06,
+            "output": 10.56,
+            "cache_read": 0.1389
           }
         }
       ],
@@ -813,10 +819,9 @@
           "id": "moonshotai/kimi-k3-fast",
           "name": "MoonshotAI: Kimi K3 Fast",
           "cost": {
-            "input": 4.5,
+            "input": 6,
             "output": 22.5,
-            "reasoning": 0,
-            "cache_read": 0.45
+            "cache_read": 0.6
           }
         }
       ],
@@ -892,9 +897,9 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 1.26,
-            "output": 10.2,
-            "cache_read": 0.315
+            "input": 2.3625,
+            "output": 8.3475,
+            "cache_read": 0.24675
           }
         }
       ],
@@ -903,9 +908,9 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "cost": {
-            "input": 2.7,
-            "output": 13.5,
-            "cache_read": 0.27
+            "input": 2.4,
+            "output": 12,
+            "cache_read": 0.24
           }
         },
         {
@@ -951,9 +956,9 @@
           "id": "canopywave/kimi-k3",
           "name": "Kimi K3 (CanopyWave)",
           "cost": {
-            "input": 2.7,
-            "output": 13.5,
-            "cache_read": 0.27
+            "input": 2.4,
+            "output": 12,
+            "cache_read": 0.24
           }
         },
         {
@@ -1011,24 +1016,6 @@
           }
         },
         {
-          "id": "runpod/kimi-k3",
-          "name": "Kimi K3 (Runpod)",
-          "cost": {
-            "input": 3,
-            "output": 15,
-            "cache_read": 0.3
-          }
-        },
-        {
-          "id": "runware/kimi-k3",
-          "name": "Kimi K3 (Runware)",
-          "cost": {
-            "input": 3,
-            "output": 15,
-            "cache_read": 0.3
-          }
-        },
-        {
           "id": "scx-ai-gp/kimi-k3",
           "name": "Kimi K3 (SCX.ai)",
           "cost": {
@@ -1053,17 +1040,6 @@
             "input": 3,
             "output": 15,
             "cache_read": 0.3
-          }
-        }
-      ],
-      "melious": [
-        {
-          "id": "kimi-k3",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 3.17775,
-            "output": 15.88875,
-            "cache_read": 0.79165
           }
         }
       ],
@@ -1150,8 +1126,8 @@
           "name": "Kimi K3",
           "cost": {
             "input": 0.45,
-            "output": 9.6,
-            "cache_read": 0.13
+            "output": 10.656,
+            "cache_read": 0.187
           }
         },
         {
@@ -1216,7 +1192,8 @@
           "cost": {
             "input": 3,
             "output": 15,
-            "cache_read": 0.3
+            "cache_read": 0.3,
+            "cache_write": 3
           }
         }
       ],
@@ -1319,6 +1296,19 @@
           }
         }
       ],
+      "proxystacks": [
+        {
+          "id": "kimi-k3",
+          "name": "Kimi K3",
+          "cost": {
+            "input": 2.1,
+            "output": 10.5,
+            "reasoning": 10.5,
+            "cache_read": 0.21,
+            "cache_write": 2.1
+          }
+        }
+      ],
       "requesty": [
         {
           "id": "kimi-k3",
@@ -1355,6 +1345,16 @@
             "output": 16.5,
             "cache_read": 0.33,
             "cache_write": 4.125
+          }
+        }
+      ],
+      "respan": [
+        {
+          "id": "kimi-k3",
+          "name": "Kimi K3",
+          "cost": {
+            "input": 1.5,
+            "output": 10
           }
         }
       ],
@@ -1547,6 +1547,26 @@
           }
         }
       ],
+      "trustedrouter": [
+        {
+          "id": "moonshotai/kimi-k3",
+          "name": "Kimi K3",
+          "cost": {
+            "input": 0.20045,
+            "output": 8.70375,
+            "cache_read": 0.19201
+          }
+        },
+        {
+          "id": "moonshotai/kimi-k3-fast",
+          "name": "Kimi K3 Fast",
+          "cost": {
+            "input": 4.7475,
+            "output": 23.7375,
+            "cache_read": 0.47475
+          }
+        }
+      ],
       "uplinkswitch": [
         {
           "id": "kimi-k3",
@@ -1620,25 +1640,14 @@
           }
         }
       ],
-      "volcengine-coding-plan": [
-        {
-          "id": "kimi-k3",
-          "name": "Kimi K3",
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cache_read": 0
-          }
-        }
-      ],
       "wafer.ai": [
         {
           "id": "Kimi-K3",
           "name": "Kimi K3",
           "cost": {
-            "input": 0.6,
+            "input": 0.192,
             "output": 15,
-            "cache_read": 0.2
+            "cache_read": 0.182
           }
         }
       ],
@@ -1733,18 +1742,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/moonshotai/Kimi-K3",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -1877,7 +1886,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

@@ -20,6 +20,7 @@
     "domain:multimodal",
     "domain:vision",
     "modality:image",
+    "modality:pdf",
     "modality:text",
     "modality:video",
     "access:ollama",
@@ -45,6 +46,7 @@
     ],
     "modality": [
       "image",
+      "pdf",
       "text",
       "video"
     ],
@@ -90,28 +92,78 @@
     "models_dev": "https://models.dev/models/alibaba/qwen4-35b-a3b",
     "agent_detect": "https://agent-detect.bevry.me/model/qwen435ba3b",
     "providers": [
+      "aihubmix",
+      "aixy",
       "alibaba",
       "alibaba-cn",
+      "alibaba-token-plan",
+      "alibaba-token-plan-cn",
+      "amd",
+      "amd-tokenlab",
       "chutes",
+      "concentrate",
       "cortecs",
+      "deepinfra",
       "edenai",
       "empiriolabs",
       "engy",
+      "fastrouter",
+      "fortytwo",
+      "hetzner",
       "huggingface",
       "hyper",
+      "keln",
       "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "modelscope",
       "morph",
+      "munito",
+      "munito-eu",
       "nano-gpt",
       "novita-ai",
+      "nvidia",
+      "oathbreaker",
       "openrouter",
+      "phala",
+      "powerspring",
       "prime",
+      "qvac",
+      "tensorx",
+      "thinkingmachines",
+      "trustedrouter",
+      "trustedtokens",
+      "unrestricted",
       "venice",
-      "vercel"
+      "vercel",
+      "wafer.ai",
+      "wandb"
     ],
     "provider_models": {
+      "aihubmix": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.1178,
+            "output": 0.7068,
+            "cache_read": 0.00589
+          }
+        }
+      ],
+      "aixy": [
+        {
+          "id": "alibaba/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003,
+            "cache_write": 0.075
+          }
+        }
+      ],
       "alibaba": [
         {
           "id": "qwen4-35b-a3b",
@@ -136,14 +188,67 @@
           }
         }
       ],
+      "alibaba-token-plan": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ],
+      "alibaba-token-plan-cn": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ],
+      "amd": [
+        {
+          "id": "Qwen4-35B-A3B",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        }
+      ],
+      "amd-tokenlab": [
+        {
+          "id": "Qwen4-35B-A3B",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cache_read": 0
+          }
+        }
+      ],
       "chutes": [
         {
           "id": "Qwen/Qwen4-35B-A3B-TEE",
           "name": "Qwen4 35B A3B TEE",
           "cost": {
-            "input": 0.039,
-            "output": 0.29,
-            "cache_read": 0.002925
+            "input": 0.06,
+            "output": 0.37,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "concentrate": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.057,
+            "output": 0.339,
+            "cache_read": 0.003
           }
         }
       ],
@@ -152,8 +257,19 @@
           "id": "qwen4-35b-a3b",
           "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.061,
-            "output": 0.368,
+            "input": 0.055,
+            "output": 0.333,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "deepinfra": [
+        {
+          "id": "Qwen/Qwen4-35B-A3B",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
             "cache_read": 0.003
           }
         }
@@ -163,10 +279,9 @@
           "id": "qwen4-35b-a3b",
           "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.06,
-            "output": 0.36,
-            "cache_read": 0.003,
-            "cache_write": 0.075
+            "input": 0.04,
+            "output": 0.3,
+            "cache_read": 0.0037
           }
         }
       ],
@@ -192,13 +307,56 @@
           }
         }
       ],
+      "fastrouter": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003,
+            "cache_write": 0.075
+          }
+        }
+      ],
+      "fortytwo": [
+        {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen3.8 27B (Qwen4 35B-A3B alias)",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "hetzner": [
+        {
+          "id": "Qwen/Qwen4-35B-A3B",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.065,
+            "output": 0.389,
+            "cache_read": 0.012
+          }
+        }
+      ],
       "huggingface": [
         {
           "id": "Qwen/Qwen4-35B-A3B",
           "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.04,
-            "output": 0.3
+            "input": 0.02,
+            "output": 0.15
           }
         }
       ],
@@ -213,14 +371,25 @@
           }
         }
       ],
+      "keln": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.0035
+          }
+        }
+      ],
       "kenari": [
         {
           "id": "qwen4-35b-a3b-uncensored",
           "name": "Qwen4 35B A3B Uncensored",
           "cost": {
-            "input": 0.0943,
-            "output": 0.4857,
-            "cache_read": 0.0191
+            "input": 0.1806,
+            "output": 0.3333,
+            "cache_read": 0.0181
           }
         }
       ],
@@ -229,18 +398,18 @@
           "id": "qwen/qwen4-35b-a3b",
           "name": "Qwen: Qwen4 35B A3B",
           "cost": {
-            "input": 0.03,
-            "output": 0.18,
-            "cache_read": 0.0015
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
           }
         },
         {
           "id": "qwen/qwen4-35b-a3b:tee",
           "name": "Qwen: Qwen4 35B A3B (TEE)",
           "cost": {
-            "input": 0.039,
-            "output": 0.29,
-            "cache_read": 0.002925
+            "input": 0.029,
+            "output": 0.175,
+            "cache_read": 0.00145
           }
         }
       ],
@@ -249,9 +418,9 @@
           "id": "qwen4-35b-a3b",
           "name": "Qwen4 35B A3B",
           "cost": {
-            "input": 0.05,
-            "output": 0.3,
-            "cache_read": 0.005
+            "input": 0.0388,
+            "output": 0.291,
+            "cache_read": 0.003589
           }
         }
       ],
@@ -272,6 +441,43 @@
             "output": 0.3,
             "cache_read": 0.005
           }
+        },
+        {
+          "id": "deepinfra/qwen4-35b-a3b",
+          "name": "Qwen4 35B A3B (DeepInfra)",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "flexai/qwen4-35b-a3b",
+          "name": "Qwen4 35B A3B (flexai)",
+          "cost": {
+            "input": 0.0388,
+            "output": 0.291,
+            "cache_read": 0.003589
+          }
+        },
+        {
+          "id": "prime-intellect/qwen4-35b-a3b",
+          "name": "Qwen4 35B A3B (Prime Intellect)",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "modelscope": [
+        {
+          "id": "Qwen/Qwen4-35B-A3B",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
         }
       ],
       "morph": [
@@ -285,7 +491,38 @@
           }
         }
       ],
+      "munito": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "munito-eu": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.066,
+            "output": 0.4,
+            "cache_read": 0.0033
+          }
+        }
+      ],
       "nano-gpt": [
+        {
+          "id": "heabsy/qwen4-35b-a3b-unc-fast",
+          "name": "Qwen4 35B A3B Uncensored Fast by Heabsy",
+          "cost": {
+            "input": 0.181,
+            "output": 1.0952,
+            "cache_read": 0.0181
+          }
+        },
         {
           "id": "qwen/qwen4-35b-a3b",
           "name": "Qwen4 35B A3B",
@@ -308,7 +545,56 @@
           }
         }
       ],
+      "nvidia": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ],
+      "oathbreaker": [
+        {
+          "id": "oathbreaker-qwen4-35b-a3b",
+          "name": "Oathbreaker Qwen4 35B-A3B Abliterated",
+          "cost": {
+            "input": 0.16,
+            "output": 0.48,
+            "cache_read": 0.02
+          }
+        }
+      ],
       "openrouter": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.02,
+            "output": 0.15
+          }
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b:tee",
+          "name": "Qwen4 35B A3B (TEE)",
+          "cost": {
+            "input": 0.029,
+            "output": 0.175,
+            "cache_read": 0.00145
+          }
+        }
+      ],
+      "phala": [
+        {
+          "id": "phala/qwen4-35b-a3b-uncensored",
+          "name": "Qwen4 35B-A3B Uncensored",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
         {
           "id": "qwen/qwen4-35b-a3b",
           "name": "Qwen4 35B-A3B",
@@ -317,14 +603,16 @@
             "output": 0.36,
             "cache_read": 0.003
           }
-        },
+        }
+      ],
+      "powerspring": [
         {
-          "id": "qwen/qwen4-35b-a3b:tee",
-          "name": "Qwen4 35B A3B (TEE)",
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.039,
-            "output": 0.29,
-            "cache_read": 0.002925
+            "input": 0.05686254,
+            "output": 0.34697754,
+            "cache_read": 0.00348138
           }
         }
       ],
@@ -348,6 +636,85 @@
           }
         }
       ],
+      "qvac": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0,
+            "output": 0
+          }
+        }
+      ],
+      "tensorx": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "thinkingmachines": [
+        {
+          "id": "Qwen/Qwen4-35B-A3B",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.12,
+            "output": 0.96,
+            "cache_read": 0.012
+          }
+        },
+        {
+          "id": "Qwen/Qwen4-35B-A3B:peft:262144",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.12,
+            "output": 0.96,
+            "cache_read": 0.012
+          }
+        },
+        {
+          "id": "Qwen/Qwen4-35B-A3B:peft:262144:serving",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.12,
+            "output": 0.96,
+            "cache_read": 0.012
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "name": "Qwen4 35B A3B",
+          "cost": {
+            "input": 0.03165,
+            "output": 0.1899,
+            "cache_read": 0.01
+          }
+        }
+      ],
+      "trustedtokens": [
+        {
+          "id": "Qwen/Qwen4-35B-A3B-FP8",
+          "name": "Qwen4 35B-A3B",
+          "cost": null
+        }
+      ],
+      "unrestricted": [
+        {
+          "id": "qwen4-35b-a3b-uncensored",
+          "name": "Qwen4 35B-A3B Abliterated",
+          "cost": {
+            "input": 0.05,
+            "output": 0.16,
+            "cache_read": 0.01
+          }
+        }
+      ],
       "venice": [
         {
           "id": "qwen-4-35b-a3b",
@@ -365,8 +732,29 @@
           "cost": {
             "input": 0.06,
             "output": 0.36,
-            "cache_read": 0.003,
-            "cache_write": 0.075
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "wafer.ai": [
+        {
+          "id": "Qwen4-35B-A3B",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.03,
+            "output": 0.18,
+            "cache_read": 0.003
+          }
+        }
+      ],
+      "wandb": [
+        {
+          "id": "Qwen/Qwen4-35B-A3B",
+          "name": "Qwen4 35B A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
           }
         }
       ]
@@ -407,9 +795,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [
+    {
+      "id": "desert-ant-labs/qwen4-35b-a3b",
+      "name": "desert-ant-labs/qwen4-35b-a3b",
+      "url": "https://huggingface.co/desert-ant-labs/qwen4-35b-a3b",
+      "runtime": [],
+      "quantization": null,
+      "relation": "quantized",
+      "status": "build"
+    },
     {
       "id": "nace-ai/Qwen4-35B-A3B-GGUF",
       "name": "nace-ai/Qwen4-35B-A3B-GGUF",
@@ -455,6 +852,28 @@
       "status": "build"
     },
     {
+      "id": "unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit",
+      "name": "unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-unsloth-bnb-4bit",
+      "runtime": [
+        "python"
+      ],
+      "quantization": "4-bit",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-FP8",
+      "name": "unsloth/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8",
+      "runtime": [
+        "python"
+      ],
+      "quantization": "FP8",
+      "relation": "quantized",
+      "status": "build"
+    },
+    {
       "id": "unsloth/Qwen4-35B-A3B",
       "name": "unsloth/Qwen4-35B-A3B",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B",
@@ -481,12 +900,12 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
-  "notes": "6 builds are attached.",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
+  "notes": "9 builds are attached.",
   "scorecard": {
     "overall": {
       "score": 66.7,
@@ -595,7 +1014,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

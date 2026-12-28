@@ -88,7 +88,6 @@
       "engy",
       "evroc",
       "greenpt",
-      "hetzner",
       "huggingface",
       "inferx",
       "kilo",
@@ -116,6 +115,7 @@
       "siliconflow-cn",
       "sokkan",
       "thinkingmachines",
+      "trustedrouter",
       "trustedtokens",
       "umans-ai-coding-plan",
       "venice",
@@ -202,9 +202,9 @@
           "id": "qwen3.6-35b-a3b",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
-            "input": 0.104,
-            "output": 0.613,
-            "cache_read": 0.026
+            "input": 0.182,
+            "output": 1.231,
+            "cache_read": 0.027
           }
         }
       ],
@@ -273,17 +273,6 @@
           }
         }
       ],
-      "hetzner": [
-        {
-          "id": "Qwen/Qwen3.6-35B-A3B-FP8",
-          "name": "Qwen3.6 35B A3B FP8",
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cache_read": 0
-          }
-        }
-      ],
       "huggingface": [
         {
           "id": "Qwen/Qwen3.6-35B-A3B",
@@ -318,9 +307,9 @@
           "id": "qwen/qwen3.6-35b-a3b",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
-            "input": 0.05,
-            "output": 0.7,
-            "cache_read": 0.025
+            "input": 0.375,
+            "output": 2.25,
+            "cache_read": 0.108
           }
         }
       ],
@@ -340,8 +329,9 @@
           "id": "qwen3.6-35b-a3b",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
-            "input": 0.375,
-            "output": 2.25
+            "input": 0.1,
+            "output": 0.88,
+            "cache_read": 0.045
           }
         }
       ],
@@ -352,6 +342,24 @@
           "cost": {
             "input": 0.375,
             "output": 2.25
+          }
+        },
+        {
+          "id": "inference.net/qwen3.6-35b-a3b",
+          "name": "Qwen3.6 35B A3B (Inference.net)",
+          "cost": {
+            "input": 0.1,
+            "output": 0.88,
+            "cache_read": 0.045
+          }
+        },
+        {
+          "id": "prime-intellect/qwen3.6-35b-a3b",
+          "name": "Qwen3.6 35B A3B (Prime Intellect)",
+          "cost": {
+            "input": 0.12,
+            "output": 0.9,
+            "cache_read": 0.108
           }
         }
       ],
@@ -553,8 +561,8 @@
           "id": "qwen3.6-35b-a3b",
           "name": "Qwen3.6 35B-A3B",
           "cost": {
-            "input": 0.204352,
-            "output": 1.22364
+            "input": 0.2196784,
+            "output": 1.315413
           }
         }
       ],
@@ -617,6 +625,17 @@
             "input": 0.45,
             "output": 1.335,
             "cache_read": 0.09
+          }
+        }
+      ],
+      "trustedrouter": [
+        {
+          "id": "qwen/qwen3.6-35b-a3b",
+          "name": "Qwen3.6 35B A3B",
+          "cost": {
+            "input": 0.047475,
+            "output": 0.3165,
+            "cache_read": 0.015825
           }
         }
       ],
@@ -711,7 +730,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-08"
+    "checked_at": "2026-12-28"
   },
   "builds": [
     {
@@ -763,11 +782,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
-      "retrieved_at": "2026-12-08"
+      "retrieved_at": "2026-12-28"
     }
   ],
-  "verified_at": "2026-12-08",
-  "updated_at": "2026-12-08",
+  "verified_at": "2026-12-28",
+  "updated_at": "2026-12-28",
   "notes": "4 builds are attached.",
   "scorecard": {
     "overall": {
@@ -914,7 +933,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-28",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }
