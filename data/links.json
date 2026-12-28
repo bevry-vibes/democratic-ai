@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:01:02.958Z",
-  "pull_id": "20261228T194632Z",
+  "updated_at": "2026-12-28T21:14:45.880Z",
+  "pull_id": "20261228T211324Z",
   "sources": {
     "models_dev": {
       "url": "https://models.dev/api.json",
@@ -17,10 +17,10 @@
     }
   },
   "counts": {
-    "models": 283,
-    "with_models_dev": 246,
-    "with_agent_detect": 163,
-    "unmatched": 555
+    "models": 286,
+    "with_models_dev": 248,
+    "with_agent_detect": 164,
+    "unmatched": 599
   },
   "models": {
     "allenai/DR-Tulu2-4B": {
@@ -7560,6 +7560,9 @@
       }
     },
     "FunAudioLLM/Qwen-Audio-3.1-Jev": {
+      "agent_detect": "https://agent-detect.bevry.me/model/qwenaudio31jev"
+    },
+    "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny": {
       "agent_detect": "https://agent-detect.bevry.me/model/qwenaudio31jev"
     },
     "FunAudioLLM/Search-ASR": {
@@ -59538,6 +59541,494 @@
             "cost": {
               "input": 0.83,
               "output": 2.5
+            }
+          }
+        ]
+      }
+    },
+    "tencent/Hy4.1-flash": {
+      "models_dev": "https://models.dev/models/tencent/hy4.1-flash",
+      "providers": [
+        "chutes",
+        "cortecs",
+        "crossmodel",
+        "deepinfra",
+        "fireworks-ai",
+        "huggingface",
+        "kenari",
+        "kilo",
+        "llmgateway",
+        "llmgateway-providers",
+        "nano-gpt",
+        "openrouter",
+        "tencent-token-plan",
+        "tencent-token-plan-intl",
+        "tencent-tokenhub",
+        "trustedrouter",
+        "vercel"
+      ],
+      "provider_models": {
+        "chutes": [
+          {
+            "id": "tencent/Hy4.1-Flash-TEE",
+            "name": "Hy4.1 Flash TEE",
+            "cost": {
+              "input": 0.6,
+              "output": 2.4,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "cortecs": [
+          {
+            "id": "hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.321,
+              "output": 0.642,
+              "cache_read": 0.064
+            }
+          }
+        ],
+        "crossmodel": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.08,
+              "output": 0.32,
+              "cache_read": 0.0032,
+              "cache_write": 0.08
+            }
+          }
+        ],
+        "deepinfra": [
+          {
+            "id": "tencent/Hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
+            }
+          }
+        ],
+        "fireworks-ai": [
+          {
+            "id": "accounts/fireworks/models/hy4p1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "huggingface": [
+          {
+            "id": "tencent/Hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
+            }
+          }
+        ],
+        "kenari": [
+          {
+            "id": "hy4-1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.0694,
+              "output": 0.2778,
+              "cache_read": 0.0042
+            }
+          }
+        ],
+        "kilo": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Tencent: Hy4.1 flash (new)",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash:tee",
+            "name": "Tencent: Hy4.1 flash (TEE)",
+            "cost": {
+              "input": 0.6,
+              "output": 2.4,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "llmgateway": [
+          {
+            "id": "hy4.1-flash",
+            "name": "Hy4.1 Flash",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "llmgateway-providers": [
+          {
+            "id": "deepinfra/hy4.1-flash",
+            "name": "Hy4.1 Flash (DeepInfra)",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 Flash (Tencent Cloud)",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "nano-gpt": [
+          {
+            "id": "TEE/hy4.1-flash",
+            "name": "Tencent Hy4.1 Flash TEE",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.015
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Tencent Hy4.1 Flash",
+            "cost": {
+              "input": 0.035,
+              "output": 0.1405,
+              "cache_read": 0.0015
+            }
+          }
+        ],
+        "openrouter": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.035,
+              "output": 0.1405,
+              "cache_read": 0.0015
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash:tee",
+            "name": "Hy4.1 flash (TEE)",
+            "cost": {
+              "input": 0.6,
+              "output": 2.4,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "tencent-token-plan": [
+          {
+            "id": "hy4-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.074858,
+              "output": 0.299433,
+              "cache_read": 0.002994
+            }
+          }
+        ],
+        "tencent-token-plan-intl": [
+          {
+            "id": "hy4-flash",
+            "name": "Hy4.1 flash",
+            "cost": null
+          }
+        ],
+        "tencent-tokenhub": [
+          {
+            "id": "hy4-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "trustedrouter": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.07385,
+              "output": 0.296455,
+              "cache_read": 0.01
+            }
+          }
+        ],
+        "vercel": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Tencent Hy4.1 Flash",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
+            }
+          }
+        ]
+      }
+    },
+    "tencent/Hy4.1-flash-INT4": {
+      "models_dev": "https://models.dev/models/tencent/hy4.1-flash",
+      "providers": [
+        "chutes",
+        "cortecs",
+        "crossmodel",
+        "deepinfra",
+        "fireworks-ai",
+        "huggingface",
+        "kenari",
+        "kilo",
+        "llmgateway",
+        "llmgateway-providers",
+        "nano-gpt",
+        "openrouter",
+        "tencent-token-plan",
+        "tencent-token-plan-intl",
+        "tencent-tokenhub",
+        "trustedrouter",
+        "vercel"
+      ],
+      "provider_models": {
+        "chutes": [
+          {
+            "id": "tencent/Hy4.1-Flash-TEE",
+            "name": "Hy4.1 Flash TEE",
+            "cost": {
+              "input": 0.6,
+              "output": 2.4,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "cortecs": [
+          {
+            "id": "hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.321,
+              "output": 0.642,
+              "cache_read": 0.064
+            }
+          }
+        ],
+        "crossmodel": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.08,
+              "output": 0.32,
+              "cache_read": 0.0032,
+              "cache_write": 0.08
+            }
+          }
+        ],
+        "deepinfra": [
+          {
+            "id": "tencent/Hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
+            }
+          }
+        ],
+        "fireworks-ai": [
+          {
+            "id": "accounts/fireworks/models/hy4p1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "huggingface": [
+          {
+            "id": "tencent/Hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
+            }
+          }
+        ],
+        "kenari": [
+          {
+            "id": "hy4-1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.0694,
+              "output": 0.2778,
+              "cache_read": 0.0042
+            }
+          }
+        ],
+        "kilo": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Tencent: Hy4.1 flash (new)",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash:tee",
+            "name": "Tencent: Hy4.1 flash (TEE)",
+            "cost": {
+              "input": 0.6,
+              "output": 2.4,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "llmgateway": [
+          {
+            "id": "hy4.1-flash",
+            "name": "Hy4.1 Flash",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "llmgateway-providers": [
+          {
+            "id": "deepinfra/hy4.1-flash",
+            "name": "Hy4.1 Flash (DeepInfra)",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 Flash (Tencent Cloud)",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "nano-gpt": [
+          {
+            "id": "TEE/hy4.1-flash",
+            "name": "Tencent Hy4.1 Flash TEE",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.015
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Tencent Hy4.1 Flash",
+            "cost": {
+              "input": 0.035,
+              "output": 0.1405,
+              "cache_read": 0.0015
+            }
+          }
+        ],
+        "openrouter": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.035,
+              "output": 0.1405,
+              "cache_read": 0.0015
+            }
+          },
+          {
+            "id": "tencent/hy4.1-flash:tee",
+            "name": "Hy4.1 flash (TEE)",
+            "cost": {
+              "input": 0.6,
+              "output": 2.4,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "tencent-token-plan": [
+          {
+            "id": "hy4-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.074858,
+              "output": 0.299433,
+              "cache_read": 0.002994
+            }
+          }
+        ],
+        "tencent-token-plan-intl": [
+          {
+            "id": "hy4-flash",
+            "name": "Hy4.1 flash",
+            "cost": null
+          }
+        ],
+        "tencent-tokenhub": [
+          {
+            "id": "hy4-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.07,
+              "output": 0.281,
+              "cache_read": 0.003
+            }
+          }
+        ],
+        "trustedrouter": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Hy4.1 flash",
+            "cost": {
+              "input": 0.07385,
+              "output": 0.296455,
+              "cache_read": 0.01
+            }
+          }
+        ],
+        "vercel": [
+          {
+            "id": "tencent/hy4.1-flash",
+            "name": "Tencent Hy4.1 Flash",
+            "cost": {
+              "input": 0.056,
+              "output": 0.2248,
+              "cache_read": 0.0024
             }
           }
         ]

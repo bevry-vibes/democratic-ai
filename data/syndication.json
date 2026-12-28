@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:01:04.641Z",
-  "pull_id": "20261228T194632Z",
+  "updated_at": "2026-12-28T21:14:46.109Z",
+  "pull_id": "20261228T211324Z",
   "method": {
     "note": "A count of independent listings and evidence. It is not a quality score, a reciprocity tier, or a measure of weights openness.",
     "weights": {
@@ -32,22 +32,22 @@
     }
   ],
   "counts": {
-    "models": 385,
-    "builds_and_probes_skipped": 453,
-    "average_score": 1.53,
+    "models": 423,
+    "builds_and_probes_skipped": 462,
+    "average_score": 1.43,
     "bands": {
-      "self-only": 208,
-      "weak": 68,
-      "moderate": 27,
-      "emerging": 57,
+      "self-only": 239,
+      "weak": 73,
+      "moderate": 28,
+      "emerging": 58,
       "strong": 25
     },
     "sources": {
-      "hugging-face": 385,
-      "research": 69,
-      "models.dev": 81,
-      "agent-detect": 68,
-      "openrouter": 37
+      "hugging-face": 423,
+      "research": 74,
+      "models.dev": 82,
+      "agent-detect": 69,
+      "openrouter": 38
     }
   },
   "models": {
@@ -1676,6 +1676,35 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "tencent/Hy4.1-flash": {
+      "score": 5,
+      "points": 5,
+      "band": "moderate",
+      "sources": [
+        {
+          "id": "models.dev",
+          "url": "https://models.dev/models/tencent/hy4.1-flash",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "openrouter",
+          "url": "https://openrouter.ai/tencent/hy4.1-flash",
+          "weight": 2,
+          "kind": "aggregator",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/Hy4.1-flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "webAI-Official/granite-4.2-8B": {
       "score": 5,
       "points": 5,
@@ -2020,6 +2049,28 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny": {
+      "score": 3,
+      "points": 3,
+      "band": "emerging",
+      "sources": [
+        {
+          "id": "agent-detect",
+          "url": "https://agent-detect.bevry.me/model/qwenaudio31jev",
+          "weight": 3,
+          "kind": "registry",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -2988,6 +3039,116 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/YatharthS/VelvetVoice",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "AmphionLive/AmphionLive-1.0-0.6B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2612.13684",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/AmphionLive/AmphionLive-1.0-0.6B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "AmphionLive/AmphionLive-1.0-1.7B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2612.13684",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/AmphionLive/AmphionLive-1.0-1.7B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "AmphionLive/AmphionLive-1.0-4B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2612.13684",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/AmphionLive/AmphionLive-1.0-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "AmphionLive/AmphionLive-1.0-9B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2612.13684",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/AmphionLive/AmphionLive-1.0-9B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "AmphionLive/AmphionLive-VoiceControl-9B": {
+      "score": 1,
+      "points": 1,
+      "band": "weak",
+      "sources": [
+        {
+          "id": "research",
+          "url": "https://arxiv.org/abs/2612.13684",
+          "weight": 1,
+          "kind": "research",
+          "self": false
+        },
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/AmphionLive/AmphionLive-VoiceControl-9B",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -4491,6 +4652,81 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "AmphionLive/AmphionLive-1.0-Talker": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/AmphionLive/AmphionLive-1.0-Talker",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "BananaPeelLabs/peel-listen-1": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/BananaPeelLabs/peel-listen-1",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "Cactus-Compute/whistle": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Cactus-Compute/whistle",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "Cloudflare/clef-2": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Cloudflare/clef-2",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "clxudfast/open-cuddle-4b": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/clxudfast/open-cuddle-4b",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "CohereLabs/cohere-transcribe-03-2026": {
       "score": 0,
       "points": 0,
@@ -4604,6 +4840,21 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/CohereLabs/tiny-aya-l2-thinker",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "d-s-b/cohere-nano-redux-1.58bit": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/d-s-b/cohere-nano-redux-1.58bit",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -4911,6 +5162,21 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "divergentlabs/alderson": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/divergentlabs/alderson",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "Edge0/Audio8-ASR-Infinite": {
       "score": 0,
       "points": 0,
@@ -5001,6 +5267,36 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "FeanorLabs/Kirinki-110M": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/FeanorLabs/Kirinki-110M",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "FeanorLabs/Kirinki-Global": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/FeanorLabs/Kirinki-Global",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "fishaudio/drama-3": {
       "score": 0,
       "points": 0,
@@ -5009,6 +5305,36 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/fishaudio/drama-3",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "fishaudio/realtime1-mini-atd": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "fishaudio/realtime1-mini-thinker": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -5159,6 +5485,21 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "ibm-granite/granite-docling-v2-2b": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -5369,21 +5710,6 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/inclusionAI/LLaDA2.2-mini",
-          "weight": 0,
-          "kind": "host",
-          "self": true
-        }
-      ],
-      "checked_at": "2026-12-28"
-    },
-    "inclusionAI/MergeBench-VL": {
-      "score": 0,
-      "points": 0,
-      "band": "self-only",
-      "sources": [
-        {
-          "id": "hugging-face",
-          "url": "https://huggingface.co/inclusionAI/MergeBench-VL",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -5901,6 +6227,21 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "lox9973/MiniT2I-B-16-MF-compact": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/lox9973/MiniT2I-B-16-MF-compact",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "LoyalAI/dsv4-flash-0731-vision": {
       "score": 0,
       "points": 0,
@@ -6201,6 +6542,21 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "Maincode/Matilda-Quokka-1-40B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "meituan-longcat/LongCat-Video-Avatar-1.6": {
       "score": 0,
       "points": 0,
@@ -6209,6 +6565,21 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/meituan-longcat/LongCat-Video-Avatar-1.6",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "microsoft/Aion-1.0-Instruct-2.3B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -6756,6 +7127,51 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "owensong/Inflect-Atom-v3": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/owensong/Inflect-Atom-v3",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "owensong/Inflect-Micro-v3": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/owensong/Inflect-Micro-v3",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "owensong/Inflect-Mini-v3": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/owensong/Inflect-Mini-v3",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "Qwen/Qwen-Image-2.1": {
       "score": 0,
       "points": 0,
@@ -6824,6 +7240,126 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/Reson8/Rumble-2-Flash",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "Sandflow/dust-research-v1-2b": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-2b",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "Sandflow/dust-research-v1-4b": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-4b",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "Sandflow/dust-research-v1-9b": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "software-mansion/Reverb-TTS": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/software-mansion/Reverb-TTS",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "software-mansion/versorMT-EU10": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/software-mansion/versorMT-EU10",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "SperoAI/odesa-1-fast": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/SperoAI/odesa-1-fast",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "SperoAI/odesa-1-mini": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/SperoAI/odesa-1-mini",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "SperoAI/odesa-1-pro": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/SperoAI/odesa-1-pro",
           "weight": 0,
           "kind": "host",
           "self": true
@@ -6936,6 +7472,21 @@
       ],
       "checked_at": "2026-12-28"
     },
+    "TelegramMessenger/TinyASR": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
     "tencent/Hy4-flash-base": {
       "score": 0,
       "points": 0,
@@ -6944,6 +7495,81 @@
         {
           "id": "hugging-face",
           "url": "https://huggingface.co/tencent/Hy4-flash-base",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "tencent/WeMM-Ecom-0.8B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/WeMM-Ecom-0.8B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "tencent/WeMM-Ecom-2B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/WeMM-Ecom-2B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "tencent/WeMM-Ecom-35B-A3B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/WeMM-Ecom-35B-A3B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "tencent/WeMM-Ecom-4B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/WeMM-Ecom-4B",
+          "weight": 0,
+          "kind": "host",
+          "self": true
+        }
+      ],
+      "checked_at": "2026-12-28"
+    },
+    "tencent/WeMM-Ecom-9B": {
+      "score": 0,
+      "points": 0,
+      "band": "self-only",
+      "sources": [
+        {
+          "id": "hugging-face",
+          "url": "https://huggingface.co/tencent/WeMM-Ecom-9B",
           "weight": 0,
           "kind": "host",
           "self": true

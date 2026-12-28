@@ -1627,6 +1627,74 @@
     "inclusionAI/MergeBench-VL": [
       "status:documentation",
       "domain:evaluation"
+    ],
+    "AmphionLive/AmphionLive-1.0-0.6B": [
+      "task:real-time-interaction",
+      "task:speech-synthesis"
+    ],
+    "AmphionLive/AmphionLive-1.0-1.7B": [
+      "task:real-time-interaction",
+      "task:speech-synthesis"
+    ],
+    "AmphionLive/AmphionLive-1.0-4B": [
+      "task:real-time-interaction",
+      "task:speech-synthesis"
+    ],
+    "AmphionLive/AmphionLive-1.0-9B": [
+      "task:real-time-interaction",
+      "task:speech-synthesis"
+    ],
+    "AmphionLive/AmphionLive-1.0-Talker": [
+      "task:real-time-interaction"
+    ],
+    "AmphionLive/AmphionLive-VoiceControl-9B": [
+      "task:real-time-interaction",
+      "task:tool-calling",
+      "task:audio-language",
+      "domain:speech",
+      "domain:tooling",
+      "modality:audio",
+      "modality:text"
+    ],
+    "clxudfast/open-cuddle-4b": [
+      "task:real-time-interaction",
+      "task:speech-synthesis"
+    ],
+    "fishaudio/realtime1-mini-thinker": [
+      "task:audio-language",
+      "task:real-time-interaction",
+      "task:reasoning",
+      "task:tool-calling"
+    ],
+    "fishaudio/realtime1-mini-atd": [
+      "task:voice-activity-detection",
+      "task:real-time-interaction",
+      "domain:speech",
+      "modality:audio"
+    ],
+    "divergentlabs/alderson": [
+      "task:text-classification",
+      "domain:language",
+      "domain:tooling",
+      "modality:text"
+    ],
+    "Sandflow/dust-research-v1-2b": [
+      "task:3d-generation",
+      "domain:vision"
+    ],
+    "Sandflow/dust-research-v1-4b": [
+      "task:3d-generation",
+      "domain:vision"
+    ],
+    "Sandflow/dust-research-v1-9b": [
+      "task:3d-generation",
+      "domain:vision"
+    ],
+    "ibm-granite/granite-docling-v2-2b": [
+      "task:ocr"
+    ],
+    "Cloudflare/clef-2": [
+      "task:text-classification"
     ]
   },
   "packager_orgs": [
@@ -1637,6 +1705,9 @@
   ],
   "model_pipeline_exclusions": {
     "FunAudioLLM/Qwen-Audio-3.1-Jev": [
+      "feature-extraction"
+    ],
+    "fishaudio/realtime1-mini-atd": [
       "feature-extraction"
     ]
   }
