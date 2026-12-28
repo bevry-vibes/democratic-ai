@@ -243,6 +243,7 @@ function norm(value: string): string {
 }
 
 function licenseClass(id: string): string {
+  if (id === "gpl-3.0") return "reciprocal"
   if (["apache-2.0", "mit", "cc-by-4.0", "cc-by-sa-4.0", "odc-by", "openmdw-1.1"].includes(id)) {
     return id.startsWith("cc-by-sa") ? "reciprocal" : "permissive"
   }
