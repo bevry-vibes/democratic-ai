@@ -7,7 +7,7 @@
     "description": "AIs that are for the people, not empire",
     "url": "https://x.com/i/lists/2084302656580034676",
     "owner_id": "49753661",
-    "member_count": 71,
+    "member_count": 74,
     "private": false,
     "created_at": "2026-08-03T15:37:32.000Z",
     "fetched_at": "2026-12-29"
@@ -1874,6 +1874,89 @@
       "x_bio": "Weight Space Learning, Weight Space Programming, Weight Space Labs - building a foundation model of neural networks.",
       "x_followers": 8840,
       "notes": "Weight Space Learning and the theta model family; X list member as of 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": true
+    },
+    {
+      "id": "kyutai",
+      "name": "Kyutai",
+      "kind": "organization",
+      "roles": [
+        "model-lab",
+        "researcher"
+      ],
+      "x": [
+        "kyutai_labs"
+      ],
+      "x_url": "https://x.com/kyutai_labs",
+      "website": "https://kyutai.org/",
+      "hugging_face": "kyutai",
+      "github": null,
+      "domains": [
+        "speech",
+        "vision",
+        "language"
+      ],
+      "contexts": [],
+      "x_bio": "Open-science AI lab",
+      "x_followers": 28458,
+      "notes": "Non-profit open-science AI lab in Paris; open-weight and open-source releases include Kyutai TTS, Unmute, Pocket TTS, and MIRAGE. Added to the Democratic AI X list on 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": true
+    },
+    {
+      "id": "cactus-compute",
+      "name": "Cactus Compute",
+      "kind": "organization",
+      "roles": [
+        "model-lab"
+      ],
+      "x": [
+        "cactuscompute"
+      ],
+      "x_url": "https://x.com/cactuscompute",
+      "website": "https://cactuscompute.com/",
+      "hugging_face": "Cactus-Compute",
+      "github": null,
+      "domains": [
+        "speech",
+        "vision",
+        "language"
+      ],
+      "contexts": [
+        "on-device",
+        "edge"
+      ],
+      "x_bio": "Foundation Models For Tiny Devices",
+      "x_followers": 4742,
+      "notes": "On-device foundation-model lab; open-weight tiny models include Needle, Mirage, and Whistle. Added to the Democratic AI X list on 29 December 2026.",
+      "verified_at": "2026-12-29",
+      "hf_followed": true
+    },
+    {
+      "id": "ampixa-labs",
+      "name": "Ampixa Labs",
+      "kind": "organization",
+      "roles": [
+        "model-lab"
+      ],
+      "x": [
+        "__ampixa__"
+      ],
+      "x_url": "https://x.com/__ampixa__",
+      "website": "https://github.com/Ampixa/sanoTTS",
+      "hugging_face": "ampixa",
+      "github": "Ampixa",
+      "domains": [
+        "speech"
+      ],
+      "contexts": [
+        "on-device",
+        "edge"
+      ],
+      "x_bio": "Building cool stuff for Human Interaction Layer",
+      "x_followers": 837,
+      "notes": "Tiny open-source TTS project (sanoTTS, GPL-3.0/MIT). Added to the Democratic AI X list on 29 December 2026.",
       "verified_at": "2026-12-29",
       "hf_followed": true
     }
