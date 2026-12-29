@@ -120,6 +120,17 @@
     "tencent/WeMM-Ecom-2B": "WeMM-Ecom 2B is Tencent's Apache-2.0 multimodal model for fine-grained e-commerce content understanding.",
     "tencent/WeMM-Ecom-4B": "WeMM-Ecom 4B is Tencent's Apache-2.0 multimodal model for fine-grained e-commerce content understanding.",
     "tencent/WeMM-Ecom-9B": "WeMM-Ecom 9B is Tencent's Apache-2.0 multimodal model for fine-grained e-commerce content understanding.",
-    "tencent/WeMM-Ecom-35B-A3B": "WeMM-Ecom 35B-A3B is Tencent's Apache-2.0 35B-parameter (3B active) multimodal MoE for fine-grained e-commerce content understanding."
+    "tencent/WeMM-Ecom-35B-A3B": "WeMM-Ecom 35B-A3B is Tencent's Apache-2.0 35B-parameter (3B active) multimodal MoE for fine-grained e-commerce content understanding.",
+    "ampixa/bantawa-tts": "Ampixa Labs' gated Bantawa (Rai, Kiranti) text-to-speech model, an ONNX Piper/VITS build for a low-resource language of Nepal, under CC-BY-NC-ND-4.0.",
+    "ampixa/dhimal-tts": "Ampixa Labs' gated Dhimal text-to-speech model, an ONNX Piper/VITS build for a low-resource language of Nepal, under CC-BY-NC-ND-4.0.",
+    "ampixa/gurung-tts": "Ampixa Labs' gated Gurung (Tamu Kyi) text-to-speech model, an ONNX Piper/VITS build for a low-resource language of Nepal, under CC-BY-NC-ND-4.0.",
+    "ampixa/limbu-tts": "Ampixa Labs' gated Limbu (Yakthung, Kiranti) text-to-speech model, an ONNX Piper/VITS build for a low-resource language of Nepal, under CC-BY-NC-ND-4.0.",
+    "ampixa/limbu-ocr": "Ampixa Labs' gated Limbu OCR model, a PaddleOCR PP-OCRv5 build covering Limbu (Sirijonga/Yakthung) and Devanagari text, under Apache-2.0.",
+    "ampixa/khatraASR": "Ampixa Labs' gated Khatra ASR stack, an ONNX speech-recognition release under an internal-research-only licence.",
+    "ampixa/khatraTTS": "Ampixa Labs' gated Khatra TTS stack, a speech-synthesis release under an internal-research-only licence.",
+    "ampixa/rani-asr": "Ampixa Labs' Rani is a Nepali speech-recognition model, a NeMo Conformer ASR checkpoint under the Rani model licence.",
+    "ampixa/mitra-detector-d3": "Ampixa Labs' gated Mitra D3 text-classification detector, fine-tuned from microsoft/deberta-v3-small under the mitra-research-use licence.",
+    "ampixa/nepa-newa-tamang-translator": "Ampixa Labs' gated Nepali ⇄ Newari and Nepali ⇄ Tamang voice-assistant stack, with ONNX ASR, TTS, and translation components under the Gemma terms of use.",
+    "ampixa/news-tts": "Ampixa Labs' gated newsTTS stack of Nepali voices, built from ONNX Kokoro and RVC models under its gated Ampixa licence."
   }
 }

@@ -93,6 +93,25 @@
     "divergentlabs/alderson",
     "owensong/Inflect-Atom-v3",
     "owensong/Inflect-Micro-v3",
-    "owensong/Inflect-Mini-v3"
+    "owensong/Inflect-Mini-v3",
+    "apple/FLiTo",
+    "dots-studio/dots.scribe",
+    "dots-studio/dots.scribe-fp8",
+    "dots-studio/dots.scribe-mini",
+    "Thinkcat-Labs/Thinkcat",
+    "internlm/Sage-NCP-Preview-9B-Instruct",
+    "internlm/Sage-NCP-Preview-9B-Agent",
+    "internlm/Sage-NCP-Preview-9B-Blender",
+    "FermionResearch/Neutrino-2",
+    "sensenova/SenseNova-Decision-4B",
+    "DataifyResearch/Minimax-h3_Singularity_V3",
+    "Aratako/Drama-3-Japanese-v2",
+    "x-square-robot/Wall-Brain-9B-0930",
+    "TencentARC/GAE-D128-1B",
+    "Kreflux-AI/Kreflux-Reward-9B",
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "InternScience/Sage-A1.5-27B",
+    "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
   ]
 }

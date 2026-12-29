@@ -1,0 +1,355 @@
+{
+  "model": "clef-flash",
+  "prompt_version": 1,
+  "requested_at": "2026-12-29T04:28:06.260Z",
+  "state": "Model: kyutai/reki-2b-robocasa365\nOrganisation: kyutai\nSource tags: source:hf-model, license:cc-by-nc-sa-4.0, licensing:non-commercial, org:kyutai\nModel card: REKI-2B RoboCasa365 REKI is a 2.4B vision-language-action model with register tokens in its action expert, pretrained on public data only. This model is finetuned on **RoboCasa365** (Franka Panda arm on an Omron mobile base, simulated kitchens). We evaluate it on the 50 target tasks of the official multitask protocol. The card describes the architecture and the pretraining. Model Details - **Developed by:** Kyutai, Inria, École nationale des ponts et chaussées - **Model type:** Vision-language-action model (flow matching) - **Parameters:** 2.4B - **Finetuned from:** kyutai/reki-2b - **Memory window:** *K* = 3 frames, 1 s apart - **License:** CC BY-NC-SA 4.0 (weights), MIT (code) Model Sources - **Code:** github.com/kyutai-labs/reki - **Paper:** REKI: Registering Knowledge in VLAs - **Project page:** kyutai.org/reki Embodiment | Item | Value | |---|---| | Robot | PandaOmron, Franka Panda arm on an Omron mobile base | | Cameras | left and right agent views, wrist view | | State (16), | base pose (position 3 + quaternion 4), EE pose in base frame (position 3 + quaternion 4), gripper finger positions (2) | | Action (12) | base motion (4), control-mode flag (1), delta EE position (3), delta EE rotation (3), gripper (1) | | Control | 20 Hz, 20 steps per chunk | Files - (EMA merged) and . - and : the inference spec and the normalization stats for . - , and : the files for the LeRobot plugin. Training and the entry of hold the hyperparameters. | Setting | Value | |---|---| | Dataset | RoboCasa365 human demonstrations of the 300 pretraining tasks (65 atomic, 235 composite; 32,043 ep",
+  "questions": {
+    "translation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"translation\"? Translate text between languages. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "transcription": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"transcription\"? Convert speech to text. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "speech-synthesis": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"speech-synthesis\"? Convert text to speech. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "speech-enhancement": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"speech-enhancement\"? Denoise, dereverb, and normalise audio. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "word-timestamps": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"word-timestamps\"? Align words to their position in audio. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "diarization": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"diarization\"? Identify who spoke when. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "topic-tagging": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"topic-tagging\"? Suggest topics and tags for content. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "text-classification": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"text-classification\"? Assign labels to text. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "structured-extraction": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"structured-extraction\"? Extract typed data into a schema. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "pii-redaction": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"pii-redaction\"? Find and remove personal data. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "content-moderation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"content-moderation\"? Flag unsafe or unwanted content. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "image-classification": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"image-classification\"? Assign labels to images. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "face-matching": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"face-matching\"? Find people in photos. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "clip-selection": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"clip-selection\"? Choose short clips and highlights. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "emoji-suggestion": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"emoji-suggestion\"? Suggest emoji for text. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "title-generation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"title-generation\"? Suggest a title and description. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "language-identification": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"language-identification\"? Detect the language of text or audio. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "filler-word-detection": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"filler-word-detection\"? Find filler words in speech. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "report-generation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"report-generation\"? Generate a structured report from notes. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "code": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"code\"? Write, repair, or review code. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "tool-calling": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"tool-calling\"? Call tools and APIs reliably. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "reasoning": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"reasoning\"? Work through multi-step problems. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "retrieval": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"retrieval\"? Find relevant content. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "embedding": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"embedding\"? Produce a vector representation. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "text-generation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"text-generation\"? Generate text, chat, or complete a prompt. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "image-generation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"image-generation\"? Generate or edit images. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "video-generation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"video-generation\"? Generate or edit video. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "image-understanding": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"image-understanding\"? Read and describe images or documents. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "audio-classification": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"audio-classification\"? Assign labels to audio. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "voice-activity-detection": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"voice-activity-detection\"? Detect speech activity in audio. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "time-series-forecasting": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"time-series-forecasting\"? Forecast a time series. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "ocr": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"ocr\"? Read text from images or documents. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "audio-language": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"audio-language\"? Understand and respond to audio with a language model. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "speech-editing": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"speech-editing\"? Edit speech, such as replacing or correcting a segment. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "speech-separation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"speech-separation\"? Separate speakers or sources in audio. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "real-time-interaction": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"real-time-interaction\"? Interact in real time, often full-duplex audio or video. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "world-model": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"world-model\"? Model an environment or interaction for simulation. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "image-segmentation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"image-segmentation\"? Segment objects or regions in an image. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "3d-generation": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"3d-generation\"? Generate a 3D asset, Gaussian splat, or mesh from an image or text prompt. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "video-understanding": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"video-understanding\"? Understand events, objects, audio, and text in video. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "tabular-classification": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"tabular-classification\"? Predict a categorical label from tabular rows. Answer yes only when the model name, model card, or tags state this task."
+    },
+    "tabular-regression": {
+      "type": "noul",
+      "instructions": "Does this model perform the task \"tabular-regression\"? Predict a numeric value from tabular data. Answer yes only when the model name, model card, or tags state this task."
+    }
+  },
+  "result": {
+    "model": "clef-flash",
+    "answers": {
+      "translation": {
+        "type": "noul",
+        "noul": 0.0107
+      },
+      "transcription": {
+        "type": "noul",
+        "noul": 0.0119
+      },
+      "speech-synthesis": {
+        "type": "noul",
+        "noul": 0.0073
+      },
+      "speech-enhancement": {
+        "type": "noul",
+        "noul": 0.0044
+      },
+      "word-timestamps": {
+        "type": "noul",
+        "noul": 0.0064
+      },
+      "diarization": {
+        "type": "noul",
+        "noul": 0.0057
+      },
+      "topic-tagging": {
+        "type": "noul",
+        "noul": 0.0128
+      },
+      "text-classification": {
+        "type": "noul",
+        "noul": 0.0113
+      },
+      "structured-extraction": {
+        "type": "noul",
+        "noul": 0.0118
+      },
+      "pii-redaction": {
+        "type": "noul",
+        "noul": 0.0053
+      },
+      "content-moderation": {
+        "type": "noul",
+        "noul": 0.0091
+      },
+      "image-classification": {
+        "type": "noul",
+        "noul": 0.0704
+      },
+      "face-matching": {
+        "type": "noul",
+        "noul": 0.0072
+      },
+      "clip-selection": {
+        "type": "noul",
+        "noul": 0.009
+      },
+      "emoji-suggestion": {
+        "type": "noul",
+        "noul": 0.0079
+      },
+      "title-generation": {
+        "type": "noul",
+        "noul": 0.0141
+      },
+      "language-identification": {
+        "type": "noul",
+        "noul": 0.0138
+      },
+      "filler-word-detection": {
+        "type": "noul",
+        "noul": 0.0047
+      },
+      "report-generation": {
+        "type": "noul",
+        "noul": 0.0109
+      },
+      "code": {
+        "type": "noul",
+        "noul": 0.0126
+      },
+      "tool-calling": {
+        "type": "noul",
+        "noul": 0.0431
+      },
+      "reasoning": {
+        "type": "noul",
+        "noul": 0.0765
+      },
+      "retrieval": {
+        "type": "noul",
+        "noul": 0.015
+      },
+      "embedding": {
+        "type": "noul",
+        "noul": 0.0185
+      },
+      "text-generation": {
+        "type": "noul",
+        "noul": 0.074
+      },
+      "image-generation": {
+        "type": "noul",
+        "noul": 0.0067
+      },
+      "video-generation": {
+        "type": "noul",
+        "noul": 0.01
+      },
+      "image-understanding": {
+        "type": "noul",
+        "noul": 0.151
+      },
+      "audio-classification": {
+        "type": "noul",
+        "noul": 0.0051
+      },
+      "voice-activity-detection": {
+        "type": "noul",
+        "noul": 0.0048
+      },
+      "time-series-forecasting": {
+        "type": "noul",
+        "noul": 0.0125
+      },
+      "ocr": {
+        "type": "noul",
+        "noul": 0.0482
+      },
+      "audio-language": {
+        "type": "noul",
+        "noul": 0.0254
+      },
+      "speech-editing": {
+        "type": "noul",
+        "noul": 0.0046
+      },
+      "speech-separation": {
+        "type": "noul",
+        "noul": 0.0043
+      },
+      "real-time-interaction": {
+        "type": "noul",
+        "noul": 0.0281
+      },
+      "world-model": {
+        "type": "noul",
+        "noul": 0.1054
+      },
+      "image-segmentation": {
+        "type": "noul",
+        "noul": 0.0258
+      },
+      "3d-generation": {
+        "type": "noul",
+        "noul": 0.0075
+      },
+      "video-understanding": {
+        "type": "noul",
+        "noul": 0.1248
+      },
+      "tabular-classification": {
+        "type": "noul",
+        "noul": 0.0057
+      },
+      "tabular-regression": {
+        "type": "noul",
+        "noul": 0.0066
+      }
+    },
+    "usage": {
+      "input_tokens": 5314,
+      "output_tokens": 0
+    }
+  },
+  "success": true,
+  "errors": []
+}

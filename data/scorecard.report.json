@@ -1,18 +1,25 @@
 {
-  "updated_at": "2026-12-28T21:16:36.468Z",
-  "generated_on": "2026-12-28",
+  "updated_at": "2026-12-29T04:38:46.945Z",
+  "generated_on": "2026-12-29",
   "title": "Democratic AI Scorecard",
   "as_of": "2026-11-14",
-  "models": 361,
-  "openness_scored": 361,
+  "models": 424,
+  "openness_scored": 424,
   "performance_scored": 29,
   "research_scored": 13,
-  "average_overall": 43.8,
-  "overall_scored": 361,
+  "average_overall": 42.9,
+  "overall_scored": 424,
   "note": "Current values only. The scorecard computes openness from release terms and takes performance and research from current task benchmarks. Missing axes stay missing; they are not zero.",
   "applied": [
     {
       "id": "daisyrose-27b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 66.7
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -285,13 +292,6 @@
       "overall": 68.9
     },
     {
-      "id": "deepseek-v4-1-flash-1214",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 56.7
-    },
-    {
       "id": "granite-4-2-8b",
       "openness": 60,
       "performance": 40.2,
@@ -346,13 +346,6 @@
       "performance": 77.2,
       "research": null,
       "overall": 64.6
-    },
-    {
-      "id": "muse-glimmer-1-5-30b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 53.3
     },
     {
       "id": "cohere-transcribe-2-0",
@@ -551,6 +544,13 @@
       "overall": 50
     },
     {
+      "id": "muse-glimmer-1-5-30b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 50
+    },
+    {
       "id": "nemochonk-flash-422b-a24b-preview",
       "openness": 55,
       "performance": null,
@@ -677,46 +677,53 @@
       "overall": 43.3
     },
     {
-      "id": "amphionlive-1-0-0-6b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "amphionlive-1-0-1-7b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "amphionlive-1-0-4b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "amphionlive-1-0-9b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "amphionlive-voicecontrol-9b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
       "id": "audio8-tts-realistic-air",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 43.3
+    },
+    {
+      "id": "aura-1-3b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "aura-1-3b-teacher-talkverse",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "aura-5b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "dots-scribe",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "dots-scribe-mini",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "dswm",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "duo-1-0-causal-base",
@@ -761,25 +768,11 @@
       "overall": 43.3
     },
     {
-      "id": "finerich-27b",
-      "openness": 50,
+      "id": "flito",
+      "openness": 55,
       "performance": null,
       "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "finerich-4b",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "finerich-8b",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
+      "overall": 40
     },
     {
       "id": "groovascore",
@@ -787,6 +780,13 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "helium-1-fasttext-edu-classifier",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "higgs-audio-v2-tokenizer",
@@ -803,6 +803,13 @@
       "overall": 40
     },
     {
+      "id": "jyoti",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "ling-3-0-flash-ubtree",
       "openness": 60,
       "performance": null,
@@ -811,20 +818,6 @@
     },
     {
       "id": "ling-3-0-tiny-ubtree",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "longcat-audiodit2-ar-2-5b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "longcat-audiodit2-nar-3-5b",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -908,6 +901,62 @@
       "overall": 43.3
     },
     {
+      "id": "mirage-lfm2-5-vl-1-6b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mirage-lfm3-vl-2b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mirage-qwen2-5-vl-3b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mirage-qwen2-5-vl-7b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mirage-qwen3-5-0-8b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mirage-qwen3-5-4b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mirage-qwen3-5-9b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mirage-qwen3-5-9b-demo",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "realtime-venus",
       "openness": 60,
       "performance": null,
@@ -915,32 +964,88 @@
       "overall": 43.3
     },
     {
-      "id": "seamless-m4t-v2-large",
+      "id": "reki-2b",
       "openness": 55,
       "performance": null,
       "research": null,
       "overall": 40
     },
     {
-      "id": "theta-1b",
+      "id": "reki-2b-libero",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "reki-2b-robocasa365",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "reki-2b-robotwin-clean",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "reki-2b-robotwin-cleanrand",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "sage-a1-5-27b",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 43.3
     },
     {
-      "id": "theta-200m",
+      "id": "sage-ncp-preview-9b-agent",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 43.3
     },
     {
-      "id": "theta-3b",
+      "id": "sage-ncp-preview-9b-blender",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 43.3
+    },
+    {
+      "id": "sage-ncp-preview-9b-instruct",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "sanoasr",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 43.3
+    },
+    {
+      "id": "scwm",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "seamless-m4t-v2-large",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "twil-8b",
@@ -1034,18 +1139,18 @@
       "overall": 43.3
     },
     {
-      "id": "vgr-searcher-9b",
+      "id": "vgr-searcher-9b-sft",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 43.3
     },
     {
-      "id": "vgr-searcher-9b-sft",
-      "openness": 60,
+      "id": "vwm",
+      "openness": 55,
       "performance": null,
       "research": null,
-      "overall": 43.3
+      "overall": 40
     },
     {
       "id": "zoomgain-4b",
@@ -1118,7 +1223,42 @@
       "overall": 36.7
     },
     {
+      "id": "amphionlive-1-0-0-6b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "amphionlive-1-0-1-7b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "amphionlive-1-0-4b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "amphionlive-1-0-9b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "amphionlive-1-0-talker",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "amphionlive-voicecontrol-9b",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -1139,6 +1279,13 @@
       "overall": 40
     },
     {
+      "id": "audio8-nepali",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "audio8-tts-preview-0-1b",
       "openness": 55,
       "performance": null,
@@ -1153,11 +1300,53 @@
       "overall": 40
     },
     {
+      "id": "bantawa-tts",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "barga",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "barge-in-detector",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "cadre-2x16x16-multires",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "cadre-2x32x32-multires",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "cadre-4x16x16-multires",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "cadre-8x16x16-multires",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "clear",
@@ -1251,7 +1440,28 @@
       "overall": 40
     },
     {
+      "id": "deva-ocr-75m-research",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "dhimal-tts",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "drama-3",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "drama-3-japanese-v2",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -1291,6 +1501,13 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "dua",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "duo-1-2-causal-base",
@@ -1405,11 +1622,39 @@
       "overall": 36.7
     },
     {
+      "id": "finerich-27b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "finerich-4b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "finerich-8b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
       "id": "fluid-speech-pro",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "gae-d128-1b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "gist",
@@ -1433,6 +1678,13 @@
       "overall": 36.7
     },
     {
+      "id": "gurung-tts",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "haru-122b-a10b-preview",
       "openness": 60,
       "performance": null,
@@ -1445,6 +1697,13 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "helium-1-fasttext-combined-classifier",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
     },
     {
       "id": "husky-flash",
@@ -1615,6 +1874,20 @@
       "overall": 36.7
     },
     {
+      "id": "khatraasr",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "khatratts",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "kirinki-110m",
       "openness": 60,
       "performance": null,
@@ -1623,6 +1896,13 @@
     },
     {
       "id": "kirinki-global",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "kreflux-reward-9b",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -1755,6 +2035,20 @@
       "overall": 40
     },
     {
+      "id": "limbu-ocr",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "limbu-tts",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "ling-3-1-flash-base",
       "openness": 60,
       "performance": null,
@@ -1784,6 +2078,20 @@
     },
     {
       "id": "llada2-2-mini",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "longcat-audiodit2-ar-2-5b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "longcat-audiodit2-nar-3-5b",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -1951,6 +2259,13 @@
       "overall": 36.7
     },
     {
+      "id": "minimax-h3-singularity-v3",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "minimax-music3",
       "openness": 50,
       "performance": null,
@@ -1965,7 +2280,35 @@
       "overall": 40
     },
     {
+      "id": "mitra-detector-d3",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "moderator",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "nemotron-labs-cascade-3-30b-a3b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "nepa-newa-tamang-translator",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "news-tts",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -1991,6 +2334,13 @@
       "performance": null,
       "research": null,
       "overall": 36.7
+    },
+    {
+      "id": "nvidia-nemotron-3-5-decision-8b-bf16",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "odesa-1-fast",
@@ -2063,13 +2413,6 @@
       "overall": 66.7
     },
     {
-      "id": "qwen-image-2-1",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
       "id": "qwen-image-2-1-turbo",
       "openness": 55,
       "performance": null,
@@ -2089,6 +2432,20 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "rani-asr",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "ratna-asr",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "realtime1-mini-atd",
@@ -2126,6 +2483,13 @@
       "overall": 40
     },
     {
+      "id": "sanoocr",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "sava",
       "openness": 60,
       "performance": null,
@@ -2138,6 +2502,13 @@
       "performance": null,
       "research": null,
       "overall": 36.7
+    },
+    {
+      "id": "sensenova-decision-4b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "shapes",
@@ -2203,6 +2574,41 @@
       "overall": 40
     },
     {
+      "id": "talkinghead",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "theta-1b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "theta-200m",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "theta-3b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "thinkcat",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "timestral-123m",
       "openness": 55,
       "performance": null,
@@ -2229,6 +2635,13 @@
       "performance": null,
       "research": null,
       "overall": 36.7
+    },
+    {
+      "id": "tiny-swar",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
     },
     {
       "id": "tinyasr",
@@ -2406,6 +2819,13 @@
       "overall": 36.7
     },
     {
+      "id": "vgr-searcher-9b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "vit-gpt2-image-captioning",
       "openness": 60,
       "performance": null,
@@ -2427,6 +2847,13 @@
       "overall": 40
     },
     {
+      "id": "voxcpm2-nepali",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "voxtral-mini-4b-realtime-arabic",
       "openness": 60,
       "performance": null,
@@ -2439,6 +2866,13 @@
       "performance": null,
       "research": null,
       "overall": 36.7
+    },
+    {
+      "id": "wall-brain-9b-0930",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "wemm-ecom-0-8b",
@@ -2505,6 +2939,13 @@
     },
     {
       "id": "woof-1-0-4b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "yak-tokenizer",
       "openness": 55,
       "performance": null,
       "research": null,

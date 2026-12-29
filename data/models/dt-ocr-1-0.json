@@ -78,32 +78,18 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-28"
+    "checked_at": "2026-12-29"
   },
   "builds": [],
-  "usage": [
-    {
-      "language": "bash",
-      "code": "python -m pip install \"transformers==5.9.0\" \"torch==2.10.0\" \"torchvision==0.25.0\" \"pillow>=10.4\""
-    },
-    {
-      "language": "python",
-      "code": "import os\n\nfrom PIL import Image\nimport torch\nfrom transformers import AutoModelForImageTextToText, AutoProcessor\n\nmodel_path = os.environ.get(\"DTOCR_MODEL_PATH\", \"inclusionAI/DT-OCR-1.0\")\nimage_path = \"test.png\"\ntask = \"text\"  # Options: text, table, formula\n\nimage = Image.open(image_path).convert(\"RGB\")\nif image.width > 2048 or image.height > 2048:\n    image.thumbnail((2048, 2048), Image.Resampling.LANCZOS)\n\ndevice = \"cuda\" if torch.cuda.is_available() else \"cpu\"\ndtype = (\n    torch.bfloat16\n    if device == \"cuda\" and torch.cuda.is_bf16_supported()\n    else torch.float32\n)\n\nprompts = {\n    \"text\": \"Extract the text in the image.\",\n    \"table\": \"Parse the table in the image into OTSL.\",\n    \"formula\": \"Identify the formula in the image and represent it using LATEX format.\",\n}\n\nmodel = AutoModelForImageTextToText.from_pretrained(\n    model_path,\n    dtype=dtype,\n).to(device).eval()\nprocessor = AutoProcessor.from_pretrained(model_path)\n\nmessages = [\n    {\n        \"role\": \"user\",\n        \"content\": [\n            {\"type\": \"text\", \"text\": prompts[task]},\n            {\"type\": \"image\", \"image\": image},\n        ],\n    }\n]\n\nprompt = processor.apply_chat_template(\n    messages,\n    tokenize=False,\n    add_generation_prompt=True,\n    enable_thinking=False,\n)\ninputs = processor(text=[prompt], images=[image], return_tensors=\"pt\").to(device)\n\nwith torch.no_grad():\n    outputs = model.generate(**inputs, max_new_tokens=16384, do_sample=False)\n\ngenerated_ids = outputs[:, inputs[\"input_ids\"].shape[1]:]\nresult = processor.batch_decode(generated_ids, skip_special_tokens=True)[0].strip()\nprint(result)"
-    },
-    {
-      "language": "bash",
-      "code": "python -m pip install \"vllm==0.17.0\"\npython -m pip install \"transformers==5.9.0\" \"mistral_common==1.10.0\""
-    }
-  ],
   "sources": [
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
-      "retrieved_at": "2026-12-28"
+      "retrieved_at": "2026-12-29"
     }
   ],
-  "verified_at": "2026-12-28",
-  "updated_at": "2026-12-28",
+  "verified_at": "2026-12-29",
+  "updated_at": "2026-12-29",
   "notes": "",
   "scorecard": {
     "overall": {
@@ -213,7 +199,7 @@
       "band": "self-only",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-28",
+    "as_of": "2026-12-29",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

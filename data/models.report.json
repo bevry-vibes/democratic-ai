@@ -1,10 +1,10 @@
 {
   "aliases_folded": 12,
-  "pull_id": "20261228T211324Z",
-  "generated_at": "2026-12-28T21:16:36.326Z",
-  "roots": 361,
-  "builds_attached": 259,
-  "builds_unmatched": 167,
+  "pull_id": "20261229T042646Z",
+  "generated_at": "2026-12-29T04:38:46.571Z",
+  "roots": 424,
+  "builds_attached": 263,
+  "builds_unmatched": 170,
   "builds_unmatched_samples": [
     "LoyalAI/underdog-llama-server",
     "LoyalAI/bark-0.6B-4bit-v2.0",
@@ -38,10 +38,10 @@
     "FluidInference/campplus-coreml"
   ],
   "skipped": {
-    "builds": 426,
+    "builds": 433,
     "probes": 33,
-    "documentation": 3,
-    "out_of_window": 51
+    "documentation": 4,
+    "out_of_window": 63
   },
   "notes": [
     "Only root and notable models get a record. Builds attach to the matched root by normalized name.",

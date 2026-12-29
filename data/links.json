@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T21:14:45.880Z",
-  "pull_id": "20261228T211324Z",
+  "updated_at": "2026-12-29T04:38:43.793Z",
+  "pull_id": "20261229T042646Z",
   "sources": {
     "models_dev": {
       "url": "https://models.dev/api.json",
-      "fetched_at": "2026-12-28",
-      "models": 3329,
+      "fetched_at": "2026-12-29",
+      "models": 3333,
       "note": "Only entries with a canonical_model_id are linked."
     },
     "agent_detect": {
       "url": "https://agent-detect.bevry.me/data/index.json",
-      "fetched_at": "2026-12-28",
-      "models": 543,
+      "fetched_at": "2026-12-29",
+      "models": 583,
       "note": "Links use the agent-detect model id."
     }
   },
   "counts": {
     "models": 286,
     "with_models_dev": 248,
-    "with_agent_detect": 164,
-    "unmatched": 599
+    "with_agent_detect": 168,
+    "unmatched": 687
   },
   "models": {
     "allenai/DR-Tulu2-4B": {
@@ -1901,9 +1901,9 @@
             "id": "deepseek-v4.1-flash",
             "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.2781,
-              "output": 1.1124,
-              "cache_read": 0.005562
+              "input": 0.24411,
+              "output": 0.97644,
+              "cache_read": 0.0048822
             }
           }
         ],
@@ -2410,7 +2410,6 @@
         "trustedtokens",
         "uncensuredai",
         "unrestricted",
-        "venice",
         "vercel",
         "verda",
         "volcengine",
@@ -4031,17 +4030,6 @@
             }
           }
         ],
-        "venice": [
-          {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek v4.1 Flash (1017)",
-            "cost": {
-              "input": 0.22,
-              "output": 0.89,
-              "cache_read": 0.006
-            }
-          }
-        ],
         "vercel": [
           {
             "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -4140,6 +4128,7 @@
     },
     "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
       "models_dev": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1214",
+      "agent_detect": "https://agent-detect.bevry.me/model/deepseekv41flash",
       "providers": [
         "302ai",
         "abacus",
@@ -4915,6 +4904,24 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.006
+            }
+          },
+          {
+            "id": "baidu/deepseek-v4.1-flash-1214",
+            "name": "DeepSeek V4.1 Flash 1214 (Baidu)",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "baidu/deepseek-v4.1-flash-latest",
+            "name": "DeepSeek V4.1 Flash Latest (Baidu)",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
             }
           },
           {
@@ -6491,6 +6498,15 @@
               "output": 1.164,
               "cache_read": 0.0388
             }
+          },
+          {
+            "id": "prime-intellect/muse-glimmer-1.5",
+            "name": "Muse Glimmer 1.5 (Prime Intellect)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
+            }
           }
         ],
         "nano-gpt": [
@@ -6501,6 +6517,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.04
+            }
+          },
+          {
+            "id": "TEE/muse-glimmer-1.5",
+            "name": "Meta Muse Glimmer 1.5 TEE",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.039
             }
           }
         ],
@@ -6567,6 +6592,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -6764,6 +6790,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -8483,7 +8520,7 @@
             "name": "DeepSeek V4 Flash 0731",
             "cost": {
               "input": 0.0633,
-              "output": 0.1899,
+              "output": 0.15825,
               "cache_read": 0.015825
             }
           },
@@ -8746,7 +8783,6 @@
         "trustedtokens",
         "uncensuredai",
         "unrestricted",
-        "venice",
         "vercel",
         "verda",
         "volcengine",
@@ -10367,17 +10403,6 @@
             }
           }
         ],
-        "venice": [
-          {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek v4.1 Flash (1017)",
-            "cost": {
-              "input": 0.22,
-              "output": 0.89,
-              "cache_read": 0.006
-            }
-          }
-        ],
         "vercel": [
           {
             "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -10692,9 +10717,9 @@
             "id": "google/gemma-4-26B-A4B-it",
             "name": "Gemma 4 26B A4B IT",
             "cost": {
-              "input": 0.0455,
-              "output": 0.221,
-              "cache_read": 0.02275
+              "input": 0.06375,
+              "output": 0.19125,
+              "cache_read": 0.031875
             }
           }
         ],
@@ -10811,9 +10836,9 @@
             "id": "google/gemma-4-26b-a4b-it:thinking",
             "name": "Gemma 4 26B A4B Thinking",
             "cost": {
-              "input": 0.075,
-              "output": 0.225,
-              "cache_read": 0.0375
+              "input": 0.06375,
+              "output": 0.19125,
+              "cache_read": 0.031875
             }
           }
         ],
@@ -10822,9 +10847,9 @@
             "id": "google/gemma-4-26b-a4b-it",
             "name": "Gemma 4 26B A4B IT",
             "cost": {
-              "input": 0.075,
-              "output": 0.225,
-              "cache_read": 0.0375
+              "input": 0.06375,
+              "output": 0.19125,
+              "cache_read": 0.031875
             }
           },
           {
@@ -11275,9 +11300,9 @@
             "id": "google/gemma-4-31B-it",
             "name": "Gemma 4 31B IT",
             "cost": {
-              "input": 0.08,
-              "output": 0.133,
-              "cache_read": 0.04
+              "input": 0.113,
+              "output": 0.189,
+              "cache_read": 0.056
             }
           }
         ],
@@ -11328,7 +11353,8 @@
             "name": "Gemma 4 31B IT",
             "cost": {
               "input": 0.14,
-              "output": 0.4
+              "output": 0.4,
+              "cache_read": 0.04
             }
           },
           {
@@ -11507,8 +11533,9 @@
             "id": "google/gemma-4-31b-it",
             "name": "Gemma 4 31B IT",
             "cost": {
-              "input": 0.2,
-              "output": 0.4
+              "input": 0.08,
+              "output": 0.133,
+              "cache_read": 0.04
             }
           },
           {
@@ -14864,9 +14891,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.146775,
-              "output": 0.48925,
-              "cache_read": 0.029355
+              "input": 0.14675955,
+              "output": 0.4891985,
+              "cache_read": 0.02935191
             }
           },
           {
@@ -15097,9 +15124,9 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM 5.3 Flash",
             "cost": {
-              "input": 0.05275,
-              "output": 0.211,
-              "cache_read": 0.03165
+              "input": 0.026375,
+              "output": 0.07385,
+              "cache_read": 0.026375
             }
           }
         ],
@@ -20176,8 +20203,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
-        "openrouter",
-        "trustedrouter"
+        "openrouter"
       ],
       "provider_models": {
         "bailing": [
@@ -20261,17 +20287,6 @@
               "input": 0.3,
               "output": 0.9,
               "cache_read": 0.06
-            }
-          }
-        ],
-        "trustedrouter": [
-          {
-            "id": "inclusionai/ling-3.2-flash",
-            "name": "Ling 3.2 Flash",
-            "cost": {
-              "input": 0.3165,
-              "output": 0.9495,
-              "cache_read": 0.0633
             }
           }
         ]
@@ -25156,8 +25171,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -26839,6 +26854,15 @@
               "output": 1.164,
               "cache_read": 0.0388
             }
+          },
+          {
+            "id": "prime-intellect/muse-glimmer-1.5",
+            "name": "Muse Glimmer 1.5 (Prime Intellect)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
+            }
           }
         ],
         "nano-gpt": [
@@ -26849,6 +26873,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.04
+            }
+          },
+          {
+            "id": "TEE/muse-glimmer-1.5",
+            "name": "Meta Muse Glimmer 1.5 TEE",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.039
             }
           }
         ],
@@ -27017,6 +27050,15 @@
               "output": 1.164,
               "cache_read": 0.0388
             }
+          },
+          {
+            "id": "prime-intellect/muse-glimmer-1.5",
+            "name": "Muse Glimmer 1.5 (Prime Intellect)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
+            }
           }
         ],
         "nano-gpt": [
@@ -27027,6 +27069,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.04
+            }
+          },
+          {
+            "id": "TEE/muse-glimmer-1.5",
+            "name": "Meta Muse Glimmer 1.5 TEE",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.039
             }
           }
         ],
@@ -27195,6 +27246,15 @@
               "output": 1.164,
               "cache_read": 0.0388
             }
+          },
+          {
+            "id": "prime-intellect/muse-glimmer-1.5",
+            "name": "Muse Glimmer 1.5 (Prime Intellect)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
+            }
           }
         ],
         "nano-gpt": [
@@ -27205,6 +27265,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.04
+            }
+          },
+          {
+            "id": "TEE/muse-glimmer-1.5",
+            "name": "Meta Muse Glimmer 1.5 TEE",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.039
             }
           }
         ],
@@ -27373,6 +27442,15 @@
               "output": 1.164,
               "cache_read": 0.0388
             }
+          },
+          {
+            "id": "prime-intellect/muse-glimmer-1.5",
+            "name": "Muse Glimmer 1.5 (Prime Intellect)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
+            }
           }
         ],
         "nano-gpt": [
@@ -27383,6 +27461,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.04
+            }
+          },
+          {
+            "id": "TEE/muse-glimmer-1.5",
+            "name": "Meta Muse Glimmer 1.5 TEE",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.039
             }
           }
         ],
@@ -42814,8 +42901,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -43895,8 +43982,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -44976,8 +45063,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -46057,8 +46144,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -47138,8 +47225,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -47603,6 +47690,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -47800,6 +47888,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -48275,6 +48374,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -48472,6 +48572,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -53461,8 +53572,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -54542,8 +54653,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -54875,6 +54986,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -55072,6 +55184,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -55547,6 +55670,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -55744,6 +55868,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -60435,7 +60570,8 @@
         "togetherai",
         "tokenharbor",
         "trustedrouter",
-        "vercel"
+        "vercel",
+        "wandb"
       ],
       "provider_models": {
         "abacus": [
@@ -60852,6 +60988,17 @@
               "input": 0.3,
               "output": 1,
               "cache_read": 0.03
+            }
+          }
+        ],
+        "wandb": [
+          {
+            "id": "thinkingmachines/Inkling-2-Small",
+            "name": "Inkling 2 Small",
+            "cost": {
+              "input": 0.3,
+              "output": 1,
+              "cache_read": 0.029
             }
           }
         ]
@@ -60888,7 +61035,8 @@
         "togetherai",
         "tokenharbor",
         "trustedrouter",
-        "vercel"
+        "vercel",
+        "wandb"
       ],
       "provider_models": {
         "abacus": [
@@ -61305,6 +61453,17 @@
               "input": 0.3,
               "output": 1,
               "cache_read": 0.03
+            }
+          }
+        ],
+        "wandb": [
+          {
+            "id": "thinkingmachines/Inkling-2-Small",
+            "name": "Inkling 2 Small",
+            "cost": {
+              "input": 0.3,
+              "output": 1,
+              "cache_read": 0.029
             }
           }
         ]
@@ -61639,7 +61798,6 @@
         "trustedtokens",
         "uncensuredai",
         "unrestricted",
-        "venice",
         "vercel",
         "verda",
         "volcengine",
@@ -63257,17 +63415,6 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.09
-            }
-          }
-        ],
-        "venice": [
-          {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek v4.1 Flash (1017)",
-            "cost": {
-              "input": 0.22,
-              "output": 0.89,
-              "cache_read": 0.006
             }
           }
         ],
@@ -63472,7 +63619,6 @@
         "trustedtokens",
         "uncensuredai",
         "unrestricted",
-        "venice",
         "vercel",
         "verda",
         "volcengine",
@@ -65093,17 +65239,6 @@
             }
           }
         ],
-        "venice": [
-          {
-            "id": "deepseek-v4-1-flash-1017",
-            "name": "DeepSeek v4.1 Flash (1017)",
-            "cost": {
-              "input": 0.22,
-              "output": 0.89,
-              "cache_read": 0.006
-            }
-          }
-        ],
         "vercel": [
           {
             "id": "deepseek/deepseek-v4.1-flash-1017",
@@ -65202,6 +65337,7 @@
     },
     "unsloth/DeepSeek-V4.1-Flash-1214": {
       "models_dev": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1214",
+      "agent_detect": "https://agent-detect.bevry.me/model/deepseekv41flash",
       "providers": [
         "302ai",
         "abacus",
@@ -65977,6 +66113,24 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.006
+            }
+          },
+          {
+            "id": "baidu/deepseek-v4.1-flash-1214",
+            "name": "DeepSeek V4.1 Flash 1214 (Baidu)",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "baidu/deepseek-v4.1-flash-latest",
+            "name": "DeepSeek V4.1 Flash Latest (Baidu)",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
             }
           },
           {
@@ -67095,6 +67249,7 @@
     },
     "unsloth/DeepSeek-V4.1-Flash-1214-GGUF": {
       "models_dev": "https://models.dev/models/deepseek/deepseek-v4.1-flash-1214",
+      "agent_detect": "https://agent-detect.bevry.me/model/deepseekv41flash",
       "providers": [
         "302ai",
         "abacus",
@@ -67870,6 +68025,24 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.006
+            }
+          },
+          {
+            "id": "baidu/deepseek-v4.1-flash-1214",
+            "name": "DeepSeek V4.1 Flash 1214 (Baidu)",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "baidu/deepseek-v4.1-flash-latest",
+            "name": "DeepSeek V4.1 Flash Latest (Baidu)",
+            "cost": {
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
             }
           },
           {
@@ -69007,6 +69180,7 @@
     },
     "unsloth/flint-v1.1-GGUF": {
       "models_dev": "https://models.dev/models/recursive/flint-v1.1",
+      "agent_detect": "https://agent-detect.bevry.me/model/flint40b",
       "providers": [
         "opencode"
       ],
@@ -70785,9 +70959,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.146775,
-              "output": 0.48925,
-              "cache_read": 0.029355
+              "input": 0.14675955,
+              "output": 0.4891985,
+              "cache_read": 0.02935191
             }
           },
           {
@@ -71018,9 +71192,9 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM 5.3 Flash",
             "cost": {
-              "input": 0.05275,
-              "output": 0.211,
-              "cache_read": 0.03165
+              "input": 0.026375,
+              "output": 0.07385,
+              "cache_read": 0.026375
             }
           }
         ],
@@ -75173,7 +75347,8 @@
         "togetherai",
         "tokenharbor",
         "trustedrouter",
-        "vercel"
+        "vercel",
+        "wandb"
       ],
       "provider_models": {
         "abacus": [
@@ -75590,6 +75765,17 @@
               "input": 0.3,
               "output": 1,
               "cache_read": 0.03
+            }
+          }
+        ],
+        "wandb": [
+          {
+            "id": "thinkingmachines/Inkling-2-Small",
+            "name": "Inkling 2 Small",
+            "cost": {
+              "input": 0.3,
+              "output": 1,
+              "cache_read": 0.029
             }
           }
         ]
@@ -80763,6 +80949,15 @@
               "output": 1.164,
               "cache_read": 0.0388
             }
+          },
+          {
+            "id": "prime-intellect/muse-glimmer-1.5",
+            "name": "Muse Glimmer 1.5 (Prime Intellect)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
+            }
           }
         ],
         "nano-gpt": [
@@ -80773,6 +80968,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.04
+            }
+          },
+          {
+            "id": "TEE/muse-glimmer-1.5",
+            "name": "Meta Muse Glimmer 1.5 TEE",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.039
             }
           }
         ],
@@ -80941,6 +81145,15 @@
               "output": 1.164,
               "cache_read": 0.0388
             }
+          },
+          {
+            "id": "prime-intellect/muse-glimmer-1.5",
+            "name": "Muse Glimmer 1.5 (Prime Intellect)",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.04
+            }
           }
         ],
         "nano-gpt": [
@@ -80951,6 +81164,15 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.04
+            }
+          },
+          {
+            "id": "TEE/muse-glimmer-1.5",
+            "name": "Meta Muse Glimmer 1.5 TEE",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.039
             }
           }
         ],
@@ -84727,8 +84949,8 @@
             "id": "qwen-3-8-27b",
             "name": "Qwen 3.8 27B",
             "cost": {
-              "input": 0.45,
-              "output": 3.2
+              "input": 0.225,
+              "output": 1.6
             }
           }
         ],
@@ -84928,6 +85150,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -85125,6 +85348,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -85600,6 +85834,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -85797,6 +86032,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -86272,6 +86518,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -86469,6 +86716,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -86944,6 +87202,7 @@
         "edenai",
         "empiriolabs",
         "engy",
+        "entrim",
         "fastrouter",
         "fortytwo",
         "hetzner",
@@ -87141,6 +87400,17 @@
               "input": 0.042,
               "output": 0.252,
               "cache_read": 0.002
+            }
+          }
+        ],
+        "entrim": [
+          {
+            "id": "Qwen/Qwen4-35B-A3B",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.05,
+              "output": 0.25,
+              "cache_read": 0.005
             }
           }
         ],
@@ -95467,9 +95737,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.146775,
-              "output": 0.48925,
-              "cache_read": 0.029355
+              "input": 0.14675955,
+              "output": 0.4891985,
+              "cache_read": 0.02935191
             }
           },
           {
@@ -95700,9 +95970,9 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM 5.3 Flash",
             "cost": {
-              "input": 0.05275,
-              "output": 0.211,
-              "cache_read": 0.03165
+              "input": 0.026375,
+              "output": 0.07385,
+              "cache_read": 0.026375
             }
           }
         ],
@@ -97669,9 +97939,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.146775,
-              "output": 0.48925,
-              "cache_read": 0.029355
+              "input": 0.14675955,
+              "output": 0.4891985,
+              "cache_read": 0.02935191
             }
           },
           {
@@ -97902,9 +98172,9 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM 5.3 Flash",
             "cost": {
-              "input": 0.05275,
-              "output": 0.211,
-              "cache_read": 0.03165
+              "input": 0.026375,
+              "output": 0.07385,
+              "cache_read": 0.026375
             }
           }
         ],
@@ -98594,9 +98864,9 @@
             "id": "glm-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 1.2,
-              "output": 4,
-              "cache_read": 0.22
+              "input": 1.19,
+              "output": 3.74,
+              "cache_read": 0.221
             }
           }
         ],
@@ -98617,6 +98887,15 @@
               "input": 1.4,
               "output": 4.4,
               "cache_read": 0.26
+            }
+          },
+          {
+            "id": "deepinfra/glm-5.4",
+            "name": "GLM-5.4 (DeepInfra)",
+            "cost": {
+              "input": 1.19,
+              "output": 3.74,
+              "cache_read": 0.221
             }
           },
           {
@@ -99498,9 +99777,9 @@
             "id": "glm-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 1.2,
-              "output": 4,
-              "cache_read": 0.22
+              "input": 1.19,
+              "output": 3.74,
+              "cache_read": 0.221
             }
           }
         ],
@@ -99521,6 +99800,15 @@
               "input": 1.4,
               "output": 4.4,
               "cache_read": 0.26
+            }
+          },
+          {
+            "id": "deepinfra/glm-5.4",
+            "name": "GLM-5.4 (DeepInfra)",
+            "cost": {
+              "input": 1.19,
+              "output": 3.74,
+              "cache_read": 0.221
             }
           },
           {
@@ -100402,9 +100690,9 @@
             "id": "glm-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 1.2,
-              "output": 4,
-              "cache_read": 0.22
+              "input": 1.19,
+              "output": 3.74,
+              "cache_read": 0.221
             }
           }
         ],
@@ -100425,6 +100713,15 @@
               "input": 1.4,
               "output": 4.4,
               "cache_read": 0.26
+            }
+          },
+          {
+            "id": "deepinfra/glm-5.4",
+            "name": "GLM-5.4 (DeepInfra)",
+            "cost": {
+              "input": 1.19,
+              "output": 3.74,
+              "cache_read": 0.221
             }
           },
           {
