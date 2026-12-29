@@ -63,7 +63,9 @@
         "3d-generation": "Generate a 3D asset, Gaussian splat, or mesh from an image or text prompt.",
         "video-understanding": "Understand events, objects, audio, and text in video.",
         "tabular-classification": "Predict a categorical label from tabular rows.",
-        "tabular-regression": "Predict a numeric value from tabular data."
+        "tabular-regression": "Predict a numeric value from tabular data.",
+        "robot-control": "Control a robot or embodied agent from vision and language inputs.",
+        "tokenization": "Split text, audio, or other inputs into model tokens."
       }
     },
     "modality": {
@@ -173,8 +175,9 @@
         "unverified": "The state is not confirmed.",
         "build": "A packaged build or conversion of a base model, such as GGUF, MLX, CoreML, ONNX, or a quantized release.",
         "probe": "An internal evaluation probe or experimental variant, not a product release.",
-        "documentation": "Documentation or a report, not a model.",
-        "out-of-window": "A repository outside the 90-day catalogue window that re-entered the raw feed because its metadata moved; it is not a new release."
+        "documentation": "Documentation, runtime binaries, or another non-model repository.",
+        "out-of-window": "A repository outside the 90-day catalogue window that re-entered the raw feed because its metadata moved; it is not a new release.",
+        "archive": "An archive of weights, checkpoints, or data, not a model release."
       }
     },
     "org": {

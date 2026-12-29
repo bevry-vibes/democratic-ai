@@ -248,7 +248,7 @@ function licenseClass(id: string): string {
     return id.startsWith("cc-by-sa") ? "reciprocal" : "permissive"
   }
   if (id.includes("nc")) return "non-commercial"
-  if (["gemma", "llama3.1", "llama3.2", "llama-community", "bigscience-openrail-m", "other", "source-available"].includes(id)) return "use-restricted"
+  if (["gemma", "llama3.1", "llama3.2", "llama-community", "bigscience-openrail-m", "other", "source-available", "apple-amlr"].includes(id)) return "use-restricted"
   if (id === "none") return "proprietary"
   return "unknown"
 }
@@ -469,7 +469,7 @@ async function main(): Promise<void> {
     if (entry.item.kind !== "model") continue
     const tags = entry.tags.map((tag) => tag.tag)
     if (tags.includes("status:build")) builds.push(entry)
-    else if (tags.includes("status:probe") || tags.includes("status:documentation") || tags.includes("status:out-of-window")) continue
+    else if (tags.includes("status:probe") || tags.includes("status:documentation") || tags.includes("status:archive") || tags.includes("status:out-of-window")) continue
     else roots.push(entry)
   }
 

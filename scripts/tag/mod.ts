@@ -17,6 +17,7 @@ interface TagRuleFile {
   relation_markers: Record<string, string[]>
   model_overrides: Record<string, string[]>
   model_pipeline_exclusions: Record<string, string[]>
+  model_root_overrides?: string[]
   packager_orgs: string[]
 }
 
@@ -254,13 +255,16 @@ function tagItem(item: PullItem, rules: TagRuleFile, orgMap: Map<string, string>
     applyList(tags, title, rules.title_tasks, 0.7, 0.8, "title", "title")
 
     const markerTitle = title.replaceAll("_", "-")
-    for (const [tag, markers] of Object.entries(rules.build_markers)) {
-      const marker = markers.find((value) => markerTitle.includes(value))
-      if (marker) tags.add(tag, 0.95, "title", `build-marker:${marker}`)
-    }
-    for (const [tag, markers] of Object.entries(rules.relation_markers)) {
-      const marker = markers.find((value) => markerTitle.includes(value))
-      if (marker) tags.add(tag, 0.95, "title", `relation-marker:${marker}`)
+    const rootOverride = rules.model_root_overrides?.includes(item.source_id) ?? false
+    if (!rootOverride) {
+      for (const [tag, markers] of Object.entries(rules.build_markers)) {
+        const marker = markers.find((value) => markerTitle.includes(value))
+        if (marker) tags.add(tag, 0.95, "title", `build-marker:${marker}`)
+      }
+      for (const [tag, markers] of Object.entries(rules.relation_markers)) {
+        const marker = markers.find((value) => markerTitle.includes(value))
+        if (marker) tags.add(tag, 0.95, "title", `relation-marker:${marker}`)
+      }
     }
     if (title.includes("-server")) tags.add("domain:tooling", 0.8, "title", "title:server")
 
@@ -312,7 +316,7 @@ function tagItem(item: PullItem, rules: TagRuleFile, orgMap: Map<string, string>
   let needsReview = false
   let reviewReason: string | null = null
   const isBuild = proposed.some((tag) => tag.tag === "status:build" || tag.tag === "status:probe")
-  const isDocumentation = proposed.some((tag) => tag.tag === "status:documentation")
+  const isDocumentation = proposed.some((tag) => tag.tag === "status:documentation" || tag.tag === "status:archive")
   if (item.kind === "model" && !hasTask && !isBuild && !isDocumentation) {
     needsReview = true
     reviewReason = "model has no task tag"

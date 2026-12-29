@@ -212,7 +212,7 @@ async function main(): Promise<void> {
   for (const entry of entries) {
     if (entry.item.kind !== "model") continue
     const tags = entry.tags.map((tag) => tag.tag)
-    if (tags.includes("status:build") || tags.includes("status:probe") || tags.includes("status:documentation")) {
+    if (tags.includes("status:build") || tags.includes("status:probe") || tags.includes("status:documentation") || tags.includes("status:archive")) {
       skipped++
       continue
     }

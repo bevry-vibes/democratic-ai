@@ -128,6 +128,12 @@
       "domain:vision",
       "modality:video",
       "modality:text"
+    ],
+    "robotics": [
+      "task:robot-control",
+      "domain:vision",
+      "modality:image",
+      "modality:text"
     ]
   },
   "libraries": {
@@ -1695,6 +1701,143 @@
     ],
     "Cloudflare/clef-2": [
       "task:text-classification"
+    ],
+    "Thinkcat-Labs/Thinkcat": [
+      "task:tabular-classification",
+      "task:tabular-regression"
+    ],
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16": [
+      "task:text-classification",
+      "task:structured-extraction",
+      "domain:language",
+      "modality:text"
+    ],
+    "TencentARC/GAE-D128-1B": [
+      "license:other"
+    ],
+    "DataifyResearch/Minimax-h3_Singularity_V3": [
+      "license:other"
+    ],
+    "FermionResearch/Neutrino-2": [
+      "status:build",
+      "relation:quantized"
+    ],
+    "Cactus-Compute/needle3": [
+      "status:out-of-window"
+    ],
+    "Trelis/tiron": [
+      "status:out-of-window"
+    ],
+    "ampixa/kalaTTS": [
+      "status:out-of-window"
+    ],
+    "ampixa/nllb-magar-mgp2npi-baseline": [
+      "status:out-of-window"
+    ],
+    "ampixa/nllb-magar-mgp2npi-synth": [
+      "status:out-of-window"
+    ],
+    "ampixa/real-nepali-v0.2-kala": [
+      "status:out-of-window"
+    ],
+    "ampixa/sanoTTS": [
+      "status:out-of-window"
+    ],
+    "kyutai/Sequential_Helium_6B": [
+      "status:out-of-window"
+    ],
+    "kyutai/cadre-2x16x16": [
+      "status:out-of-window"
+    ],
+    "kyutai/cadre-world-models-2x16x16": [
+      "status:out-of-window"
+    ],
+    "kyutai/pocket-tts": [
+      "status:out-of-window"
+    ],
+    "kyutai/pocket-tts-without-voice-cloning": [
+      "status:out-of-window"
+    ],
+    "kyutai/cadre-2x16x16-multires": [
+      "task:world-model"
+    ],
+    "ampixa/jyoti": [
+      "task:embedding"
+    ],
+    "ampixa/yak-tokenizer": [
+      "task:tokenization",
+      "domain:language",
+      "modality:text"
+    ],
+    "ampixa/khatraASR": [
+      "task:transcription",
+      "domain:speech",
+      "modality:audio",
+      "status:gated"
+    ],
+    "ampixa/khatraTTS": [
+      "task:speech-synthesis",
+      "domain:speech",
+      "modality:audio",
+      "status:gated"
+    ],
+    "ampixa/mitra-s37": [
+      "status:build",
+      "relation:adapter"
+    ],
+    "ampixa/mitra-s44": [
+      "status:build",
+      "relation:adapter"
+    ],
+    "Cactus-Compute/nemotron-3.5-120b-cq": [
+      "status:build",
+      "relation:quantized"
+    ],
+    "Cactus-Compute/cactus": [
+      "status:documentation",
+      "domain:tooling"
+    ],
+    "ampixa/archive-a8-20261101": [
+      "status:archive"
+    ],
+    "ampixa/archive-l40-20261115": [
+      "status:archive"
+    ],
+    "ampixa/archive-l40-weights-20261112": [
+      "status:archive"
+    ],
+    "ampixa/archive-omnivoice-clean": [
+      "status:archive"
+    ],
+    "ampixa/models-nocall": [
+      "status:archive"
+    ],
+    "ampixa/bantawa-tts": [
+      "status:gated"
+    ],
+    "ampixa/dhimal-tts": [
+      "status:gated"
+    ],
+    "ampixa/gurung-tts": [
+      "status:gated"
+    ],
+    "ampixa/limbu-ocr": [
+      "status:gated"
+    ],
+    "ampixa/limbu-tts": [
+      "status:gated"
+    ],
+    "ampixa/mitra-detector-d3": [
+      "status:gated"
+    ],
+    "ampixa/nepa-newa-tamang-translator": [
+      "status:gated"
+    ],
+    "ampixa/news-tts": [
+      "status:gated"
+    ],
+    "ampixa/rani-asr": [
+      "status:gated"
     ]
   },
   "packager_orgs": [
@@ -1709,6 +1852,12 @@
     ],
     "fishaudio/realtime1-mini-atd": [
       "feature-extraction"
+    ],
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16": [
+      "feature-extraction"
     ]
-  }
+  },
+  "model_root_overrides": [
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+  ]
 }
