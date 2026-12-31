@@ -1,0 +1,40 @@
+# Democratic AI
+
+> A catalogue of reciprocal and open-weight AI models, tagged for the job you need, with independent listings and evidence.
+
+Canonical site: https://democratic-ai.bevry.me/
+Source repository: https://github.com/bevry-vibes/democratic-ai
+
+## What is here
+
+- `/models/` — browse the catalogue by task, access, context, licence, and scorecard.
+- `/#tags` — the tag vocabulary and definitions.
+- `/#thesis` — why openness is recorded on separate axes.
+- `/#method` — how models are selected, scored, and syndicated.
+- `/journal/` — dated site, catalogue, and watchlist entries.
+- `/data/` — API documentation and schema notes.
+
+## API
+
+The API is static, versioned, open, and needs no key. CORS is open on `/api/*`.
+
+- `https://democratic-ai.bevry.me/api/v1/index.json` — compact model rows: tags, capabilities, scorecard, task performance, and links.
+- `https://democratic-ai.bevry.me/api/v1/models/<id>.json` — full model record: summary, capabilities, scorecard, task performance, terms, lineage, builds, syndication, releases, and sources.
+- `https://democratic-ai.bevry.me/api/v1/tags.json` — tag vocabulary, definitions, and status.
+- `https://democratic-ai.bevry.me/api/v1/syndication.json` — syndication score, band, weights, counts, and unavailable sources.
+- `https://democratic-ai.bevry.me/api/v1/links.json` — models.dev and agent-detect links.
+- `https://democratic-ai.bevry.me/api/v1/meta.json` — schema version, generation date, and counts.
+
+A build does not have its own model record. It is attached to the base model's `builds` array.
+
+## Feeds
+
+- `https://democratic-ai.bevry.me/journal/feed.xml` — Journal RSS 2.0 feed.
+- `https://democratic-ai.bevry.me/models/feed.xml` — Model RSS 2.0 feed, newest release first.
+
+## Notes for agents
+
+- Every record carries a date. Check it before relying on a licence or score.
+- `schema_version` is 1; additive changes stay inside v1.
+- The data follows the repository licence (RPL-1.5) unless stated otherwise.
+- Each model page also has a JSON representation at `/api/v1/models/<id>.json`.
