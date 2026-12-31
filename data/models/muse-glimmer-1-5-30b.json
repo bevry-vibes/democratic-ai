@@ -89,6 +89,7 @@
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
+      "oathbreaker",
       "openrouter",
       "venice",
       "vercel"
@@ -143,9 +144,9 @@
           "id": "meta-models/Muse-Glimmer-1.5-30B",
           "name": "Muse Glimmer 1.5",
           "cost": {
-            "input": 0.27,
+            "input": 0.26,
             "output": 1.08,
-            "cache_read": 0.036
+            "cache_read": 0.035
           }
         }
       ],
@@ -229,6 +230,17 @@
           }
         }
       ],
+      "oathbreaker": [
+        {
+          "id": "oathbreaker-muse-glimmer-1.5",
+          "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+          "cost": {
+            "input": 0.16,
+            "output": 0.48,
+            "cache_read": 0.02
+          }
+        }
+      ],
       "openrouter": [
         {
           "id": "meta/muse-glimmer-1.5",
@@ -294,7 +306,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-29"
+    "checked_at": "2026-12-31"
   },
   "builds": [
     {
@@ -410,11 +422,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
-      "retrieved_at": "2026-12-29"
+      "retrieved_at": "2026-12-31"
     }
   ],
-  "verified_at": "2026-12-29",
-  "updated_at": "2026-12-29",
+  "verified_at": "2026-12-31",
+  "updated_at": "2026-12-31",
   "notes": "11 builds are attached.",
   "scorecard": {
     "overall": {
@@ -524,7 +536,7 @@
       "band": "emerging",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-31",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

@@ -123,6 +123,7 @@
       "munito",
       "munito-eu",
       "nano-gpt",
+      "neuralwatt",
       "novita-ai",
       "nvidia",
       "oathbreaker",
@@ -133,11 +134,13 @@
       "qvac",
       "tensorx",
       "thinkingmachines",
+      "tokenharbor",
       "trustedrouter",
       "trustedtokens",
       "unrestricted",
       "venice",
       "vercel",
+      "vultr",
       "wafer.ai",
       "wandb"
     ],
@@ -258,8 +261,8 @@
           "id": "qwen4-35b-a3b",
           "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.055,
-            "output": 0.333,
+            "input": 0.056,
+            "output": 0.334,
             "cache_read": 0.003
           }
         }
@@ -269,9 +272,9 @@
           "id": "Qwen/Qwen4-35B-A3B",
           "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.06,
-            "output": 0.36,
-            "cache_read": 0.003
+            "input": 0.048,
+            "output": 0.288,
+            "cache_read": 0.0024
           }
         }
       ],
@@ -367,8 +370,9 @@
           "id": "Qwen/Qwen4-35B-A3B",
           "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.02,
-            "output": 0.15
+            "input": 0.06,
+            "output": 0.1,
+            "cache_read": 0.0015
           }
         }
       ],
@@ -545,6 +549,80 @@
           }
         }
       ],
+      "neuralwatt": [
+        {
+          "id": "nw-small",
+          "name": "Neuralwatt Small",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "nw-small-flex",
+          "name": "Neuralwatt Small (flex)",
+          "cost": {
+            "input": 0.039,
+            "output": 0.234,
+            "cache_read": 0.00195
+          }
+        },
+        {
+          "id": "qwen3.6-35b",
+          "name": "Qwen3.6 35B (Qwen4 35B alias)",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "qwen3.6-35b-fast",
+          "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "qwen3.6-35b-flex",
+          "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+          "cost": {
+            "input": 0.039,
+            "output": 0.234,
+            "cache_read": 0.00195
+          }
+        },
+        {
+          "id": "qwen4-35b",
+          "name": "Qwen4 35B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "qwen4-35b-fast",
+          "name": "Qwen4 35B Fast",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        {
+          "id": "qwen4-35b-flex",
+          "name": "Qwen4 35B (flex)",
+          "cost": {
+            "input": 0.039,
+            "output": 0.234,
+            "cache_read": 0.00195
+          }
+        }
+      ],
       "novita-ai": [
         {
           "id": "qwen/qwen4-35b-a3b",
@@ -583,8 +661,9 @@
           "id": "qwen/qwen4-35b-a3b",
           "name": "Qwen4 35B-A3B",
           "cost": {
-            "input": 0.02,
-            "output": 0.15
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
           }
         },
         {
@@ -698,6 +777,18 @@
           }
         }
       ],
+      "tokenharbor": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003,
+            "cache_write": 0.075
+          }
+        }
+      ],
       "trustedrouter": [
         {
           "id": "qwen/qwen4-35b-a3b",
@@ -745,6 +836,17 @@
             "input": 0.06,
             "output": 0.36,
             "cache_read": 0.003
+          }
+        }
+      ],
+      "vultr": [
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen4 35B-A3B",
+          "cost": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.03
           }
         }
       ],
@@ -807,7 +909,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-29"
+    "checked_at": "2026-12-31"
   },
   "builds": [
     {
@@ -912,11 +1014,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "retrieved_at": "2026-12-29"
+      "retrieved_at": "2026-12-31"
     }
   ],
-  "verified_at": "2026-12-29",
-  "updated_at": "2026-12-29",
+  "verified_at": "2026-12-31",
+  "updated_at": "2026-12-31",
   "notes": "9 builds are attached.",
   "scorecard": {
     "overall": {
@@ -1026,7 +1128,7 @@
       "band": "strong",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-31",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

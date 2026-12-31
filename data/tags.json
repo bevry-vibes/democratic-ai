@@ -65,7 +65,9 @@
         "tabular-classification": "Predict a categorical label from tabular rows.",
         "tabular-regression": "Predict a numeric value from tabular data.",
         "robot-control": "Control a robot or embodied agent from vision and language inputs.",
-        "tokenization": "Split text, audio, or other inputs into model tokens."
+        "tokenization": "Split text, audio, or other inputs into model tokens.",
+        "music-generation": "Generate music or songs from text, lyrics, or audio prompts.",
+        "music-separation": "Separate a music track into stems such as vocals, drums, bass, and instruments."
       }
     },
     "modality": {

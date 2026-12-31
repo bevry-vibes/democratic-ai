@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-31",
   "note": "Curated roots for coverage gaps that the watchlist does not reach. They enter the normal pull, tagging, indexing, and scorecard pipeline.",
   "models": [
     "facebook/nllb-200-distilled-600M",
@@ -112,6 +112,20 @@
     "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
     "InternScience/Sage-A1.5-27B",
     "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+    "inclusionAI/GroovaMusic",
+    "inclusionAI/LLaDA3.0-Air-Preview",
+    "inclusionAI/Uni-Merge-Qwen3.5-9B-Embodied-9in1",
+    "inclusionAI/LLaDA3.0-Live",
+    "inclusionAI/LLaDA3.0-Live-GUFF",
+    "openbmb/MiniCPM-o-5_5",
+    "openbmb/MiniCPM-o-5_5-gguf",
+    "openbmb/MiniCPM-o-5_5-int4",
+    "facebook/stem-fission",
+    "eltokh7/weave-8b-v0.1",
+    "devpatel19/atlas-tts",
+    "OpenGWM/GWM-Elysium-v1",
+    "YiMu-VidGen/YiMu-v1",
+    "DiffSynth-Studio/Vidu-S3-VTuber"
   ]
 }

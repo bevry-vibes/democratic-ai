@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29T04:38:46.945Z",
-  "generated_on": "2026-12-29",
+  "updated_at": "2026-12-31T02:48:15.029Z",
+  "generated_on": "2026-12-31",
   "title": "Democratic AI Scorecard",
   "as_of": "2026-11-14",
-  "models": 424,
-  "openness_scored": 424,
-  "performance_scored": 29,
+  "models": 428,
+  "openness_scored": 428,
+  "performance_scored": 28,
   "research_scored": 13,
-  "average_overall": 42.9,
-  "overall_scored": 424,
+  "average_overall": 42.3,
+  "overall_scored": 428,
   "note": "Current values only. The scorecard computes openness from release terms and takes performance and research from current task benchmarks. Missing axes stay missing; they are not zero.",
   "applied": [
     {
@@ -290,13 +290,6 @@
       "performance": 79,
       "research": 78.7,
       "overall": 68.9
-    },
-    {
-      "id": "granite-4-2-8b",
-      "openness": 60,
-      "performance": 40.2,
-      "research": null,
-      "overall": 48.9
     },
     {
       "id": "hy4-1-flash",
@@ -667,539 +660,14 @@
       "openness": 55,
       "performance": null,
       "research": null,
-      "overall": 40
+      "overall": 36.7
     },
     {
       "id": "agent-venus-35ba3b",
       "openness": 60,
       "performance": null,
       "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "audio8-tts-realistic-air",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "aura-1-3b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
       "overall": 40
-    },
-    {
-      "id": "aura-1-3b-teacher-talkverse",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "aura-5b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "dots-scribe",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "dots-scribe-mini",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "dswm",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "duo-1-0-causal-base",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "duo-1-0-distill",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "edge0-35b-a3b-preview",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "edge0-8b-a1b-preview",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "ernie-5-5-flash-base",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "fastdialoguesidon",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "flito",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "groovascore",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "helium-1-fasttext-edu-classifier",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "higgs-audio-v2-tokenizer",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "invoker-render-1-0",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "jyoti",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "ling-3-0-flash-ubtree",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "ling-3-0-tiny-ubtree",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "longcat-next",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-7b-base",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-7b-mtps",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-7b-rl",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-7b-rl-0530",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-7b-rl-zero",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-7b-sft",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-vl-7b-rl",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-vl-7b-rl-2508",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-vl-7b-sft",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mimo-vl-7b-sft-2508",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "mirage-lfm2-5-vl-1-6b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mirage-lfm3-vl-2b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mirage-qwen2-5-vl-3b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mirage-qwen2-5-vl-7b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mirage-qwen3-5-0-8b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mirage-qwen3-5-4b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mirage-qwen3-5-9b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "mirage-qwen3-5-9b-demo",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "realtime-venus",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "reki-2b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "reki-2b-libero",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "reki-2b-robocasa365",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "reki-2b-robotwin-clean",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "reki-2b-robotwin-cleanrand",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "sage-a1-5-27b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "sage-ncp-preview-9b-agent",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "sage-ncp-preview-9b-blender",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "sage-ncp-preview-9b-instruct",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "sanoasr",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "scwm",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "seamless-m4t-v2-large",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "twil-8b",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "underdog-bark-3-0-clean",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "uni-merge-qwen3-5-0-8b-domainmix-16in1",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "uni-merge-qwen3-5-0-8b-general-10in1",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "uni-merge-qwen3-5-2b-domainmix-16in1",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "uni-merge-qwen3-5-2b-general-10in1",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "uni-merge-qwen3-5-4b-domainmix-16in1",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "uni-merge-qwen3-5-4b-general-10in1",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "uni-merge-qwen3-5-9b-domainmix-16in1",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "uni-merge-qwen3-5-9b-general-10in1",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "uni-merge-qwen4-35b-a3b-general-10in1",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "unlimited-ocr",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "unlimited-ocr-2",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "vgr-searcher-9b-sft",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "vwm",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 40
-    },
-    {
-      "id": "zoomgain-4b",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "zoomgain-9b",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "zwz-2b",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
-    },
-    {
-      "id": "zwz2-27b",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "zwz2-4b",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "zwz2-9b",
-      "openness": 50,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "zyphra-fusealign-v2",
-      "openness": 60,
-      "performance": null,
-      "research": null,
-      "overall": 43.3
     },
     {
       "id": "aion-1-0-instruct-2-3b",
@@ -1272,6 +740,13 @@
       "overall": 40
     },
     {
+      "id": "atlas-tts",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "audio8-asr-infinite",
       "openness": 60,
       "performance": null,
@@ -1300,6 +775,34 @@
       "overall": 40
     },
     {
+      "id": "audio8-tts-realistic-air",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "aura-1-3b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "aura-1-3b-teacher-talkverse",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "aura-5b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "bantawa-tts",
       "openness": 55,
       "performance": null,
@@ -1319,34 +822,6 @@
       "performance": null,
       "research": null,
       "overall": 40
-    },
-    {
-      "id": "cadre-2x16x16-multires",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "cadre-2x32x32-multires",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "cadre-4x16x16-multires",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
-    },
-    {
-      "id": "cadre-8x16x16-multires",
-      "openness": 55,
-      "performance": null,
-      "research": null,
-      "overall": 36.7
     },
     {
       "id": "clear",
@@ -1454,6 +929,20 @@
       "overall": 36.7
     },
     {
+      "id": "dots-scribe",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "dots-scribe-mini",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "drama-3",
       "openness": 55,
       "performance": null,
@@ -1496,6 +985,13 @@
       "overall": 36.7
     },
     {
+      "id": "dswm",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "dt-ocr-1-0",
       "openness": 60,
       "performance": null,
@@ -1504,6 +1000,20 @@
     },
     {
       "id": "dua",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "duo-1-0-causal-base",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "duo-1-0-distill",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -1594,6 +1104,20 @@
       "overall": 36.7
     },
     {
+      "id": "edge0-35b-a3b-preview",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "edge0-8b-a1b-preview",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "egyptian-arabic-tts-research",
       "openness": 55,
       "performance": null,
@@ -1602,6 +1126,13 @@
     },
     {
       "id": "emo",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "ernie-5-5-flash-base",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -1620,6 +1151,13 @@
       "performance": null,
       "research": null,
       "overall": 36.7
+    },
+    {
+      "id": "fastdialoguesidon",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
     },
     {
       "id": "finerich-27b",
@@ -1641,6 +1179,13 @@
       "performance": null,
       "research": null,
       "overall": 33.3
+    },
+    {
+      "id": "flito",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "fluid-speech-pro",
@@ -1669,6 +1214,20 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "groovamusic",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "groovascore",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "groove",
@@ -1704,6 +1263,20 @@
       "performance": null,
       "research": null,
       "overall": 33.3
+    },
+    {
+      "id": "helium-1-fasttext-edu-classifier",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "higgs-audio-v2-tokenizer",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "husky-flash",
@@ -1755,6 +1328,13 @@
       "overall": 40
     },
     {
+      "id": "invoker-render-1-0",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "ishiki-asr-1-0",
       "openness": 60,
       "performance": null,
@@ -1802,6 +1382,13 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "jyoti",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
     },
     {
       "id": "kapitsa-27b",
@@ -2049,6 +1636,20 @@
       "overall": 36.7
     },
     {
+      "id": "ling-3-0-flash-ubtree",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "ling-3-0-tiny-ubtree",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "ling-3-1-flash-base",
       "openness": 60,
       "performance": null,
@@ -2084,6 +1685,20 @@
       "overall": 40
     },
     {
+      "id": "llada3-0-air-preview",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "llada3-0-live",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "longcat-audiodit2-ar-2-5b",
       "openness": 60,
       "performance": null,
@@ -2092,6 +1707,13 @@
     },
     {
       "id": "longcat-audiodit2-nar-3-5b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "longcat-next",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -2154,6 +1776,48 @@
       "overall": 40
     },
     {
+      "id": "mimo-7b-base",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-7b-mtps",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-7b-rl",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-7b-rl-0530",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-7b-rl-zero",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-7b-sft",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "mimo-audio-7b-base",
       "openness": 60,
       "performance": null,
@@ -2210,6 +1874,34 @@
       "overall": 40
     },
     {
+      "id": "mimo-vl-7b-rl",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-vl-7b-rl-2508",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-vl-7b-sft",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "mimo-vl-7b-sft-2508",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "ming-3-0-asr-tiny",
       "openness": 60,
       "performance": null,
@@ -2239,6 +1931,13 @@
     },
     {
       "id": "ming-3-0-tts-tiny",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "minicpm-o-5-5",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -2278,6 +1977,62 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "mirage-lfm2-5-vl-1-6b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "mirage-lfm3-vl-2b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "mirage-qwen2-5-vl-3b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "mirage-qwen2-5-vl-7b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "mirage-qwen3-5-0-8b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "mirage-qwen3-5-4b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "mirage-qwen3-5-9b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "mirage-qwen3-5-9b-demo",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "mitra-detector-d3",
@@ -2448,6 +2203,13 @@
       "overall": 36.7
     },
     {
+      "id": "realtime-venus",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "realtime1-mini-atd",
       "openness": 55,
       "performance": null,
@@ -2469,6 +2231,41 @@
       "overall": 36.7
     },
     {
+      "id": "reki-2b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "reki-2b-libero",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "reki-2b-robocasa365",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "reki-2b-robotwin-clean",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "reki-2b-robotwin-cleanrand",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "reverb-tts",
       "openness": 55,
       "performance": null,
@@ -2477,6 +2274,41 @@
     },
     {
       "id": "rumble-2-flash",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "sage-a1-5-27b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "sage-ncp-preview-9b-agent",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "sage-ncp-preview-9b-blender",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "sage-ncp-preview-9b-instruct",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "sanoasr",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -2498,6 +2330,20 @@
     },
     {
       "id": "schemer",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "scwm",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "seamless-m4t-v2-large",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -2526,6 +2372,13 @@
     },
     {
       "id": "speaker-separation-1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "stem-fission",
       "openness": 60,
       "performance": null,
       "research": null,
@@ -2645,10 +2498,10 @@
     },
     {
       "id": "tinyasr",
-      "openness": 50,
+      "openness": 60,
       "performance": null,
       "research": null,
-      "overall": 33.3
+      "overall": 40
     },
     {
       "id": "title",
@@ -2700,6 +2553,13 @@
       "overall": 40
     },
     {
+      "id": "twil-8b",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "twil-lm3",
       "openness": 55,
       "performance": null,
@@ -2743,6 +2603,13 @@
     },
     {
       "id": "underdog-bark-3-0",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "underdog-bark-3-0-clean",
       "openness": 55,
       "performance": null,
       "research": null,
@@ -2812,6 +2679,90 @@
       "overall": 36.7
     },
     {
+      "id": "uni-merge-qwen3-5-0-8b-domainmix-16in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "uni-merge-qwen3-5-0-8b-general-10in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "uni-merge-qwen3-5-2b-domainmix-16in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "uni-merge-qwen3-5-2b-general-10in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "uni-merge-qwen3-5-4b-domainmix-16in1",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "uni-merge-qwen3-5-4b-general-10in1",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
+      "id": "uni-merge-qwen3-5-9b-domainmix-16in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "uni-merge-qwen3-5-9b-embodied-9in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "uni-merge-qwen3-5-9b-general-10in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "uni-merge-qwen4-35b-a3b-general-10in1",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "unlimited-ocr",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "unlimited-ocr-2",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
       "id": "versormt-eu10",
       "openness": 55,
       "performance": null,
@@ -2824,6 +2775,20 @@
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "vgr-searcher-9b-sft",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "vidu-s3-vtuber",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "vit-gpt2-image-captioning",
@@ -2868,11 +2833,25 @@
       "overall": 36.7
     },
     {
+      "id": "vwm",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
+    },
+    {
       "id": "wall-brain-9b-0930",
       "openness": 60,
       "performance": null,
       "research": null,
       "overall": 40
+    },
+    {
+      "id": "weave-8b-v0-1",
+      "openness": 55,
+      "performance": null,
+      "research": null,
+      "overall": 36.7
     },
     {
       "id": "wemm-ecom-0-8b",
@@ -2974,6 +2953,55 @@
     },
     {
       "id": "zonos3-small",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "zoomgain-4b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "zoomgain-9b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "zwz-2b",
+      "openness": 60,
+      "performance": null,
+      "research": null,
+      "overall": 40
+    },
+    {
+      "id": "zwz2-27b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "zwz2-4b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "zwz2-9b",
+      "openness": 50,
+      "performance": null,
+      "research": null,
+      "overall": 33.3
+    },
+    {
+      "id": "zyphra-fusealign-v2",
       "openness": 60,
       "performance": null,
       "research": null,

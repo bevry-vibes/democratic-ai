@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T04:38:43.793Z",
-  "pull_id": "20261229T042646Z",
+  "updated_at": "2026-12-31T02:45:12.712Z",
+  "pull_id": "20261231T024339Z",
   "sources": {
     "models_dev": {
       "url": "https://models.dev/api.json",
-      "fetched_at": "2026-12-29",
-      "models": 3333,
+      "fetched_at": "2026-12-31",
+      "models": 3344,
       "note": "Only entries with a canonical_model_id are linked."
     },
     "agent_detect": {
       "url": "https://agent-detect.bevry.me/data/index.json",
-      "fetched_at": "2026-12-29",
+      "fetched_at": "2026-12-31",
       "models": 583,
       "note": "Links use the agent-detect model id."
     }
   },
   "counts": {
-    "models": 286,
-    "with_models_dev": 248,
+    "models": 283,
+    "with_models_dev": 245,
     "with_agent_detect": 168,
-    "unmatched": 687
+    "unmatched": 685
   },
   "models": {
     "allenai/DR-Tulu2-4B": {
@@ -148,8 +148,8 @@
             "id": "ergo",
             "name": "Ergo 1.0",
             "cost": {
-              "input": 1.021,
-              "output": 3.062,
+              "input": 1.024,
+              "output": 3.072,
               "cache_read": 0.031
             }
           }
@@ -694,58 +694,6 @@
     "CohereLabs/cohere-transcribe-2.0-nano": {
       "agent_detect": "https://agent-detect.bevry.me/model/coheretranscribe20nano"
     },
-    "CohereLabs/North-Small-Translate-1.0": {
-      "models_dev": "https://models.dev/models/cohere/north-small-translate-1-0",
-      "providers": [
-        "cohere"
-      ],
-      "provider_models": {
-        "cohere": [
-          {
-            "id": "north-small-translate-09-2026",
-            "name": "North Small Translate",
-            "cost": {
-              "input": 0,
-              "output": 0
-            }
-          },
-          {
-            "id": "north-small-translate-1.0",
-            "name": "North Small Translate",
-            "cost": {
-              "input": 0,
-              "output": 0
-            }
-          }
-        ]
-      }
-    },
-    "CohereLabs/North-Small-Translate-1.0-fp8": {
-      "models_dev": "https://models.dev/models/cohere/north-small-translate-1-0",
-      "providers": [
-        "cohere"
-      ],
-      "provider_models": {
-        "cohere": [
-          {
-            "id": "north-small-translate-09-2026",
-            "name": "North Small Translate",
-            "cost": {
-              "input": 0,
-              "output": 0
-            }
-          },
-          {
-            "id": "north-small-translate-1.0",
-            "name": "North Small Translate",
-            "cost": {
-              "input": 0,
-              "output": 0
-            }
-          }
-        ]
-      }
-    },
     "CohereLabs/tiny-aya-earth": {
       "models_dev": "https://models.dev/models/cohere/tiny-aya-earth",
       "providers": [
@@ -817,6 +765,7 @@
         "abliteratedllm",
         "above",
         "adzuki",
+        "aigrow",
         "aihubmix",
         "aimlapi",
         "aki-io",
@@ -866,7 +815,6 @@
         "modal",
         "morph",
         "nano-gpt",
-        "neon",
         "novita-ai",
         "ofox",
         "ollama-cloud",
@@ -874,6 +822,7 @@
         "orcarouter",
         "pareto",
         "powerspring",
+        "prime",
         "regolo-ai",
         "requesty",
         "respan",
@@ -966,6 +915,18 @@
               "input": 0.5714,
               "output": 2.2857,
               "cache_read": 0.0114
+            }
+          }
+        ],
+        "aigrow": [
+          {
+            "id": "deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.12,
+              "output": 0.48,
+              "cache_read": 0.003,
+              "cache_write": 0.15
             }
           }
         ],
@@ -1239,8 +1200,8 @@
             "id": "deepseek-v4.1-flash",
             "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.306,
-              "output": 1.225,
+              "input": 0.307,
+              "output": 1.229,
               "cache_read": 0.077
             }
           }
@@ -1422,7 +1383,7 @@
             "cost": {
               "input": 0.05,
               "output": 0.24,
-              "cache_read": 0.018
+              "cache_read": 0.024
             }
           }
         ],
@@ -1746,26 +1707,6 @@
               "output": 0.45,
               "cache_read": 0.022
             }
-          },
-          {
-            "id": "TEE/deepseek-v4.1-flash",
-            "name": "DeepSeek V4.1 Flash TEE",
-            "cost": {
-              "input": 0.6,
-              "output": 1.45,
-              "cache_read": 0.01
-            }
-          }
-        ],
-        "neon": [
-          {
-            "id": "deepseek-v4-1-flash",
-            "name": "DeepSeek V4.1 Flash",
-            "cost": {
-              "input": 0.3,
-              "output": 1.2,
-              "cache_read": 0.03
-            }
           }
         ],
         "novita-ai": [
@@ -1808,7 +1749,7 @@
             "cost": {
               "input": 0.05,
               "output": 0.24,
-              "cache_read": 0.018
+              "cache_read": 0.024
             }
           }
         ],
@@ -1842,6 +1783,17 @@
               "input": 0.21120372,
               "output": 0.63477162,
               "cache_read": 0.0058023
+            }
+          }
+        ],
+        "prime": [
+          {
+            "id": "deepseek/deepseek-v4.1-flash",
+            "name": "DeepSeek V4.1 Flash",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
             }
           }
         ],
@@ -2126,9 +2078,7 @@
             "name": "DeepSeek V4.1 Flash (Free)",
             "cost": {
               "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
+              "output": 0
             }
           }
         ],
@@ -2149,7 +2099,7 @@
             "id": "deepseek/deepseek-v4.1-flash",
             "name": "DeepSeek V4.1 Flash",
             "cost": {
-              "input": 0.01055,
+              "input": 0.05275,
               "output": 0.2532,
               "cache_read": 0.01
             }
@@ -2719,7 +2669,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.204,
-              "output": 0.459,
+              "output": 0.46,
               "cache_read": 0.003
             }
           }
@@ -3272,15 +3222,6 @@
             }
           },
           {
-            "id": "entrim/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (entrim)",
-            "cost": {
-              "input": 0.138,
-              "output": 0.552,
-              "cache_read": 0.00345
-            }
-          },
-          {
             "id": "fireworks/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017 (Fireworks AI)",
             "cost": {
@@ -3663,8 +3604,8 @@
             "id": "deepseek/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
-              "input": 0.075,
-              "output": 0.3,
+              "input": 0.15,
+              "output": 0.6,
               "cache_read": 0.003
             }
           }
@@ -3987,7 +3928,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.05275,
-              "output": 0.2532,
+              "output": 0.11183,
               "cache_read": 0.01
             }
           },
@@ -4184,6 +4125,7 @@
         "munito-eu",
         "nano-gpt",
         "nearai",
+        "nebius",
         "neuralwatt",
         "nodecode",
         "novita-ai",
@@ -4500,8 +4442,8 @@
             "id": "deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.102,
-              "output": 0.511,
+              "input": 0.103,
+              "output": 0.512,
               "cache_read": 0.003
             }
           }
@@ -4745,8 +4687,8 @@
             "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.02,
-              "output": 0.1,
+              "input": 0.028,
+              "output": 0.15,
               "cache_read": 0.018
             }
           }
@@ -5232,9 +5174,10 @@
             "id": "deepseek/deepseek-v4.1-flash-1214-abliterated",
             "name": "DeepSeek V4.1 Flash 1214 Abliterated",
             "cost": {
-              "input": 0.3,
-              "output": 1.25,
-              "cache_read": 0.055
+              "input": 0.1,
+              "output": 0.55,
+              "cache_read": 0.03,
+              "cache_write": 0.3
             }
           },
           {
@@ -5287,6 +5230,17 @@
           {
             "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
             "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
+          }
+        ],
+        "nebius": [
+          {
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -5484,9 +5438,9 @@
             "id": "deepseek/deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.02,
-              "output": 0.1,
-              "cache_read": 0.018
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
             }
           },
           {
@@ -5801,8 +5755,8 @@
             "id": "deepseek/deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.030595,
-              "output": 0.180405,
+              "input": 0.05275,
+              "output": 0.2532,
               "cache_read": 0.01
             }
           },
@@ -6389,6 +6343,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "venice",
         "vercel"
@@ -6443,9 +6398,9 @@
             "id": "meta-models/Muse-Glimmer-1.5-30B",
             "name": "Muse Glimmer 1.5",
             "cost": {
-              "input": 0.27,
+              "input": 0.26,
               "output": 1.08,
-              "cache_read": 0.036
+              "cache_read": 0.035
             }
           }
         ],
@@ -6529,6 +6484,17 @@
             }
           }
         ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-muse-glimmer-1.5",
+            "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
+            }
+          }
+        ],
         "openrouter": [
           {
             "id": "meta/muse-glimmer-1.5",
@@ -6608,6 +6574,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -6618,11 +6585,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -6743,8 +6712,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -6754,9 +6723,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -6852,8 +6821,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -7030,6 +7000,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -7068,8 +7112,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -7183,6 +7228,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -7230,6 +7287,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -7680,8 +7748,6 @@
         "tensorx",
         "tokenify",
         "trustedrouter",
-        "umans-ai",
-        "umans-ai-coding-plan",
         "venice",
         "vercel",
         "vivgrid",
@@ -7918,8 +7984,8 @@
             "id": "deepseek-v4-flash-0731",
             "name": "DeepSeek V4 Flash 0731",
             "cost": {
-              "input": 0.255,
-              "output": 0.306,
+              "input": 0.256,
+              "output": 0.307,
               "cache_read": 0.064
             }
           }
@@ -8534,29 +8600,6 @@
             }
           }
         ],
-        "umans-ai": [
-          {
-            "id": "umans-deepseek-v4-flash-0731",
-            "name": "DeepSeek V4 Flash",
-            "cost": {
-              "input": 0.14,
-              "output": 0.28,
-              "cache_read": 0.028
-            }
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-deepseek-v4-flash-0731",
-            "name": "DeepSeek V4 Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
-          }
-        ],
         "venice": [
           {
             "id": "deepseek-v4-flash-0731",
@@ -9092,7 +9135,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.204,
-              "output": 0.459,
+              "output": 0.46,
               "cache_read": 0.003
             }
           }
@@ -9645,15 +9688,6 @@
             }
           },
           {
-            "id": "entrim/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (entrim)",
-            "cost": {
-              "input": 0.138,
-              "output": 0.552,
-              "cache_read": 0.00345
-            }
-          },
-          {
             "id": "fireworks/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017 (Fireworks AI)",
             "cost": {
@@ -10036,8 +10070,8 @@
             "id": "deepseek/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
-              "input": 0.075,
-              "output": 0.3,
+              "input": 0.15,
+              "output": 0.6,
               "cache_read": 0.003
             }
           }
@@ -10360,7 +10394,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.05275,
-              "output": 0.2532,
+              "output": 0.11183,
               "cache_read": 0.01
             }
           },
@@ -10717,9 +10751,9 @@
             "id": "google/gemma-4-26B-A4B-it",
             "name": "Gemma 4 26B A4B IT",
             "cost": {
-              "input": 0.06375,
-              "output": 0.19125,
-              "cache_read": 0.031875
+              "input": 0.046,
+              "output": 0.167,
+              "cache_read": 0.023
             }
           }
         ],
@@ -10836,9 +10870,9 @@
             "id": "google/gemma-4-26b-a4b-it:thinking",
             "name": "Gemma 4 26B A4B Thinking",
             "cost": {
-              "input": 0.06375,
-              "output": 0.19125,
-              "cache_read": 0.031875
+              "input": 0.046,
+              "output": 0.167,
+              "cache_read": 0.023
             }
           }
         ],
@@ -10847,9 +10881,9 @@
             "id": "google/gemma-4-26b-a4b-it",
             "name": "Gemma 4 26B A4B IT",
             "cost": {
-              "input": 0.06375,
-              "output": 0.19125,
-              "cache_read": 0.031875
+              "input": 0.0455,
+              "output": 0.221,
+              "cache_read": 0.02275
             }
           },
           {
@@ -11300,9 +11334,9 @@
             "id": "google/gemma-4-31B-it",
             "name": "Gemma 4 31B IT",
             "cost": {
-              "input": 0.113,
-              "output": 0.189,
-              "cache_read": 0.056
+              "input": 0.087,
+              "output": 0.146,
+              "cache_read": 0.044
             }
           }
         ],
@@ -11354,7 +11388,7 @@
             "cost": {
               "input": 0.14,
               "output": 0.4,
-              "cache_read": 0.04
+              "cache_read": 0.044
             }
           },
           {
@@ -11474,8 +11508,8 @@
             "name": "Gemma 4 31B Thinking",
             "cost": {
               "input": 0.1,
-              "output": 0.34,
-              "cache_read": 0.1
+              "output": 0.35,
+              "cache_read": 0.05
             }
           },
           {
@@ -11515,6 +11549,15 @@
               "output": 0.42,
               "cache_read": 0.0144
             }
+          },
+          {
+            "id": "gemma-4-31b-flex",
+            "name": "Gemma 4 31B (flex)",
+            "cost": {
+              "input": 0.0936,
+              "output": 0.273,
+              "cache_read": 0.00936
+            }
           }
         ],
         "ollama-cloud": [
@@ -11533,9 +11576,9 @@
             "id": "google/gemma-4-31b-it",
             "name": "Gemma 4 31B IT",
             "cost": {
-              "input": 0.08,
-              "output": 0.133,
-              "cache_read": 0.04
+              "input": 0.087,
+              "output": 0.146,
+              "cache_read": 0.044
             }
           },
           {
@@ -12521,15 +12564,6 @@
             }
           },
           {
-            "id": "baidu/glm-5.2",
-            "name": "GLM-5.2 (Baidu)",
-            "cost": {
-              "input": 1.4,
-              "output": 4.4,
-              "cache_read": 0.26
-            }
-          },
-          {
             "id": "bytedance/glm-5.2",
             "name": "GLM-5.2 (ByteDance)",
             "cost": {
@@ -12770,9 +12804,9 @@
             "id": "z-ai/glm-5.2",
             "name": "GLM-5.2",
             "cost": {
-              "input": 0.62,
-              "output": 2.42,
-              "cache_read": 0.14
+              "input": 0.065,
+              "output": 5.2,
+              "cache_read": 0.055
             }
           }
         ],
@@ -13044,9 +13078,9 @@
             "id": "z-ai/glm-5.2",
             "name": "GLM 5.2",
             "cost": {
-              "input": 0.593438,
+              "input": 0.20045,
               "output": 1.5825,
-              "cache_read": 0.110775
+              "cache_read": 0.1899
             }
           }
         ],
@@ -13314,8 +13348,6 @@
         "tokenify",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai",
-        "umans-ai-coding-plan",
         "uncensuredai",
         "uplinkswitch",
         "vancine",
@@ -13655,8 +13687,8 @@
             "id": "glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.102,
-              "output": 0.358,
+              "input": 0.103,
+              "output": 0.359,
               "cache_read": 0.018
             }
           }
@@ -14577,8 +14609,8 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.0845,
-              "output": 0.312
+              "input": 0.07605,
+              "output": 0.3055
             }
           }
         ],
@@ -14891,9 +14923,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.14675955,
-              "output": 0.4891985,
-              "cache_read": 0.02935191
+              "input": 0.146775,
+              "output": 0.48925,
+              "cache_read": 0.029355
             }
           },
           {
@@ -15135,29 +15167,6 @@
             "id": "zai-org/GLM-5.3-Flash",
             "name": "GLM-5.3-Flash",
             "cost": null
-          }
-        ],
-        "umans-ai": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0.15,
-              "output": 0.5,
-              "cache_read": 0.03
-            }
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "uncensuredai": [
@@ -15975,8 +15984,8 @@
             "id": "glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.511,
-              "output": 2.041,
+              "input": 0.512,
+              "output": 2.048,
               "cache_read": 0.153
             }
           }
@@ -16950,9 +16959,9 @@
             "id": "z-ai/glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.45,
-              "output": 2,
-              "cache_read": 0
+              "input": 0.0774,
+              "output": 1.554,
+              "cache_read": 0.0765
             }
           },
           {
@@ -19312,7 +19321,6 @@
         "aihubmix",
         "commandcode",
         "concentrate",
-        "edenai",
         "jalapeno",
         "kilo",
         "llmgateway",
@@ -19362,17 +19370,6 @@
             }
           }
         ],
-        "edenai": [
-          {
-            "id": "hy3",
-            "name": "Hy3",
-            "cost": {
-              "input": 0.13,
-              "output": 0.53,
-              "cache_read": 0.033
-            }
-          }
-        ],
         "jalapeno": [
           {
             "id": "Hy3",
@@ -19399,9 +19396,9 @@
             "id": "hy3",
             "name": "Hy3",
             "cost": {
-              "input": 0.132,
-              "output": 0.528,
-              "cache_read": 0.033
+              "input": 0.14,
+              "output": 0.58,
+              "cache_read": 0.035
             }
           }
         ],
@@ -19413,15 +19410,6 @@
               "input": 0.14,
               "output": 0.58,
               "cache_read": 0.035
-            }
-          },
-          {
-            "id": "tencent/hy3",
-            "name": "Hy3 (Tencent Cloud)",
-            "cost": {
-              "input": 0.132,
-              "output": 0.528,
-              "cache_read": 0.033
             }
           }
         ],
@@ -19973,18 +19961,38 @@
       }
     },
     "inclusionAI/Ling-3.1-flash": {
-      "models_dev": "https://models.dev/models/inclusionai/ling-3.1-flash-1019",
+      "models_dev": "https://models.dev/models/inclusionai/ling-3.1-flash",
       "providers": [
+        "alibaba-cn",
+        "bailing",
+        "commandcode",
+        "concentrate",
         "kilo",
-        "novita-ai",
+        "llmgateway",
+        "llmgateway-providers",
+        "nano-gpt",
+        "opencode",
+        "openrouter",
         "tokenharbor",
+        "trustedrouter",
         "vercel"
       ],
       "provider_models": {
-        "kilo": [
+        "alibaba-cn": [
           {
-            "id": "inclusionai/ling-3.1-flash-1019",
-            "name": "inclusionAI: Ling 3.1 Flash 1019",
+            "id": "antdigital/Ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
+            "cost": {
+              "input": 0.075031,
+              "output": 0.225093,
+              "cache_read": 0.015006
+            }
+          }
+        ],
+        "bailing": [
+          {
+            "id": "Ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 0.9,
@@ -19992,21 +20000,98 @@
             }
           }
         ],
-        "novita-ai": [
+        "commandcode": [
           {
             "id": "inclusionai/ling-3.1-flash",
-            "name": "Ling 3.1 Flash 1019",
+            "name": "Ling 3.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 0.9,
               "cache_read": 0.06
+            }
+          }
+        ],
+        "concentrate": [
+          {
+            "id": "ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
+            "cost": {
+              "input": 0.3,
+              "output": 0.9,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "kilo": [
+          {
+            "id": "inclusionai/ling-3.1-flash",
+            "name": "inclusionAI: Ling 3.1 Flash",
+            "cost": {
+              "input": 0.3,
+              "output": 0.9,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "llmgateway": [
+          {
+            "id": "ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
+            "cost": {
+              "input": 0.3,
+              "output": 0.9,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "llmgateway-providers": [
+          {
+            "id": "novita/ling-3.1-flash",
+            "name": "Ling 3.1 Flash (NovitaAI)",
+            "cost": {
+              "input": 0.3,
+              "output": 0.9,
+              "cache_read": 0.06
+            }
+          }
+        ],
+        "nano-gpt": [
+          {
+            "id": "inclusionai/ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
+            "cost": {
+              "input": 0.33,
+              "output": 0.99,
+              "cache_read": 0.066
+            }
+          }
+        ],
+        "opencode": [
+          {
+            "id": "ling-3.1-flash-free",
+            "name": "Ling 3.1 Flash Free",
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cache_read": 0
+            }
+          }
+        ],
+        "openrouter": [
+          {
+            "id": "inclusionai/ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
+            "cost": {
+              "input": 0.4,
+              "output": 1.2,
+              "cache_read": 0.08
             }
           }
         ],
         "tokenharbor": [
           {
-            "id": "ling-3.1-flash-1019",
-            "name": "Ling 3.1 Flash 1019",
+            "id": "ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 0.9,
@@ -20014,10 +20099,21 @@
             }
           }
         ],
+        "trustedrouter": [
+          {
+            "id": "inclusionai/ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
+            "cost": {
+              "input": 0.3165,
+              "output": 0.9495,
+              "cache_read": 0.0633
+            }
+          }
+        ],
         "vercel": [
           {
-            "id": "inclusionai/ling-3.1-flash-1019",
-            "name": "Ling 3.1 Flash 1019",
+            "id": "inclusionai/ling-3.1-flash",
+            "name": "Ling 3.1 Flash",
             "cost": {
               "input": 0.3,
               "output": 0.9,
@@ -20353,7 +20449,7 @@
             "name": "Ling 3.3 Flash",
             "cost": {
               "input": 0.35,
-              "output": 1.35,
+              "output": 1.4,
               "cache_read": 0.035
             }
           }
@@ -20534,8 +20630,8 @@
             "id": "llama-3.1-8b-instruct",
             "name": "Llama-3.1-8B-Instruct",
             "cost": {
-              "input": 0.02,
-              "output": 0.05
+              "input": 0.22,
+              "output": 0.22
             }
           }
         ],
@@ -23538,7 +23634,6 @@
         "nan",
         "nano-gpt",
         "nearai",
-        "neuralwatt",
         "novita-ai",
         "openrouter",
         "opper",
@@ -23555,7 +23650,6 @@
         "thinkingmachines",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai-coding-plan",
         "venice",
         "vercel",
         "wandb",
@@ -23883,35 +23977,6 @@
             }
           }
         ],
-        "neuralwatt": [
-          {
-            "id": "qwen3.6-35b",
-            "name": "Qwen3.6 35B",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-fast",
-            "name": "Qwen3.6 35B Fast",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-flex",
-            "name": "Qwen3.6 35B Flex",
-            "cost": {
-              "input": 0.1885,
-              "output": 0.7475,
-              "cache_read": 0.01885
-            }
-          }
-        ],
         "novita-ai": [
           {
             "id": "qwen/qwen3.6-35b-a3b",
@@ -24082,18 +24147,6 @@
             "id": "Qwen/Qwen3.6-35B-A3B-FP8",
             "name": "Qwen3.6 35B-A3B",
             "cost": null
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "venice": [
@@ -24397,9 +24450,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -24506,9 +24559,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -24744,24 +24797,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -24797,7 +24832,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -24992,9 +25027,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -25367,7 +25402,6 @@
         "alibaba-cn",
         "commandcode",
         "concentrate",
-        "edenai",
         "empiriolabs",
         "kilo",
         "llmgateway",
@@ -25421,17 +25455,6 @@
         "concentrate": [
           {
             "id": "step-3-7-flash",
-            "name": "Step 3.7 Flash",
-            "cost": {
-              "input": 0.2,
-              "output": 1.15,
-              "cache_read": 0.04
-            }
-          }
-        ],
-        "edenai": [
-          {
-            "id": "step-3.7-flash",
             "name": "Step 3.7 Flash",
             "cost": {
               "input": 0.2,
@@ -26745,6 +26768,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "venice",
         "vercel"
@@ -26799,9 +26823,9 @@
             "id": "meta-models/Muse-Glimmer-1.5-30B",
             "name": "Muse Glimmer 1.5",
             "cost": {
-              "input": 0.27,
+              "input": 0.26,
               "output": 1.08,
-              "cache_read": 0.036
+              "cache_read": 0.035
             }
           }
         ],
@@ -26882,6 +26906,17 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.039
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-muse-glimmer-1.5",
+            "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -26941,6 +26976,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "venice",
         "vercel"
@@ -26995,9 +27031,9 @@
             "id": "meta-models/Muse-Glimmer-1.5-30B",
             "name": "Muse Glimmer 1.5",
             "cost": {
-              "input": 0.27,
+              "input": 0.26,
               "output": 1.08,
-              "cache_read": 0.036
+              "cache_read": 0.035
             }
           }
         ],
@@ -27078,6 +27114,17 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.039
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-muse-glimmer-1.5",
+            "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -27137,6 +27184,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "venice",
         "vercel"
@@ -27191,9 +27239,9 @@
             "id": "meta-models/Muse-Glimmer-1.5-30B",
             "name": "Muse Glimmer 1.5",
             "cost": {
-              "input": 0.27,
+              "input": 0.26,
               "output": 1.08,
-              "cache_read": 0.036
+              "cache_read": 0.035
             }
           }
         ],
@@ -27274,6 +27322,17 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.039
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-muse-glimmer-1.5",
+            "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -27333,6 +27392,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "venice",
         "vercel"
@@ -27387,9 +27447,9 @@
             "id": "meta-models/Muse-Glimmer-1.5-30B",
             "name": "Muse Glimmer 1.5",
             "cost": {
-              "input": 0.27,
+              "input": 0.26,
               "output": 1.08,
-              "cache_read": 0.036
+              "cache_read": 0.035
             }
           }
         ],
@@ -27470,6 +27530,17 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.039
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-muse-glimmer-1.5",
+            "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -28048,6 +28119,15 @@
               "output": 2.125,
               "cache_read": 0.075
             }
+          },
+          {
+            "id": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+            "name": "Muse Spark Open Ultra-fast",
+            "cost": {
+              "input": 3.125,
+              "output": 10.625,
+              "cache_read": 0.375
+            }
           }
         ],
         "huggingface": [
@@ -28384,6 +28464,15 @@
               "output": 2.125,
               "cache_read": 0.075
             }
+          },
+          {
+            "id": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+            "name": "Muse Spark Open Ultra-fast",
+            "cost": {
+              "input": 3.125,
+              "output": 10.625,
+              "cache_read": 0.375
+            }
           }
         ],
         "huggingface": [
@@ -28610,7 +28699,6 @@
         "llmgateway-providers",
         "merge-gateway",
         "qiniu-ai",
-        "trustedrouter",
         "zenmux"
       ],
       "provider_models": {
@@ -28705,16 +28793,6 @@
             "cost": {
               "input": 0.30434783,
               "output": 1.2173913
-            }
-          }
-        ],
-        "trustedrouter": [
-          {
-            "id": "minimax/minimax-m2",
-            "name": "MiniMax M2",
-            "cost": {
-              "input": 0.292763,
-              "output": 1.17105
             }
           }
         ],
@@ -29085,8 +29163,8 @@
             "id": "minimax-m2.5",
             "name": "MiniMax-M2.5",
             "cost": {
-              "input": 0.15,
-              "output": 1.15,
+              "input": 0.3,
+              "output": 1.2,
               "cache_read": 0.03
             }
           }
@@ -29975,8 +30053,8 @@
             "id": "minimax-m3",
             "name": "MiniMax-M3",
             "cost": {
-              "input": 0.306,
-              "output": 1.225,
+              "input": 0.307,
+              "output": 1.229,
               "cache_read": 0.061
             }
           }
@@ -30990,8 +31068,8 @@
             "id": "minimax-m3",
             "name": "MiniMax-M3",
             "cost": {
-              "input": 0.306,
-              "output": 1.225,
+              "input": 0.307,
+              "output": 1.229,
               "cache_read": 0.061
             }
           }
@@ -31934,7 +32012,7 @@
             "name": "MiniMax-M3.1-Flash",
             "cost": {
               "input": 0.153,
-              "output": 0.612,
+              "output": 0.614,
               "cache_read": 0.015
             }
           }
@@ -31955,9 +32033,9 @@
             "id": "minimax-m3.1-flash",
             "name": "MiniMax-M3.1-Flash",
             "cost": {
-              "input": 0.135,
-              "output": 0.54,
-              "cache_read": 0.015
+              "input": 0.075,
+              "output": 0.3,
+              "cache_read": 0.0075
             }
           }
         ],
@@ -33188,8 +33266,8 @@
             "id": "mistral-large-4",
             "name": "Mistral Large 4",
             "cost": {
-              "input": 0.68,
-              "output": 2.09,
+              "input": 0.7,
+              "output": 2.1,
               "cache_read": 0.07
             }
           }
@@ -33478,8 +33556,8 @@
             "id": "mistral-large-4",
             "name": "Mistral Large 4",
             "cost": {
-              "input": 0.68,
-              "output": 2.09,
+              "input": 0.7,
+              "output": 2.1,
               "cache_read": 0.07
             }
           }
@@ -34374,8 +34452,8 @@
             "id": "mixtral-8x7b-instruct-v0.1",
             "name": "Mixtral 8x7B Instruct v0.1",
             "cost": {
-              "input": 0.4,
-              "output": 0.4
+              "input": 0.49,
+              "output": 0.76
             }
           }
         ]
@@ -34874,9 +34952,9 @@
             "id": "kimi-k2.5",
             "name": "Kimi K2.5",
             "cost": {
-              "input": 0.45,
-              "output": 2.25,
-              "cache_read": 0.07
+              "input": 0.5,
+              "output": 2.8,
+              "cache_read": 0.125
             }
           }
         ],
@@ -35222,7 +35300,6 @@
         "moonshotai-cn",
         "morph",
         "nano-gpt",
-        "nearai",
         "nebius",
         "neon",
         "novita-ai",
@@ -35580,9 +35657,9 @@
             "id": "kimi-k3",
             "name": "Kimi K3",
             "cost": {
-              "input": 3.062,
-              "output": 15.313,
-              "cache_read": 0.306
+              "input": 3.072,
+              "output": 15.36,
+              "cache_read": 0.307
             }
           }
         ],
@@ -35670,9 +35747,9 @@
             "id": "kimi-k3",
             "name": "Kimi K3",
             "cost": {
-              "input": 2.310121,
-              "output": 11.550604,
-              "cache_read": 0.25668
+              "input": 2.302993,
+              "output": 11.514964,
+              "cache_read": 0.255888
             }
           }
         ],
@@ -36209,9 +36286,9 @@
             "id": "moonshotai/kimi-k3",
             "name": "Kimi K3",
             "cost": {
-              "input": 0.45,
+              "input": 0.517,
               "output": 10.656,
-              "cache_read": 0.187
+              "cache_read": 0.243
             }
           },
           {
@@ -36221,17 +36298,6 @@
               "input": 1.85,
               "output": 9.5,
               "cache_read": 0.185
-            }
-          }
-        ],
-        "nearai": [
-          {
-            "id": "moonshotai/kimi-k3",
-            "name": "Kimi K3",
-            "cost": {
-              "input": 3.3,
-              "output": 16.5,
-              "cache_read": 0.33
             }
           }
         ],
@@ -37195,8 +37261,8 @@
             "id": "kimi-k3.1-pro",
             "name": "Kimi K3.1 Pro",
             "cost": {
-              "input": 2.041,
-              "output": 10.208,
+              "input": 2.048,
+              "output": 10.241,
               "cache_read": 0.204
             }
           }
@@ -38575,9 +38641,9 @@
             "id": "tencent/hy4-flash",
             "name": "Hy4 flash",
             "cost": {
-              "input": 0.035,
-              "output": 0.1405,
-              "cache_read": 0.0015
+              "input": 0.05,
+              "output": 0.2,
+              "cache_read": 0.003
             }
           }
         ],
@@ -38850,9 +38916,9 @@
             "id": "tencent/hy4-flash",
             "name": "Hy4 flash",
             "cost": {
-              "input": 0.035,
-              "output": 0.1405,
-              "cache_read": 0.0015
+              "input": 0.05,
+              "output": 0.2,
+              "cache_read": 0.003
             }
           }
         ],
@@ -39015,9 +39081,9 @@
             "id": "tencent/Hy4",
             "name": "Hy4",
             "cost": {
-              "input": 0.834,
-              "output": 2.501,
-              "cache_read": 0.042
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
             }
           }
         ],
@@ -39110,9 +39176,9 @@
             "id": "tencent/hy4",
             "name": "Hy4",
             "cost": {
-              "input": 0.417,
-              "output": 1.2505,
-              "cache_read": 0.021
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
             }
           }
         ],
@@ -40638,7 +40704,6 @@
         "nan",
         "nano-gpt",
         "nearai",
-        "neuralwatt",
         "novita-ai",
         "openrouter",
         "opper",
@@ -40655,7 +40720,6 @@
         "thinkingmachines",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai-coding-plan",
         "venice",
         "vercel",
         "wandb",
@@ -40983,35 +41047,6 @@
             }
           }
         ],
-        "neuralwatt": [
-          {
-            "id": "qwen3.6-35b",
-            "name": "Qwen3.6 35B",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-fast",
-            "name": "Qwen3.6 35B Fast",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-flex",
-            "name": "Qwen3.6 35B Flex",
-            "cost": {
-              "input": 0.1885,
-              "output": 0.7475,
-              "cache_read": 0.01885
-            }
-          }
-        ],
         "novita-ai": [
           {
             "id": "qwen/qwen3.6-35b-a3b",
@@ -41182,18 +41217,6 @@
             "id": "Qwen/Qwen3.6-35B-A3B-FP8",
             "name": "Qwen3.6 35B-A3B",
             "cost": null
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "venice": [
@@ -41268,7 +41291,6 @@
         "nan",
         "nano-gpt",
         "nearai",
-        "neuralwatt",
         "novita-ai",
         "openrouter",
         "opper",
@@ -41285,7 +41307,6 @@
         "thinkingmachines",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai-coding-plan",
         "venice",
         "vercel",
         "wandb",
@@ -41613,35 +41634,6 @@
             }
           }
         ],
-        "neuralwatt": [
-          {
-            "id": "qwen3.6-35b",
-            "name": "Qwen3.6 35B",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-fast",
-            "name": "Qwen3.6 35B Fast",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-flex",
-            "name": "Qwen3.6 35B Flex",
-            "cost": {
-              "input": 0.1885,
-              "output": 0.7475,
-              "cache_read": 0.01885
-            }
-          }
-        ],
         "novita-ai": [
           {
             "id": "qwen/qwen3.6-35b-a3b",
@@ -41812,18 +41804,6 @@
             "id": "Qwen/Qwen3.6-35B-A3B-FP8",
             "name": "Qwen3.6 35B-A3B",
             "cost": null
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "venice": [
@@ -42127,9 +42107,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -42236,9 +42216,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -42474,24 +42454,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -42527,7 +42489,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -42722,9 +42684,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -43208,9 +43170,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -43317,9 +43279,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -43555,24 +43517,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -43608,7 +43552,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -43803,9 +43747,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -44289,9 +44233,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -44398,9 +44342,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -44636,24 +44580,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -44689,7 +44615,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -44884,9 +44810,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -45370,9 +45296,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -45479,9 +45405,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -45717,24 +45643,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -45770,7 +45678,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -45965,9 +45873,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -46451,9 +46359,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -46560,9 +46468,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -46798,24 +46706,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -46851,7 +46741,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -47046,9 +46936,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -47706,6 +47596,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -47716,11 +47607,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -47841,8 +47734,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -47852,9 +47745,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -47950,8 +47843,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -48128,6 +48022,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -48166,8 +48134,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -48281,6 +48250,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -48328,6 +48309,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -48390,6 +48382,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -48400,11 +48393,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -48525,8 +48520,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -48536,9 +48531,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -48634,8 +48629,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -48812,6 +48808,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -48850,8 +48920,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -48965,6 +49036,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -49012,6 +49095,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -50683,7 +50777,6 @@
         "nan",
         "nano-gpt",
         "nearai",
-        "neuralwatt",
         "novita-ai",
         "openrouter",
         "opper",
@@ -50700,7 +50793,6 @@
         "thinkingmachines",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai-coding-plan",
         "venice",
         "vercel",
         "wandb",
@@ -51028,35 +51120,6 @@
             }
           }
         ],
-        "neuralwatt": [
-          {
-            "id": "qwen3.6-35b",
-            "name": "Qwen3.6 35B",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-fast",
-            "name": "Qwen3.6 35B Fast",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-flex",
-            "name": "Qwen3.6 35B Flex",
-            "cost": {
-              "input": 0.1885,
-              "output": 0.7475,
-              "cache_read": 0.01885
-            }
-          }
-        ],
         "novita-ai": [
           {
             "id": "qwen/qwen3.6-35b-a3b",
@@ -51227,18 +51290,6 @@
             "id": "Qwen/Qwen3.6-35B-A3B-FP8",
             "name": "Qwen3.6 35B-A3B",
             "cost": null
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "venice": [
@@ -51313,7 +51364,6 @@
         "nan",
         "nano-gpt",
         "nearai",
-        "neuralwatt",
         "novita-ai",
         "openrouter",
         "opper",
@@ -51330,7 +51380,6 @@
         "thinkingmachines",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai-coding-plan",
         "venice",
         "vercel",
         "wandb",
@@ -51658,35 +51707,6 @@
             }
           }
         ],
-        "neuralwatt": [
-          {
-            "id": "qwen3.6-35b",
-            "name": "Qwen3.6 35B",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-fast",
-            "name": "Qwen3.6 35B Fast",
-            "cost": {
-              "input": 0.29,
-              "output": 1.15,
-              "cache_read": 0.029
-            }
-          },
-          {
-            "id": "qwen3.6-35b-flex",
-            "name": "Qwen3.6 35B Flex",
-            "cost": {
-              "input": 0.1885,
-              "output": 0.7475,
-              "cache_read": 0.01885
-            }
-          }
-        ],
         "novita-ai": [
           {
             "id": "qwen/qwen3.6-35b-a3b",
@@ -51857,18 +51877,6 @@
             "id": "Qwen/Qwen3.6-35B-A3B-FP8",
             "name": "Qwen3.6 35B-A3B",
             "cost": null
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-qwen3.6-35b-a3b",
-            "name": "Qwen3.6 35B A3B",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "venice": [
@@ -52006,7 +52014,8 @@
             "cost": {
               "input": 2,
               "output": 6,
-              "cache_read": 0.2
+              "cache_read": 0.25,
+              "cache_write": 2.5
             }
           }
         ],
@@ -52319,7 +52328,8 @@
             "cost": {
               "input": 2,
               "output": 6,
-              "cache_read": 0.2
+              "cache_read": 0.25,
+              "cache_write": 2.5
             }
           }
         ],
@@ -52798,9 +52808,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -52907,9 +52917,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -53145,24 +53155,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -53198,7 +53190,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -53393,9 +53385,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -53879,9 +53871,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -53988,9 +53980,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -54226,24 +54218,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -54279,7 +54253,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -54474,9 +54448,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -55002,6 +54976,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -55012,11 +54987,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -55137,8 +55114,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -55148,9 +55125,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -55246,8 +55223,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -55424,6 +55402,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -55462,8 +55514,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -55577,6 +55630,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -55624,6 +55689,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -55686,6 +55762,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -55696,11 +55773,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -55821,8 +55900,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -55832,9 +55911,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -55930,8 +56009,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -56108,6 +56188,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -56146,8 +56300,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -56261,6 +56416,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -56308,6 +56475,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -56861,7 +57039,7 @@
             "name": "Beam 1.0 501B A23B",
             "cost": {
               "input": 0.2743,
-              "output": 1.00225,
+              "output": 0.914334,
               "cache_read": 0.0422
             }
           }
@@ -57085,7 +57263,7 @@
             "name": "Beam 1.0 501B A23B",
             "cost": {
               "input": 0.2743,
-              "output": 1.00225,
+              "output": 0.914334,
               "cache_read": 0.0422
             }
           }
@@ -57309,7 +57487,7 @@
             "name": "Beam 1.0 501B A23B",
             "cost": {
               "input": 0.2743,
-              "output": 1.00225,
+              "output": 0.914334,
               "cache_read": 0.0422
             }
           }
@@ -58227,9 +58405,9 @@
             "id": "tencent/Hy4",
             "name": "Hy4",
             "cost": {
-              "input": 0.834,
-              "output": 2.501,
-              "cache_read": 0.042
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
             }
           }
         ],
@@ -58322,9 +58500,9 @@
             "id": "tencent/hy4",
             "name": "Hy4",
             "cost": {
-              "input": 0.417,
-              "output": 1.2505,
-              "cache_read": 0.021
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
             }
           }
         ],
@@ -58685,9 +58863,9 @@
             "id": "tencent/hy4-flash",
             "name": "Hy4 flash",
             "cost": {
-              "input": 0.035,
-              "output": 0.1405,
-              "cache_read": 0.0015
+              "input": 0.05,
+              "output": 0.2,
+              "cache_read": 0.003
             }
           }
         ],
@@ -58960,9 +59138,9 @@
             "id": "tencent/hy4-flash",
             "name": "Hy4 flash",
             "cost": {
-              "input": 0.035,
-              "output": 0.1405,
-              "cache_read": 0.0015
+              "input": 0.05,
+              "output": 0.2,
+              "cache_read": 0.003
             }
           }
         ],
@@ -59125,9 +59303,9 @@
             "id": "tencent/Hy4",
             "name": "Hy4",
             "cost": {
-              "input": 0.834,
-              "output": 2.501,
-              "cache_read": 0.042
+              "input": 0.417,
+              "output": 1.2505,
+              "cache_read": 0.021
             }
           }
         ],
@@ -59220,9 +59398,9 @@
             "id": "tencent/hy4",
             "name": "Hy4",
             "cost": {
-              "input": 0.417,
-              "output": 1.2505,
-              "cache_read": 0.021
+              "input": 0.834,
+              "output": 2.501,
+              "cache_read": 0.042
             }
           }
         ],
@@ -59385,7 +59563,6 @@
       "providers": [
         "aihubmix",
         "commandcode",
-        "edenai",
         "infersia",
         "kilo",
         "llmgateway",
@@ -59411,17 +59588,6 @@
         "commandcode": [
           {
             "id": "tencent/hy4-preview",
-            "name": "Hy4 preview",
-            "cost": {
-              "input": 0.834,
-              "output": 2.501,
-              "cache_read": 0.042
-            }
-          }
-        ],
-        "edenai": [
-          {
-            "id": "hy4-preview",
             "name": "Hy4 preview",
             "cost": {
               "input": 0.834,
@@ -59536,7 +59702,6 @@
       "providers": [
         "aihubmix",
         "commandcode",
-        "edenai",
         "infersia",
         "kilo",
         "llmgateway",
@@ -59562,17 +59727,6 @@
         "commandcode": [
           {
             "id": "tencent/hy4-preview",
-            "name": "Hy4 preview",
-            "cost": {
-              "input": 0.834,
-              "output": 2.501,
-              "cache_read": 0.042
-            }
-          }
-        ],
-        "edenai": [
-          {
-            "id": "hy4-preview",
             "name": "Hy4 preview",
             "cost": {
               "input": 0.834,
@@ -59695,6 +59849,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "tencent-token-plan",
         "tencent-token-plan-intl",
@@ -59764,9 +59919,9 @@
             "id": "tencent/Hy4.1-flash",
             "name": "Hy4.1 flash",
             "cost": {
-              "input": 0.056,
-              "output": 0.2248,
-              "cache_read": 0.0024
+              "input": 0.055,
+              "output": 0.165,
+              "cache_read": 0.00165
             }
           }
         ],
@@ -59849,6 +60004,17 @@
               "input": 0.035,
               "output": 0.1405,
               "cache_read": 0.0015
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-hy4.1-flash",
+            "name": "Oathbreaker Hy4.1 Flash Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -59939,6 +60105,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "tencent-token-plan",
         "tencent-token-plan-intl",
@@ -60008,9 +60175,9 @@
             "id": "tencent/Hy4.1-flash",
             "name": "Hy4.1 flash",
             "cost": {
-              "input": 0.056,
-              "output": 0.2248,
-              "cache_read": 0.0024
+              "input": 0.055,
+              "output": 0.165,
+              "cache_read": 0.00165
             }
           }
         ],
@@ -60093,6 +60260,17 @@
               "input": 0.035,
               "output": 0.1405,
               "cache_read": 0.0015
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-hy4.1-flash",
+            "name": "Oathbreaker Hy4.1 Flash Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -60623,8 +60801,8 @@
             "id": "inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.306,
-              "output": 1.021,
+              "input": 0.307,
+              "output": 1.024,
               "cache_read": 0.061
             }
           }
@@ -60689,8 +60867,8 @@
             "id": "thinkingmachines/Inkling-2-Small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           }
@@ -60815,8 +60993,8 @@
             "id": "thinkingmachines/inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           }
@@ -60870,8 +61048,8 @@
             "id": "thinkingmachines/inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           },
@@ -61088,8 +61266,8 @@
             "id": "inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.306,
-              "output": 1.021,
+              "input": 0.307,
+              "output": 1.024,
               "cache_read": 0.061
             }
           }
@@ -61154,8 +61332,8 @@
             "id": "thinkingmachines/Inkling-2-Small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           }
@@ -61280,8 +61458,8 @@
             "id": "thinkingmachines/inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           }
@@ -61335,8 +61513,8 @@
             "id": "thinkingmachines/inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           },
@@ -61656,7 +61834,7 @@
             "name": "Beam 1.0 501B A23B",
             "cost": {
               "input": 0.2743,
-              "output": 1.00225,
+              "output": 0.914334,
               "cache_read": 0.0422
             }
           }
@@ -62107,7 +62285,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.204,
-              "output": 0.459,
+              "output": 0.46,
               "cache_read": 0.003
             }
           }
@@ -62660,15 +62838,6 @@
             }
           },
           {
-            "id": "entrim/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (entrim)",
-            "cost": {
-              "input": 0.138,
-              "output": 0.552,
-              "cache_read": 0.00345
-            }
-          },
-          {
             "id": "fireworks/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017 (Fireworks AI)",
             "cost": {
@@ -63051,8 +63220,8 @@
             "id": "deepseek/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
-              "input": 0.075,
-              "output": 0.3,
+              "input": 0.15,
+              "output": 0.6,
               "cache_read": 0.003
             }
           }
@@ -63375,7 +63544,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.05275,
-              "output": 0.2532,
+              "output": 0.11183,
               "cache_read": 0.01
             }
           },
@@ -63928,7 +64097,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.204,
-              "output": 0.459,
+              "output": 0.46,
               "cache_read": 0.003
             }
           }
@@ -64481,15 +64650,6 @@
             }
           },
           {
-            "id": "entrim/deepseek-v4.1-flash-1017",
-            "name": "DeepSeek V4.1 Flash 1017 (entrim)",
-            "cost": {
-              "input": 0.138,
-              "output": 0.552,
-              "cache_read": 0.00345
-            }
-          },
-          {
             "id": "fireworks/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017 (Fireworks AI)",
             "cost": {
@@ -64872,8 +65032,8 @@
             "id": "deepseek/deepseek-v4.1-flash-1017",
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
-              "input": 0.075,
-              "output": 0.3,
+              "input": 0.15,
+              "output": 0.6,
               "cache_read": 0.003
             }
           }
@@ -65196,7 +65356,7 @@
             "name": "DeepSeek V4.1 Flash 1017",
             "cost": {
               "input": 0.05275,
-              "output": 0.2532,
+              "output": 0.11183,
               "cache_read": 0.01
             }
           },
@@ -65393,6 +65553,7 @@
         "munito-eu",
         "nano-gpt",
         "nearai",
+        "nebius",
         "neuralwatt",
         "nodecode",
         "novita-ai",
@@ -65709,8 +65870,8 @@
             "id": "deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.102,
-              "output": 0.511,
+              "input": 0.103,
+              "output": 0.512,
               "cache_read": 0.003
             }
           }
@@ -65954,8 +66115,8 @@
             "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.02,
-              "output": 0.1,
+              "input": 0.028,
+              "output": 0.15,
               "cache_read": 0.018
             }
           }
@@ -66441,9 +66602,10 @@
             "id": "deepseek/deepseek-v4.1-flash-1214-abliterated",
             "name": "DeepSeek V4.1 Flash 1214 Abliterated",
             "cost": {
-              "input": 0.3,
-              "output": 1.25,
-              "cache_read": 0.055
+              "input": 0.1,
+              "output": 0.55,
+              "cache_read": 0.03,
+              "cache_write": 0.3
             }
           },
           {
@@ -66496,6 +66658,17 @@
           {
             "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
             "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
+          }
+        ],
+        "nebius": [
+          {
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -66693,9 +66866,9 @@
             "id": "deepseek/deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.02,
-              "output": 0.1,
-              "cache_read": 0.018
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
             }
           },
           {
@@ -67010,8 +67183,8 @@
             "id": "deepseek/deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.030595,
-              "output": 0.180405,
+              "input": 0.05275,
+              "output": 0.2532,
               "cache_read": 0.01
             }
           },
@@ -67305,6 +67478,7 @@
         "munito-eu",
         "nano-gpt",
         "nearai",
+        "nebius",
         "neuralwatt",
         "nodecode",
         "novita-ai",
@@ -67621,8 +67795,8 @@
             "id": "deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.102,
-              "output": 0.511,
+              "input": 0.103,
+              "output": 0.512,
               "cache_read": 0.003
             }
           }
@@ -67866,8 +68040,8 @@
             "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.02,
-              "output": 0.1,
+              "input": 0.028,
+              "output": 0.15,
               "cache_read": 0.018
             }
           }
@@ -68353,9 +68527,10 @@
             "id": "deepseek/deepseek-v4.1-flash-1214-abliterated",
             "name": "DeepSeek V4.1 Flash 1214 Abliterated",
             "cost": {
-              "input": 0.3,
-              "output": 1.25,
-              "cache_read": 0.055
+              "input": 0.1,
+              "output": 0.55,
+              "cache_read": 0.03,
+              "cache_write": 0.3
             }
           },
           {
@@ -68408,6 +68583,17 @@
           {
             "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
             "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+            "cost": {
+              "input": 0.3,
+              "output": 1.2,
+              "cache_read": 0.006
+            }
+          }
+        ],
+        "nebius": [
+          {
+            "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
               "input": 0.3,
               "output": 1.2,
@@ -68605,9 +68791,9 @@
             "id": "deepseek/deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.02,
-              "output": 0.1,
-              "cache_read": 0.018
+              "input": 0.15,
+              "output": 0.6,
+              "cache_read": 0.003
             }
           },
           {
@@ -68922,8 +69108,8 @@
             "id": "deepseek/deepseek-v4.1-flash-1214",
             "name": "DeepSeek V4.1 Flash 1214",
             "cost": {
-              "input": 0.030595,
-              "output": 0.180405,
+              "input": 0.05275,
+              "output": 0.2532,
               "cache_read": 0.01
             }
           },
@@ -69382,8 +69568,6 @@
         "tokenify",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai",
-        "umans-ai-coding-plan",
         "uncensuredai",
         "uplinkswitch",
         "vancine",
@@ -69723,8 +69907,8 @@
             "id": "glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.102,
-              "output": 0.358,
+              "input": 0.103,
+              "output": 0.359,
               "cache_read": 0.018
             }
           }
@@ -70645,8 +70829,8 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.0845,
-              "output": 0.312
+              "input": 0.07605,
+              "output": 0.3055
             }
           }
         ],
@@ -70959,9 +71143,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.14675955,
-              "output": 0.4891985,
-              "cache_read": 0.02935191
+              "input": 0.146775,
+              "output": 0.48925,
+              "cache_read": 0.029355
             }
           },
           {
@@ -71203,29 +71387,6 @@
             "id": "zai-org/GLM-5.3-Flash",
             "name": "GLM-5.3-Flash",
             "cost": null
-          }
-        ],
-        "umans-ai": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0.15,
-              "output": 0.5,
-              "cache_read": 0.03
-            }
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "uncensuredai": [
@@ -75400,8 +75561,8 @@
             "id": "inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.306,
-              "output": 1.021,
+              "input": 0.307,
+              "output": 1.024,
               "cache_read": 0.061
             }
           }
@@ -75466,8 +75627,8 @@
             "id": "thinkingmachines/Inkling-2-Small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           }
@@ -75592,8 +75753,8 @@
             "id": "thinkingmachines/inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           }
@@ -75647,8 +75808,8 @@
             "id": "thinkingmachines/inkling-2-small",
             "name": "Inkling 2 Small",
             "cost": {
-              "input": 0.15,
-              "output": 0.5,
+              "input": 0.3,
+              "output": 1,
               "cache_read": 0.03
             }
           },
@@ -76185,8 +76346,8 @@
             "id": "kimi-k3.1-pro",
             "name": "Kimi K3.1 Pro",
             "cost": {
-              "input": 2.041,
-              "output": 10.208,
+              "input": 2.048,
+              "output": 10.241,
               "cache_read": 0.204
             }
           }
@@ -77736,8 +77897,8 @@
             "id": "minimax-m3",
             "name": "MiniMax-M3",
             "cost": {
-              "input": 0.306,
-              "output": 1.225,
+              "input": 0.307,
+              "output": 1.229,
               "cache_read": 0.061
             }
           }
@@ -78680,7 +78841,7 @@
             "name": "MiniMax-M3.1-Flash",
             "cost": {
               "input": 0.153,
-              "output": 0.612,
+              "output": 0.614,
               "cache_read": 0.015
             }
           }
@@ -78701,9 +78862,9 @@
             "id": "minimax-m3.1-flash",
             "name": "MiniMax-M3.1-Flash",
             "cost": {
-              "input": 0.135,
-              "output": 0.54,
-              "cache_read": 0.015
+              "input": 0.075,
+              "output": 0.3,
+              "cache_read": 0.0075
             }
           }
         ],
@@ -79396,7 +79557,7 @@
             "name": "MiniMax-M3.1-Flash",
             "cost": {
               "input": 0.153,
-              "output": 0.612,
+              "output": 0.614,
               "cache_read": 0.015
             }
           }
@@ -79417,9 +79578,9 @@
             "id": "minimax-m3.1-flash",
             "name": "MiniMax-M3.1-Flash",
             "cost": {
-              "input": 0.135,
-              "output": 0.54,
-              "cache_read": 0.015
+              "input": 0.075,
+              "output": 0.3,
+              "cache_read": 0.0075
             }
           }
         ],
@@ -80057,8 +80218,8 @@
             "id": "mistral-large-4",
             "name": "Mistral Large 4",
             "cost": {
-              "input": 0.68,
-              "output": 2.09,
+              "input": 0.7,
+              "output": 2.1,
               "cache_read": 0.07
             }
           }
@@ -80347,8 +80508,8 @@
             "id": "mistral-large-4",
             "name": "Mistral Large 4",
             "cost": {
-              "input": 0.68,
-              "output": 2.09,
+              "input": 0.7,
+              "output": 2.1,
               "cache_read": 0.07
             }
           }
@@ -80637,8 +80798,8 @@
             "id": "mistral-large-4",
             "name": "Mistral Large 4",
             "cost": {
-              "input": 0.68,
-              "output": 2.09,
+              "input": 0.7,
+              "output": 2.1,
               "cache_read": 0.07
             }
           }
@@ -80840,6 +81001,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "venice",
         "vercel"
@@ -80894,9 +81056,9 @@
             "id": "meta-models/Muse-Glimmer-1.5-30B",
             "name": "Muse Glimmer 1.5",
             "cost": {
-              "input": 0.27,
+              "input": 0.26,
               "output": 1.08,
-              "cache_read": 0.036
+              "cache_read": 0.035
             }
           }
         ],
@@ -80977,6 +81139,17 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.039
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-muse-glimmer-1.5",
+            "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -81036,6 +81209,7 @@
         "llmgateway",
         "llmgateway-providers",
         "nano-gpt",
+        "oathbreaker",
         "openrouter",
         "venice",
         "vercel"
@@ -81090,9 +81264,9 @@
             "id": "meta-models/Muse-Glimmer-1.5-30B",
             "name": "Muse Glimmer 1.5",
             "cost": {
-              "input": 0.27,
+              "input": 0.26,
               "output": 1.08,
-              "cache_read": 0.036
+              "cache_read": 0.035
             }
           }
         ],
@@ -81173,6 +81347,17 @@
               "input": 0.3,
               "output": 1.2,
               "cache_read": 0.039
+            }
+          }
+        ],
+        "oathbreaker": [
+          {
+            "id": "oathbreaker-muse-glimmer-1.5",
+            "name": "Oathbreaker Muse Glimmer 1.5 Abliterated",
+            "cost": {
+              "input": 0.16,
+              "output": 0.48,
+              "cache_read": 0.02
             }
           }
         ],
@@ -81356,6 +81541,15 @@
               "input": 0.625,
               "output": 2.125,
               "cache_read": 0.075
+            }
+          },
+          {
+            "id": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+            "name": "Muse Spark Open Ultra-fast",
+            "cost": {
+              "input": 3.125,
+              "output": 10.625,
+              "cache_read": 0.375
             }
           }
         ],
@@ -81693,6 +81887,15 @@
               "output": 2.125,
               "cache_read": 0.075
             }
+          },
+          {
+            "id": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+            "name": "Muse Spark Open Ultra-fast",
+            "cost": {
+              "input": 3.125,
+              "output": 10.625,
+              "cache_read": 0.375
+            }
           }
         ],
         "huggingface": [
@@ -82028,6 +82231,15 @@
               "input": 0.625,
               "output": 2.125,
               "cache_read": 0.075
+            }
+          },
+          {
+            "id": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+            "name": "Muse Spark Open Ultra-fast",
+            "cost": {
+              "input": 3.125,
+              "output": 10.625,
+              "cache_read": 0.375
             }
           }
         ],
@@ -82565,6 +82777,7 @@
         "crusoe",
         "deepinfra",
         "digitalocean",
+        "fireworks-ai",
         "huggingface",
         "inferall",
         "kilo",
@@ -82670,6 +82883,17 @@
               "input": 0.3,
               "output": 0.65,
               "cache_read": 0.06
+            }
+          }
+        ],
+        "fireworks-ai": [
+          {
+            "id": "accounts/fireworks/models/nemotron-3p5-super-vl",
+            "name": "Nemotron 3.5 Super VL 120B A12B",
+            "cost": {
+              "input": 0.2,
+              "output": 0.5,
+              "cache_read": 0.04
             }
           }
         ],
@@ -82922,6 +83146,7 @@
         "crusoe",
         "deepinfra",
         "digitalocean",
+        "fireworks-ai",
         "huggingface",
         "inferall",
         "kilo",
@@ -83027,6 +83252,17 @@
               "input": 0.3,
               "output": 0.65,
               "cache_read": 0.06
+            }
+          }
+        ],
+        "fireworks-ai": [
+          {
+            "id": "accounts/fireworks/models/nemotron-3p5-super-vl",
+            "name": "Nemotron 3.5 Super VL 120B A12B",
+            "cost": {
+              "input": 0.2,
+              "output": 0.5,
+              "cache_read": 0.04
             }
           }
         ],
@@ -83279,6 +83515,7 @@
         "crusoe",
         "deepinfra",
         "digitalocean",
+        "fireworks-ai",
         "huggingface",
         "inferall",
         "kilo",
@@ -83384,6 +83621,17 @@
               "input": 0.3,
               "output": 0.65,
               "cache_read": 0.06
+            }
+          }
+        ],
+        "fireworks-ai": [
+          {
+            "id": "accounts/fireworks/models/nemotron-3p5-super-vl",
+            "name": "Nemotron 3.5 Super VL 120B A12B",
+            "cost": {
+              "input": 0.2,
+              "output": 0.5,
+              "cache_read": 0.04
             }
           }
         ],
@@ -83769,8 +84017,8 @@
             "id": "qwen3-coder-next",
             "name": "Qwen3 Coder Next",
             "cost": {
-              "input": 0.160425,
-              "output": 0.8556
+              "input": 0.15993,
+              "output": 0.85296
             }
           }
         ],
@@ -84175,9 +84423,9 @@
             "id": "qwen3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.102,
-              "output": 0.408,
-              "cache_read": 0.041
+              "input": 0.161,
+              "output": 0.696,
+              "cache_read": 0.08
             }
           }
         ],
@@ -84284,9 +84532,9 @@
             "id": "Qwen/Qwen3.8-27B",
             "name": "Qwen3.8 27B",
             "cost": {
-              "input": 0.04,
-              "output": 1.35,
-              "cache_read": 0.018
+              "input": 0.2,
+              "output": 1.1,
+              "cache_read": 0.15
             }
           }
         ],
@@ -84522,24 +84770,6 @@
         ],
         "neuralwatt": [
           {
-            "id": "nw-small",
-            "name": "Neuralwatt Small",
-            "cost": {
-              "input": 0.45,
-              "output": 3.2,
-              "cache_read": 0.25
-            }
-          },
-          {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)",
-            "cost": {
-              "input": 0.2925,
-              "output": 2.08,
-              "cache_read": 0.1625
-            }
-          },
-          {
             "id": "qwen-3.8-27b",
             "name": "Qwen3.8 27B",
             "cost": {
@@ -84575,7 +84805,7 @@
             "name": "Qwen3.8 27B",
             "cost": {
               "input": 0.26,
-              "output": 1.82,
+              "output": 1.755,
               "cache_read": 0.195
             }
           }
@@ -84770,9 +85000,9 @@
             "id": "qwen3.8-27b-tee",
             "name": "Qwen3.8 27B TEE",
             "cost": {
-              "input": 0.31724,
-              "output": 2.3793,
-              "cache_read": 0.031724
+              "input": 0.40788,
+              "output": 3.0591,
+              "cache_read": 0.040788
             }
           },
           {
@@ -85166,6 +85396,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -85176,11 +85407,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -85301,8 +85534,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -85312,9 +85545,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -85410,8 +85643,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -85588,6 +85822,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -85626,8 +85934,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -85741,6 +86050,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -85788,6 +86109,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -85850,6 +86182,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -85860,11 +86193,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -85985,8 +86320,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -85996,9 +86331,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -86094,8 +86429,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -86272,6 +86608,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -86310,8 +86720,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -86425,6 +86836,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -86472,6 +86895,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -86534,6 +86968,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -86544,11 +86979,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -86669,8 +87106,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -86680,9 +87117,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -86778,8 +87215,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -86956,6 +87394,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -86994,8 +87506,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -87109,6 +87622,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -87156,6 +87681,17 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
+            }
+          }
+        ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
             }
           }
         ],
@@ -87218,6 +87754,7 @@
         "munito",
         "munito-eu",
         "nano-gpt",
+        "neuralwatt",
         "novita-ai",
         "nvidia",
         "oathbreaker",
@@ -87228,11 +87765,13 @@
         "qvac",
         "tensorx",
         "thinkingmachines",
+        "tokenharbor",
         "trustedrouter",
         "trustedtokens",
         "unrestricted",
         "venice",
         "vercel",
+        "vultr",
         "wafer.ai",
         "wandb"
       ],
@@ -87353,8 +87892,8 @@
             "id": "qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.055,
-              "output": 0.333,
+              "input": 0.056,
+              "output": 0.334,
               "cache_read": 0.003
             }
           }
@@ -87364,9 +87903,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.06,
-              "output": 0.36,
-              "cache_read": 0.003
+              "input": 0.048,
+              "output": 0.288,
+              "cache_read": 0.0024
             }
           }
         ],
@@ -87462,8 +88001,9 @@
             "id": "Qwen/Qwen4-35B-A3B",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.1,
+              "cache_read": 0.0015
             }
           }
         ],
@@ -87640,6 +88180,80 @@
             }
           }
         ],
+        "neuralwatt": [
+          {
+            "id": "nw-small",
+            "name": "Neuralwatt Small",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "nw-small-flex",
+            "name": "Neuralwatt Small (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen3.6-35b",
+            "name": "Qwen3.6 35B (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-fast",
+            "name": "Qwen3.6 35B Fast (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen3.6-35b-flex",
+            "name": "Qwen3.6 35B Flex (Qwen4 35B alias)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          },
+          {
+            "id": "qwen4-35b",
+            "name": "Qwen4 35B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
+            }
+          },
+          {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)",
+            "cost": {
+              "input": 0.039,
+              "output": 0.234,
+              "cache_read": 0.00195
+            }
+          }
+        ],
         "novita-ai": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -87678,8 +88292,9 @@
             "id": "qwen/qwen4-35b-a3b",
             "name": "Qwen4 35B-A3B",
             "cost": {
-              "input": 0.02,
-              "output": 0.15
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003
             }
           },
           {
@@ -87793,6 +88408,18 @@
             }
           }
         ],
+        "tokenharbor": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.003,
+              "cache_write": 0.075
+            }
+          }
+        ],
         "trustedrouter": [
           {
             "id": "qwen/qwen4-35b-a3b",
@@ -87843,6 +88470,17 @@
             }
           }
         ],
+        "vultr": [
+          {
+            "id": "qwen4-35b-a3b",
+            "name": "Qwen4 35B-A3B",
+            "cost": {
+              "input": 0.06,
+              "output": 0.36,
+              "cache_read": 0.03
+            }
+          }
+        ],
         "wafer.ai": [
           {
             "id": "Qwen4-35B-A3B",
@@ -87862,97 +88500,6 @@
               "input": 0.06,
               "output": 0.36,
               "cache_read": 0.003
-            }
-          }
-        ]
-      }
-    },
-    "webAI-Official/granite-4.2-8B": {
-      "models_dev": "https://models.dev/models/ibm/granite-4.2-8b",
-      "providers": [
-        "edenai",
-        "huggingface",
-        "kilo",
-        "nano-gpt",
-        "openrouter",
-        "trustedrouter",
-        "wandb"
-      ],
-      "provider_models": {
-        "edenai": [
-          {
-            "id": "granite-4.2-8b",
-            "name": "Granite 4.2 8B",
-            "cost": {
-              "input": 0.06,
-              "output": 0.25,
-              "cache_read": 0.015
-            }
-          }
-        ],
-        "huggingface": [
-          {
-            "id": "ibm-granite/granite-4.2-8b",
-            "name": "Granite 4.2 8B",
-            "cost": {
-              "input": 0.06,
-              "output": 0.15,
-              "cache_read": 0.015
-            }
-          }
-        ],
-        "kilo": [
-          {
-            "id": "ibm-granite/granite-4.2-8b",
-            "name": "IBM: Granite 4.2 8B",
-            "cost": {
-              "input": 0.06,
-              "output": 0.15,
-              "cache_read": 0.015
-            }
-          }
-        ],
-        "nano-gpt": [
-          {
-            "id": "ibm-granite/granite-4.2-8b",
-            "name": "Granite 4.2 8B",
-            "cost": {
-              "input": 0.06,
-              "output": 0.15,
-              "cache_read": 0.015
-            }
-          }
-        ],
-        "openrouter": [
-          {
-            "id": "ibm-granite/granite-4.2-8b",
-            "name": "Granite 4.2 8B",
-            "cost": {
-              "input": 0.06,
-              "output": 0.15,
-              "cache_read": 0.015
-            }
-          }
-        ],
-        "trustedrouter": [
-          {
-            "id": "ibm-granite/granite-4.2-8b",
-            "name": "Granite 4.2 8B",
-            "cost": {
-              "input": 0.0633,
-              "output": 0.15825,
-              "cache_read": 0.015825
-            }
-          }
-        ],
-        "wandb": [
-          {
-            "id": "ibm-granite/granite-4.2-8b",
-            "name": "Granite 4.2 8B",
-            "cost": {
-              "input": 0.06,
-              "output": 0.15,
-              "cache_read": 0.015
             }
           }
         ]
@@ -88510,9 +89057,9 @@
             "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
             "name": "MiMo-V2.6-Flash",
             "cost": {
-              "input": 0.14,
-              "output": 0.28,
-              "cache_read": 0.0028
+              "input": 0.07,
+              "output": 0.14,
+              "cache_read": 0.0014
             }
           }
         ],
@@ -88775,9 +89322,7 @@
             "name": "MiMo V2.6 Flash (Free)",
             "cost": {
               "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
+              "output": 0
             }
           }
         ],
@@ -89963,8 +90508,8 @@
             "id": "glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.511,
-              "output": 2.041,
+              "input": 0.512,
+              "output": 2.048,
               "cache_read": 0.153
             }
           }
@@ -90938,9 +91483,9 @@
             "id": "z-ai/glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.45,
-              "output": 2,
-              "cache_read": 0
+              "input": 0.0774,
+              "output": 1.554,
+              "cache_read": 0.0765
             }
           },
           {
@@ -92291,8 +92836,8 @@
             "id": "glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.511,
-              "output": 2.041,
+              "input": 0.512,
+              "output": 2.048,
               "cache_read": 0.153
             }
           }
@@ -93266,9 +93811,9 @@
             "id": "z-ai/glm-5.3",
             "name": "GLM-5.3",
             "cost": {
-              "input": 0.45,
-              "output": 2,
-              "cache_read": 0
+              "input": 0.0774,
+              "output": 1.554,
+              "cache_read": 0.0765
             }
           },
           {
@@ -94160,8 +94705,6 @@
         "tokenify",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai",
-        "umans-ai-coding-plan",
         "uncensuredai",
         "uplinkswitch",
         "vancine",
@@ -94501,8 +95044,8 @@
             "id": "glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.102,
-              "output": 0.358,
+              "input": 0.103,
+              "output": 0.359,
               "cache_read": 0.018
             }
           }
@@ -95423,8 +95966,8 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.0845,
-              "output": 0.312
+              "input": 0.07605,
+              "output": 0.3055
             }
           }
         ],
@@ -95737,9 +96280,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.14675955,
-              "output": 0.4891985,
-              "cache_read": 0.02935191
+              "input": 0.146775,
+              "output": 0.48925,
+              "cache_read": 0.029355
             }
           },
           {
@@ -95981,29 +96524,6 @@
             "id": "zai-org/GLM-5.3-Flash",
             "name": "GLM-5.3-Flash",
             "cost": null
-          }
-        ],
-        "umans-ai": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0.15,
-              "output": 0.5,
-              "cache_read": 0.03
-            }
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
           }
         ],
         "uncensuredai": [
@@ -96362,8 +96882,6 @@
         "tokenify",
         "trustedrouter",
         "trustedtokens",
-        "umans-ai",
-        "umans-ai-coding-plan",
         "uncensuredai",
         "uplinkswitch",
         "vancine",
@@ -96703,8 +97221,8 @@
             "id": "glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.102,
-              "output": 0.358,
+              "input": 0.103,
+              "output": 0.359,
               "cache_read": 0.018
             }
           }
@@ -97625,8 +98143,8 @@
             "id": "z-ai/glm-5.3-flash",
             "name": "GLM-5.3-Flash",
             "cost": {
-              "input": 0.0845,
-              "output": 0.312
+              "input": 0.07605,
+              "output": 0.3055
             }
           }
         ],
@@ -97939,9 +98457,9 @@
             "id": "glm-5.3-flash-tee",
             "name": "GLM-5.3-Flash TEE",
             "cost": {
-              "input": 0.14675955,
-              "output": 0.4891985,
-              "cache_read": 0.02935191
+              "input": 0.146775,
+              "output": 0.48925,
+              "cache_read": 0.029355
             }
           },
           {
@@ -98185,29 +98703,6 @@
             "cost": null
           }
         ],
-        "umans-ai": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0.15,
-              "output": 0.5,
-              "cache_read": 0.03
-            }
-          }
-        ],
-        "umans-ai-coding-plan": [
-          {
-            "id": "umans-glm-5.3-flash",
-            "name": "GLM 5.3 Flash",
-            "cost": {
-              "input": 0,
-              "output": 0,
-              "cache_read": 0,
-              "cache_write": 0
-            }
-          }
-        ],
         "uncensuredai": [
           {
             "id": "glm-5.3-flash-abliterated",
@@ -98439,6 +98934,7 @@
         "302ai",
         "abacus",
         "aiand",
+        "aigrow",
         "aihubmix",
         "alibaba",
         "alibaba-cn",
@@ -98467,6 +98963,7 @@
         "llmgateway",
         "llmgateway-providers",
         "lyceum",
+        "melious",
         "merge-gateway",
         "mistral",
         "morph",
@@ -98531,6 +99028,18 @@
               "input": 0.84,
               "output": 2.8,
               "cache_read": 0.154
+            }
+          }
+        ],
+        "aigrow": [
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "cost": {
+              "input": 0.84,
+              "output": 2.64,
+              "cache_read": 0.156,
+              "cache_write": 1.05
             }
           }
         ],
@@ -98653,6 +99162,15 @@
               "output": 4.107,
               "cache_read": 0.261
             }
+          },
+          {
+            "id": "zai-org/GLM-5.4-TEE",
+            "name": "GLM 5.4 TEE",
+            "cost": {
+              "input": 1.4,
+              "output": 4.4,
+              "cache_read": 0.25998
+            }
           }
         ],
         "concentrate": [
@@ -98671,9 +99189,9 @@
             "id": "glm-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 1.225,
-              "output": 4.288,
-              "cache_read": 0.265
+              "input": 1.229,
+              "output": 4.301,
+              "cache_read": 0.267
             }
           }
         ],
@@ -98800,9 +99318,9 @@
             "id": "zai-org/GLM-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 0.9,
-              "output": 2.4,
-              "cache_read": 0.19
+              "input": 1.12,
+              "output": 0.9,
+              "cache_read": 0.22
             }
           }
         ],
@@ -98964,6 +99482,17 @@
             }
           }
         ],
+        "melious": [
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "cost": {
+              "input": 1.38606,
+              "output": 3.7317,
+              "cache_read": 0.234564
+            }
+          }
+        ],
         "merge-gateway": [
           {
             "id": "zai/glm-5.4",
@@ -98998,6 +99527,15 @@
           }
         ],
         "nano-gpt": [
+          {
+            "id": "TEE/glm-5.4",
+            "name": "GLM 5.4 TEE",
+            "cost": {
+              "input": 1.4,
+              "output": 4.4,
+              "cache_read": 0.25998
+            }
+          },
           {
             "id": "z-ai/glm-5.4",
             "name": "GLM 5.4",
@@ -99352,6 +99890,7 @@
         "302ai",
         "abacus",
         "aiand",
+        "aigrow",
         "aihubmix",
         "alibaba",
         "alibaba-cn",
@@ -99380,6 +99919,7 @@
         "llmgateway",
         "llmgateway-providers",
         "lyceum",
+        "melious",
         "merge-gateway",
         "mistral",
         "morph",
@@ -99444,6 +99984,18 @@
               "input": 0.84,
               "output": 2.8,
               "cache_read": 0.154
+            }
+          }
+        ],
+        "aigrow": [
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "cost": {
+              "input": 0.84,
+              "output": 2.64,
+              "cache_read": 0.156,
+              "cache_write": 1.05
             }
           }
         ],
@@ -99566,6 +100118,15 @@
               "output": 4.107,
               "cache_read": 0.261
             }
+          },
+          {
+            "id": "zai-org/GLM-5.4-TEE",
+            "name": "GLM 5.4 TEE",
+            "cost": {
+              "input": 1.4,
+              "output": 4.4,
+              "cache_read": 0.25998
+            }
           }
         ],
         "concentrate": [
@@ -99584,9 +100145,9 @@
             "id": "glm-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 1.225,
-              "output": 4.288,
-              "cache_read": 0.265
+              "input": 1.229,
+              "output": 4.301,
+              "cache_read": 0.267
             }
           }
         ],
@@ -99713,9 +100274,9 @@
             "id": "zai-org/GLM-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 0.9,
-              "output": 2.4,
-              "cache_read": 0.19
+              "input": 1.12,
+              "output": 0.9,
+              "cache_read": 0.22
             }
           }
         ],
@@ -99877,6 +100438,17 @@
             }
           }
         ],
+        "melious": [
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "cost": {
+              "input": 1.38606,
+              "output": 3.7317,
+              "cache_read": 0.234564
+            }
+          }
+        ],
         "merge-gateway": [
           {
             "id": "zai/glm-5.4",
@@ -99911,6 +100483,15 @@
           }
         ],
         "nano-gpt": [
+          {
+            "id": "TEE/glm-5.4",
+            "name": "GLM 5.4 TEE",
+            "cost": {
+              "input": 1.4,
+              "output": 4.4,
+              "cache_read": 0.25998
+            }
+          },
           {
             "id": "z-ai/glm-5.4",
             "name": "GLM 5.4",
@@ -100265,6 +100846,7 @@
         "302ai",
         "abacus",
         "aiand",
+        "aigrow",
         "aihubmix",
         "alibaba",
         "alibaba-cn",
@@ -100293,6 +100875,7 @@
         "llmgateway",
         "llmgateway-providers",
         "lyceum",
+        "melious",
         "merge-gateway",
         "mistral",
         "morph",
@@ -100357,6 +100940,18 @@
               "input": 0.84,
               "output": 2.8,
               "cache_read": 0.154
+            }
+          }
+        ],
+        "aigrow": [
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "cost": {
+              "input": 0.84,
+              "output": 2.64,
+              "cache_read": 0.156,
+              "cache_write": 1.05
             }
           }
         ],
@@ -100479,6 +101074,15 @@
               "output": 4.107,
               "cache_read": 0.261
             }
+          },
+          {
+            "id": "zai-org/GLM-5.4-TEE",
+            "name": "GLM 5.4 TEE",
+            "cost": {
+              "input": 1.4,
+              "output": 4.4,
+              "cache_read": 0.25998
+            }
           }
         ],
         "concentrate": [
@@ -100497,9 +101101,9 @@
             "id": "glm-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 1.225,
-              "output": 4.288,
-              "cache_read": 0.265
+              "input": 1.229,
+              "output": 4.301,
+              "cache_read": 0.267
             }
           }
         ],
@@ -100626,9 +101230,9 @@
             "id": "zai-org/GLM-5.4",
             "name": "GLM-5.4",
             "cost": {
-              "input": 0.9,
-              "output": 2.4,
-              "cache_read": 0.19
+              "input": 1.12,
+              "output": 0.9,
+              "cache_read": 0.22
             }
           }
         ],
@@ -100790,6 +101394,17 @@
             }
           }
         ],
+        "melious": [
+          {
+            "id": "glm-5.4",
+            "name": "GLM-5.4",
+            "cost": {
+              "input": 1.38606,
+              "output": 3.7317,
+              "cache_read": 0.234564
+            }
+          }
+        ],
         "merge-gateway": [
           {
             "id": "zai/glm-5.4",
@@ -100824,6 +101439,15 @@
           }
         ],
         "nano-gpt": [
+          {
+            "id": "TEE/glm-5.4",
+            "name": "GLM 5.4 TEE",
+            "cost": {
+              "input": 1.4,
+              "output": 4.4,
+              "cache_read": 0.25998
+            }
+          },
           {
             "id": "z-ai/glm-5.4",
             "name": "GLM 5.4",

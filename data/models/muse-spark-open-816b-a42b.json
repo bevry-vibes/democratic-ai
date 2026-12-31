@@ -198,6 +198,15 @@
             "output": 2.125,
             "cache_read": 0.075
           }
+        },
+        {
+          "id": "accounts/fireworks/routers/muse-spark-open-ultrafast",
+          "name": "Muse Spark Open Ultra-fast",
+          "cost": {
+            "input": 3.125,
+            "output": 10.625,
+            "cache_read": 0.375
+          }
         }
       ],
       "huggingface": [
@@ -425,7 +434,7 @@
         "self": true
       }
     ],
-    "checked_at": "2026-12-29"
+    "checked_at": "2026-12-31"
   },
   "builds": [
     {
@@ -478,11 +487,11 @@
     {
       "kind": "hugging-face",
       "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
-      "retrieved_at": "2026-12-29"
+      "retrieved_at": "2026-12-31"
     }
   ],
-  "verified_at": "2026-12-29",
-  "updated_at": "2026-12-29",
+  "verified_at": "2026-12-31",
+  "updated_at": "2026-12-31",
   "notes": "4 builds are attached.",
   "scorecard": {
     "overall": {
@@ -592,7 +601,7 @@
       "band": "moderate",
       "note": "Independent listings, not quality. The model's own host has weight 0."
     },
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-31",
     "method": "Openness/Morality is computed from current release terms. Performance/Intelligence is the model's current task or benchmark result. Citation/Research uses current research benchmarks and does not claim citation accuracy. Syndication is current independent listings. The axes are independent; a missing score is not zero.",
     "source": "internal://democratic-ai/scorecard-v2"
   }

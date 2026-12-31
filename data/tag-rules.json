@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-31",
   "notes": "Rules for the first tagging pass. High precision first: a rule publishes a tag only when the source field or the text is specific. Everything else goes to needs_review. A human accepts the vocabulary before any tag is written to a model record.",
   "pipelines": {
     "text-generation": [
@@ -1838,6 +1838,48 @@
     ],
     "ampixa/rani-asr": [
       "status:gated"
+    ],
+    "inclusionAI/LLaDA3.0-Live": [
+      "task:audio-language"
+    ],
+    "inclusionAI/LLaDA3.0-Live-GUFF": [
+      "status:build",
+      "relation:quantized"
+    ],
+    "inclusionAI/GroovaMusic": [
+      "task:music-generation",
+      "modality:audio"
+    ],
+    "openbmb/MiniCPM-o-5_5": [
+      "task:text-generation",
+      "task:image-understanding",
+      "task:audio-language",
+      "task:speech-synthesis",
+      "task:tool-calling",
+      "modality:text",
+      "modality:image",
+      "modality:audio"
+    ],
+    "facebook/stem-fission": [
+      "task:music-separation"
+    ],
+    "eltokh7/weave-8b-v0.1": [
+      "task:text-classification",
+      "domain:language",
+      "modality:text"
+    ],
+    "OpenGWM/GWM-Elysium-v1": [
+      "status:build",
+      "relation:adapter"
+    ],
+    "YiMu-VidGen/YiMu-v1": [
+      "status:build",
+      "relation:adapter"
+    ],
+    "DiffSynth-Studio/Vidu-S3-VTuber": [
+      "task:video-generation",
+      "domain:vision",
+      "modality:video"
     ]
   },
   "packager_orgs": [
