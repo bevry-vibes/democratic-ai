@@ -190,7 +190,7 @@ A report records:
 - the recommendation: primary, alternatives, disqualified, and caveats;
 - the date and the sources.
 
-The first report is `translation-id-en`, imported from `democratic-lingual/translation` (formerly `translation-comparison-en-id`). It does not change the core index. It adds a verdict layer on top of it.
+The first report is `translation-id-en`, imported from `democratic-analysis/translation` (formerly `translation-comparison-en-id`). It does not change the core index. It adds a verdict layer on top of it.
 
 The absence of a report is not a gap in the index. It means no one has measured that use case yet.
 
@@ -415,8 +415,8 @@ The site publishes an RSS 2.0 feed for the journal and a second feed for the mod
 
 The catalogue serves three consumer classes.
 
-1. **A project selecting a model for a constraint.** For example, `democratic-lingual/speech` needs free, offline, Apple-Silicon speech models with clean licences.
-2. **A live product selecting an engine for a job.** For example, `pati-website` needs Indonesian translation that preserves names inside a five-minute cron budget, and `democratic-lingual/translation` measures the candidates.
+1. **A project selecting a model for a constraint.** For example, `democratic-analysis/speech` needs free, offline, Apple-Silicon speech models with clean licences.
+2. **A live product selecting an engine for a job.** For example, `pati-website` needs Indonesian translation that preserves names inside a five-minute cron budget, and `democratic-analysis/translation` measures the candidates.
 3. **A staff tool selecting an inference model.** For example, `pati-reports` needs an Indonesian report generator that cites teacher notes and does not invent evidence.
 4. **An agent that must state its own reciprocity.** For example, `agent-detect` needs the licence, openness, and provider-training facts for its model rules.
 5. **A person or a journalistic enquiry.** For example, “which labs train on the commons and release only weights?”
@@ -436,4 +436,4 @@ These entries record the design proposed in the current plan. Rename this sectio
 - **2026-11-14** — Tags are the classification mechanism. A use case is a tag, not a rigid category. A model can carry several jobs. The naming follows the Desert Ant pattern: name the model for the job it does.
 - **2026-11-14** — Fetch before tag. The pull records source-native metadata only. Task, runtime, and context tags are assigned in a separate pass after the pull.
 - **2026-11-14** — Evaluations are downstream overlays. The core index is complete without them. A report adds measured results and a recommendation for one use case.
-- **2026-11-14** — Evaluation follows the lessons of `democratic-lingual/translation` (formerly `translation-comparison-en-id`): separate directions, separate latency classes, one model across providers within a parity band, quantization recorded, reasoning mode recorded, and noise floors respected.
+- **2026-11-14** — Evaluation follows the lessons of `democratic-analysis/translation` (formerly `translation-comparison-en-id`): separate directions, separate latency classes, one model across providers within a parity band, quantization recorded, reasoning mode recorded, and noise floors respected.
