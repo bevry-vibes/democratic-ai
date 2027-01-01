@@ -37,6 +37,10 @@ When someone has measured a job, an optional report adds a verdict. The report i
 
 The **Models** view filters tags and constraints. It shows a verdict only when a report exists.
 
+## Search
+
+Browse the [model index](https://democratic-ai.bevry.me/models/), or add Democratic AI as a browser search engine: the site publishes an [OpenSearch description](https://democratic-ai.bevry.me/opensearch.xml) and links it from every page, so browsers can discover it. Manual setup for site-search settings: name `Democratic AI`, shortcut `dai`, URL `https://democratic-ai.bevry.me/models/?q=%s`.
+
 ## Syndication
 
 A model page also shows a **syndication score**. It counts the independent registries and aggregators that list the model: models.dev, agent-detect, OpenRouter, LLM Stats, and Artificial Analysis, plus a research paper or code release.

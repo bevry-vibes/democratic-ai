@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+	<ShortName>Democratic AI</ShortName>
+	<Description>Search the Democratic AI catalogue of reciprocal and open-weight models by name, organisation, summary, task, licence, or tag.</Description>
+	<InputEncoding>UTF-8</InputEncoding>
+	<Image width="64" height="64" type="image/png">https://democratic-ai.bevry.me/favicon-64.png</Image>
+	<Url type="text/html" method="get" template="https://democratic-ai.bevry.me/models/?q={searchTerms}"/>
+	<Url type="text/html" method="get" template="https://democratic-ai.bevry.me/search?q={searchTerms}" rel="self"/>
+	<moz:SearchForm>https://democratic-ai.bevry.me/models/</moz:SearchForm>
+	<Query role="example" searchTerms="deepseek"/>
+	<Query role="example" searchTerms="open-weight"/>
+	<Developer>Benjamin Lupton</Developer>
+	<Website>https://democratic-ai.bevry.me/</Website>
+	<Tags>ai models catalogue open-weight reciprocal scorecard</Tags>
+	<SyndicationRight>open</SyndicationRight>
+	<AdultContent>false</AdultContent>
+	<Language>en</Language>
+</OpenSearchDescription>

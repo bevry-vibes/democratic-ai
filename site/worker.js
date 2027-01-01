@@ -307,6 +307,27 @@ export default {
     if (legacy[url.pathname]) return Response.redirect(new URL(legacy[url.pathname], url), 301)
     const oldRuntimeTag = url.pathname.match(/^\/tags\/runtime\/([^/]+)\/?$/)
     if (oldRuntimeTag) return Response.redirect(new URL(`/tags/access/${oldRuntimeTag[1]}/`, url), 301)
+
+    // Browser search engine support: /search?q=... redirects to the filtered model index.
+    if (url.pathname === "/search" || url.pathname === "/search/") {
+      const target = new URL("/models/", `https://${canonicalHost}`)
+      const term = url.searchParams.get("q") ?? url.searchParams.get("search")
+      if (term !== null) target.searchParams.set("q", term)
+      return new Response(null, { status: 302, headers: { location: target.toString(), "cache-control": "no-store" } })
+    }
+
+    if (url.pathname === "/opensearch.xml") {
+      const asset = await env.ASSETS.fetch(new URL("/opensearch.xml", url.origin))
+      return new Response(asset.body, {
+        status: asset.status,
+        headers: {
+          "content-type": "application/opensearchdescription+xml; charset=utf-8",
+          "access-control-allow-origin": "*",
+          "x-content-type-options": "nosniff",
+        },
+      })
+    }
+
     if (!url.pathname.startsWith("/comparison/")) return env.ASSETS.fetch(request)
 
     const ids = decodeURIComponent(url.pathname.slice("/comparison/".length))

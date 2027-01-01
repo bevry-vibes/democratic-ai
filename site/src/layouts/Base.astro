@@ -28,7 +28,7 @@ const isCurrent = (href: string) => current === href || current.startsWith(href)
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{title === "Democratic AI" ? title : `${title} — Democratic AI`}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -38,6 +38,20 @@ const isCurrent = (href: string) => current === href || current.startsWith(href)
     <meta property="og:url" content={canonical} />
     <meta name="theme-color" content="#fbf7f0" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-64.png" type="image/png" sizes="64x64" />
+    <link rel="search" type="application/opensearchdescription+xml" title="Democratic AI" href="/opensearch.xml" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Democratic AI",
+      url: "https://democratic-ai.bevry.me/",
+      description: "A catalogue of reciprocal and open-weight AI models, tagged for the job you need, with independent listings and evidence.",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: { "@type": "EntryPoint", urlTemplate: "https://democratic-ai.bevry.me/models/?q={search_terms}" },
+        "query-input": "required name=search_terms",
+      },
+    })} />
     <link
       rel="alternate"
       type="application/rss+xml"

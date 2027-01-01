@@ -27,6 +27,17 @@ The API is static, versioned, open, and needs no key. CORS is open on `/api/*`.
 
 A build does not have its own model record. It is attached to the base model's `builds` array.
 
+## Browser search engine
+
+The site publishes an OpenSearch description at https://democratic-ai.bevry.me/opensearch.xml and links it from every page with `<link rel="search" type="application/opensearchdescription+xml" title="Democratic AI" href="/opensearch.xml">`. Chrome, Edge, and Firefox can discover it when the site is visited. Every page also includes schema.org `WebSite` and `SearchAction` JSON-LD.
+
+Manual setup (Chrome or Edge Site Search, Kagi-style):
+- Name: `Democratic AI`
+- Shortcut: `dai`
+- URL with %s in place of query: `https://democratic-ai.bevry.me/models/?q=%s`
+
+The alias `https://democratic-ai.bevry.me/search?q=...` (or `?search=...`) redirects to `/models/?q=...`, which opens the model index with that search filled.
+
 ## Feeds
 
 - `https://democratic-ai.bevry.me/journal/feed.xml` — Journal RSS 2.0 feed.
